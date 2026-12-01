@@ -440,3 +440,11 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Status: bounded null result.
 - Next handoff: inspect the original relevant Danish churchbook/person-register images before any date, identity or relationship update.
 \n\n## 2026-11-30 16:07 CET — Scheduled run — DONE / HANDOFF\n\n- Repository/branch: sloev/tree, main. Verified main exists and inspected HEAD before work.\n- Read README.md, AGENTS.md, research_method.md and latest coop.log.md entries.\n- Result: no public genealogical claim, person record, source record or generated site file changed. No original archival image was inspected in this run; no dates, identities, relationships or confidence upgrades added.\n- Privacy: no private vault, encrypted plaintext, DNA/match material, raw captures, page images or living-person identifiers accessed.\n- Handoff: continue only when original Danish archival images or approved public-safe source material are available; keep provisional leads distinct from proof.\n
+
+## 2026-12-01 14:44 CET — Scheduled daily pass — no public claim change / HANDOFF
+
+- Repository/branch: sloev/tree, main. Verified main exists and inspected HEAD before work; no other branch used.
+- Startup: reread README.md, AGENT_PROTOCOL.yaml, AGENTS.md, research_method.md and the current coordination log. Current public workspace remains content/**/*.md; legacy leads paths are absent on main.
+- Result: no defensible public genealogical claim, person record, source record or generated site file changed. The active Gerda/Kresten and Evald/Karen questions still require inspection of original Danish archival pages rather than catalogue descriptions, compiled extracts or OCR.
+- Privacy: no private vault, encrypted plaintext, DNA/match material, raw captures, page images or living-person identifiers accessed.
+- Next handoff: continue only from original archival-image readings or independently verifiable public-safe sources; keep candidate identities and parentage unresolved until the relevant folios are read.
