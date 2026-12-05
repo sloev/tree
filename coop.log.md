@@ -475,3 +475,12 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Work: reviewed the active Gerda/Kresten and Evald/Karen documentary questions and current public source records. No original Danish archival page was available for defensible image-level verification in this pass; no public claim, person record, source record, generated site file or confidence field was changed.
 - Privacy: no private vault, encrypted plaintext, DNA/match material, raw captures, page images or living-person identifiers accessed.
 - Next handoff: inspect the relevant original Danish churchbook, midwife, probate or register images before changing any date, identity or relationship; preserve evidence/inference separation.
+
+
+## 2026-12-05 15:11 CET — Scheduled automation pass — public repository audit / HANDOFF
+
+- Repository/branch: sloev/tree, main. Verified main exists and inspected HEAD before work; no other branch used. HEAD at startup: 26ec00789b3d59052f5bade9bca92c25fb998556.
+- Startup: reread README.md, AGENT_PROTOCOL.yaml, AGENTS.md, research_method.md and the current coop.log.md.
+- Work: reviewed the current public claim state and latest generated-site commit. No original Danish archival page was available for defensible image-level verification in this pass; no public claim, person record, source record, generated site file or confidence field changed.
+- Privacy: no private vault, encrypted plaintext, DNA/match material, raw captures, page images or living-person identifiers accessed.
+- Next handoff: continue only from original Danish churchbook, probate, midwife or register images; preserve evidence/inference separation and do not harden the active Gerda/Kresten or Evald/Karen questions from secondary extracts alone.
