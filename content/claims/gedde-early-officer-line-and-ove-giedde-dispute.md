@@ -17,9 +17,13 @@ sources:
 
 ## Ny dokumentation fra 1657
 
-*Kancelliets Brevbøger* for 1657 nævner Knud Giedde i tre kongelige skrivelser: han skulle hverve 50 mænd i Lund; Ove Giedde modtog brev om Knud under sit kompagni; og Knud fik 6–8 ugers orlov til at rejse til Norge ved sin søsters begravelse.
+*Kancelliets Brevbøger* for 1657 nævner Knud Giedde i tre kongelige skrivelser. Ordlyd, trykte sidetal og de rigtige kopibogshenvisninger står i [1657: Knud Gieddes tre kancellibreve](1657-knud-giedde-brevbog-ordlyd.md), genlæst 5. december 2026.
 
-Det er næsten sikkert **Knud Giedde, søn af Ove Giedde (d.1707)**: 1657-brevene omtaler ham i militærtjeneste under Oves kompagni, og Riksarkivaren (2000, s.175) siger, at Oves søn Knud gik i militærtjeneste som officer i 1657 og blev major fra 1659. Det er et præcist karrierematch. Hans orlov til Norge for søsterens begravelse 26. marts 1657 matcher meget præcist **Regitze Ovesdatter Giedde**, som døde i Bergen 1. marts 1657. Brevet navngiver ikke søsteren, så identifikationen som Regitze er indirekte, men dato, sted, forældre og Knuds militære tjenestestart i 1657 stemmer.
+Kort: 31. januar handler om underhold og kvarter til 50 mand, som Knud Giedde hverver i Lund (SkT 9, fol. 11 og 12). 16. februar får Ove Giedde brev om, at Knud Giedde under **sit** kompagni må få de forordnede præste- og fogedheste i Oves len (SkT 9, fol. 22). Samme dag og samme folio får Christoffer Giedde et særskilt brev om 50 unge mænd til sit eget kompagni i Helsingborg len. 26. marts får Knud 6–8 ugers forlov til Norge til sin søsters begravelse. Den henvisning er **SjT 34, fol. 30**, ikke SkT 9, fol. 30.
+
+«Sit kompagni» er Knuds eget kompagni. Brevet siger ikke, at han gjorde tjeneste i Oves kompagni. Den tidligere formulering var for stram.
+
+At denne Knud er **Ove Gieddes søn Knud (d. 1707)** er fortsat en stærk arbejdshypotese: Riksarkivaren (2000, s. 175) siger, at sønnen gik i officerstjeneste i 1657 og blev major fra 1659. Kalenderen selv nævner hverken far eller rang. Orloven 26. marts passer tidsmæssigt med **Regitze Ovesdatter Giedde**, død i Bergen 1. marts 1657, men brevet navngiver ikke søsteren. Regitze forbliver et foreløbigt spor.
 
 Denne Knud skal holdes adskilt fra Major Knud Giedde (d.1658) i officerfamilien, som senere genealogier nævner. Det er sandsynligvis to forskellige personer.
 
@@ -41,7 +45,7 @@ Det originale Stambog-opslag (FamilySearch, billede 24) er nu den vigtigste kild
 
 *Norske Slægter* 1912 gentager en anden variant: Major Knud Giedde (d.1658) var tidligere blevet identificeret med Oves ældre bror Knud, men slægtskabet var omtvistet. Den ældre bror er i DAA 1894, s.124, registreret som død før 30. juli 1612 (henvisningen skal kontrolleres direkte i originalen). Hvis datoen holder, kan han ikke være den Knud, der optræder i 1657 eller en major, der døde i 1658.
 
-En tredje Knud må holdes adskilt: Riksarkivaren 2000, s.175, beskriver Knud Giedde (d.1707), søn af Ove Giedde, officer fra 1657 og major fra 1659, senere amtmand i Nordland/Vardøhus. Han er den næsten sikre identitet bag Knud i Kancelliets Brevbøger 1657; derfor er han ikke Christian Geddes far Major Knud, der faldt i Ulfeldt-krigen. 1928 PHT skelner også mellem Knud af Vadskærgaard (d.1707) og Christoffer Giedde (1637–1705), major. Navnesammenfaldet har gjort fejlslutninger sandsynlige.
+En tredje Knud må holdes adskilt: Riksarkivaren 2000, s.175, beskriver Knud Giedde (d.1707), søn af Ove Giedde, officer fra 1657 og major fra 1659, senere amtmand i Nordland/Vardøhus. Han er den stærkeste kandidat bag Knud i Kancelliets Brevbøger 1657, men kalenderen nævner ikke faderen; derfor er han ikke Christian Geddes far Major Knud, der faldt i Ulfeldt-krigen. 1928 PHT skelner også mellem Knud af Vadskærgaard (d.1707) og Christoffer Giedde (1637–1705), major. Navnesammenfaldet har gjort fejlslutninger sandsynlige.
 
 ## Den mulige kilde til den falske middelalderforbindelse
 
@@ -53,12 +57,12 @@ Det er et vigtigt gennembrud i kildekritikken: den tilsyneladende middelalderlig
 
 Den dokumenterede Gedde-officerlinje kan føres tilbage til Samuel Christopher (1691) og sandsynligvis hans far Christian (ca.1639/1646/1648). En Major Knud Giedde er nævnt i senere genealogier, og en Knud Giedde er dokumenteret i kongelige militærskrivelser i 1657. Det er en reel, konkret vej til at undersøge generationen før 1691.
 
-**Der er derimod ikke grundlag for at føre slægten til Ove Giedde, Nils Gädda ca.1370 eller den middelalderlige adelsslægt.** Thiset 1882 og Danmarks Adels Aarbog 1894 afviser den direkte forbindelse; den moderne faglige vurdering er, at familierne sandsynligvis er forskellige. 1657-Knud er Oves søn og en collateral gren, mens Christian Geddes far var en anden Major Knud. Den nye 1657-identifikation vedrører Oves egen søn Knud og hans søster Regitze — en collateral adelsgren, ikke en dokumenteret forfaderlinje til den borgerlige Gedde-officerslægt.
+**Der er derimod ikke grundlag for at føre slægten til Ove Giedde, Nils Gädda ca.1370 eller den middelalderlige adelsslægt.** Thiset 1882 og Danmarks Adels Aarbog 1894 afviser den direkte forbindelse; den moderne faglige vurdering er, at familierne sandsynligvis er forskellige. 1657-Knud er efter arbejdshypotesen Oves søn og dermed en collateral gren, ikke en dokumenteret forfader til den borgerlige Gedde-officerslægt. Christian Geddes far var en anden Major Knud.
 
 ## Næste handlinger
 
 1. Læs FamilySearch Stambog-billede 24 og transskriber Christian Geddes oplysninger.
-2. Bestil Skånske Tegnelser 9, fol. 11, 22 og 30 for 1657.
+2. Bestil de rigtige kopibogssteder: SkT 9, fol. 11 og 12 (31. januar), SkT 9, fol. 22 (16. februar) og SjT 34, fol. 30 (26. marts, orloven). Ikke SkT 9, fol. 30. Se [ordlyden](1657-knud-giedde-brevbog-ordlyd.md).
 3. Find søsteren i Norge, som Knud rejste til begravelse for i marts 1657.
 4. Kontroller DAA 1894, s.124, for Oves bror Knuds dødsdato.
 5. Find 1950 Brenner-stamtavlen og H.H. Worsøes brev til Carlo Octavius Gede.
