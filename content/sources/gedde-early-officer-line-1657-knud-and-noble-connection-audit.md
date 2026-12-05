@@ -7,7 +7,7 @@ creator: "Kancelliets Brevbøger; Danmarks Adels Aarbog; Norske Slægter; Store 
 date: "1657/1693/1887/1894/1912/2022/2024"
 source_type: "published archival abstracts, genealogical reference works and expert encyclopedia assessment"
 url: "https://da.wikisource.org/wiki/Kancelliets_Brevb%C3%B8ger_vedr%C3%B8rende_Danmarks_indre_forhold._I_uddrag._(1657)"
-accessed: "2026-11-19"
+accessed: "2026-12-05"
 validation: "contemporary royal-chancery abstracts and conflicting secondary genealogies; original military and church records remain to be inspected"
 ---
 
@@ -15,11 +15,13 @@ validation: "contemporary royal-chancery abstracts and conflicting secondary gen
 
 The published calendar *Kancelliets Brevbøger vedrørende Danmarks indre forhold* (1657) contains three distinct notices:
 
-- **31 January 1657:** Knud Giedde is authorised to recruit 50 men in Lund for his company.
-- **16 February 1657:** Ove Giedde receives a letter concerning Knud Giedde serving under his company and the prescribed horses for the clergy and bailiff in Ove's fief. A second letter the same day authorises Ove to recruit 50 young men for **Christoffer Giedde** to establish his own company in Helsingborg len.
-- **26 March 1657:** Knud Giedde is granted six to eight weeks' leave to travel to Norway for his sister's funeral.
+- **31 January 1657, Copenhagen:** two letters, neither addressed to Knud. The commissioners are told to pay subsistence from the Scanian land chest for "50 mand i Lund, som Knud Giedde hverver" (**SkT 9, fol. 11**). The same day Wulf Hieronymus von Kratz is told to quarter "50 mand af Knud Gieddes i Lund" (**SkT 9, fol. 12**). Printed p. 45.
+- **16 February 1657, Copenhagen:** Ove Giedde is told that "Knud Giedde under sit kompagni må bekomme de forordnede præste- og fogedheste i hans len" (**SkT 9, fol. 22**; incoming 15 February). "Sit kompagni" is Knud's own company. The letter does not say that Knud served in Ove's company. A separate letter the same day and folio lets Christoffer Giedde have 50 young men, levied by Ove, for Christoffer's own company in Helsingborg len. Printed p. 73.
+- **26 March 1657, Flensburg:** "Knud Giedde fik forlov i 6-8 uger til at rejse op til Norge til sin søsters begravelse." The citation printed immediately after that sentence is **SjT 34, fol. 30**, not SkT 9, fol. 30. Printed p. 103.
 
-The printed calendar cites original Chancellery/Skånske Tegnelser references. The 26 March entry is especially distinctive: it establishes a named sister in Norway, although it does not name her. The 1657 Knud is almost certainly **Knud Giedde, son of Ove Giedde, who died in 1707**, rather than the separate Major Knud (d.1658) in the later officer-family genealogy. Crucially, the biographical dictionary *Eneveldets menn i Norge* (2000), p.175, says Ove's son Knud entered military service as an officer in 1657 and became major from 1659 — an exact career match to the Chancellery notices. The 26 March leave for his sister's funeral is a striking match for **Regitze Ovesdatter Giedde**, daughter of Ove and Dorthe Urne, who is independently recorded as dying in Bergen on 1 March 1657. The same 2000 biographical dictionary identifies Ove Bjelke's wife Regitze Giedde as a daughter of Ove and Dorthe, married in 1647 and deceased in Bergen in 1657. SNL independently lists Regitze (1629–1657) and Christoffer (1637–1705) among Ove's children, and notes Christoffer's Swedish ennoblement as Gädda in 1664. The Chancellery letter does not name the sister, so the identification as Regitze is still indirect, but date, place, parentage and the 2000 biographical record align exceptionally closely.
+Re-read 5 December 2026 from the unproofread Wikisource text layer of the 2002 print (pagequality 1). Exact Danish wording, printed pages and the folio correction are in claim `1657-knud-giedde-brevbog-ordlyd`. The original copybooks have still not been inspected.
+
+The 26 March entry establishes an unnamed sister in Norway, not a named one. The 1657 Knud remains a strong working hypothesis for **Knud Giedde, son of Ove Giedde, who died in 1707**, rather than the separate Major Knud (d.1658) in the later officer-family genealogy. The calendar itself states neither patronym nor rank. *Eneveldets menn i Norge* (2000), p.175, says Ove's son Knud entered military service as an officer in 1657 and became major from 1659. The 26 March leave is a chronological match for **Regitze Ovesdatter Giedde**, daughter of Ove and Dorthe Urne, recorded as dying in Bergen on 1 March 1657, but the letter does not name her. That identification stays indirect.
 
 Source: https://da.wikisource.org/wiki/Kancelliets_Brevb%C3%B8ger_vedr%C3%B8rende_Danmarks_indre_forhold._I_uddrag._(1657)
 
@@ -49,7 +51,7 @@ Source: https://runeberg.org/adelaarbog/1894/0167.html
 
 A separate Knud must not be confused with either of these men: the Riksarkivaren biographical dictionary *Eneveldets menn i Norge* (2000), p. 175, identifies Knud Giedde (d. 1707) as a son of Ove Giedde and an amtmann in Nordland and Vardøhus. This is a distinct person from a putative Major Knud d. 1658.
 
-The 1928 *Personalhistorisk Tidsskrift* and modern Store norske leksikon identify **Christoffer Giedde (1637–1705)** as another son of Ove and Dorthe, a major who was naturalised as a Swedish nobleman under the name **Gädda** in 1664. The 16 February 1657 company-raising letter is an exact military-context match for this Christoffer. The 1657 Knud is almost certainly Ove's son Knud (d.1707), not the separate Major Knud d.1658 in the civil officer-family account. These repeated names and titles make identity conflation a serious risk.
+The 1928 *Personalhistorisk Tidsskrift* and modern Store norske leksikon identify **Christoffer Giedde (1637–1705)** as another son of Ove and Dorthe, a major who was naturalised as a Swedish nobleman under the name **Gädda** in 1664. The 16 February 1657 company-raising letter is a military-context match for this Christoffer, still a hypothesis. The 1657 Knud is a strong candidate for Ove's son Knud (d.1707), not the separate Major Knud d.1658 in the civil officer-family account. These repeated names and titles make identity conflation a serious risk.
 
 ## 4. Modern expert assessment and the 1950 Brenner pedigree
 
@@ -65,14 +67,14 @@ https://ove-gedde.blogspot.com/2013/05/ove-geddes-dorthe-urnes-children.html
 
 - The direct officer-family line through Samuel Christopher and Hans Christopher is supported by separate biographical and cartographic sources.
 - Christian Gedde is a strong candidate for the earlier direct ancestor; his dates and parentage are conflicting.
-- A Knud Giedde was demonstrably active in royal military administration in 1657 and travelled to Norway for his sister's funeral. Cross-referencing his service under Ove Giedde with the 1707 biography of Ove's son Knud strongly identifies him as that son; the sister is very likely Regitze Ovesdatter Gedde, who died in Bergen on 1 March 1657.
+- A Knud Giedde was demonstrably active in royal military administration in 1657 and travelled to Norway for his sister's funeral. The 16 February letter places Knud's own company as the recipient of priest- and bailiff-horses in Ove's fief; together with the 1707 biography of Ove's son Knud this remains a strong hypothesis that they are the same man, not a statement of the calendar itself; the sister is very likely Regitze Ovesdatter Gedde, who died in Bergen on 1 March 1657.
 - The claimed nephew relationship between Christian Gedde and Ove Giedde was explicitly rejected in *Danmarks Adels Aarbog* (1894); the modern SNL assessment also says the families are probably unrelated.
 - The 1950 Personalhistorisk Institut tree is not admissible as proof of medieval descent without independent original sources.
 
 ## Highest-value archival actions
 
 1. Retrieve and transcribe the FamilySearch Stambog image (image 24, collection reference above) to verify Christian's age, origin, marital status, children and father.
-2. Retrieve the original Skånske Tegnelser records cited by the 1657 Chancellery calendar (references around volumes 9, folios 11, 22 and 30); establish Knud's rank, command and patronymic.
+2. Retrieve the copybook entries actually cited: SkT 9, fol. 11 and fol. 12 (31 January), SkT 9, fol. 22 (16 February) and SjT 34, fol. 30 (26 March leave). Do not order SkT 9, fol. 30 for the leave. Compare the wording with the 2002 print and record rank, command and any patronymic.
 3. Verify the sister's identity as Regitze Ovesdatter Giedde through Bergen burial, probate and Ove Bjelke family records; the 1 March 1657 death date matches the 26 March leave notice.
 4. Verify the death date of Ove Giedde's elder brother Knud in the original *Danmarks Adels Aarbog* 1894, p. 124, and compare with the Major Knud claim in *Norske Slægter* 1912, p. 128.
 5. Obtain the original 1950 Brenner family tree and H.H. Worsøe letter to Carlo Octavius Gede, if extant, and document exactly which generations were inserted or conflated.
