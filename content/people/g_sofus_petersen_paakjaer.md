@@ -29,3 +29,7 @@ Helmer Sander-Larsen skriver i *Gårde og ældre huse på Kær Halvø* (trykt s.
 **Ikke publiceret her:** hypoteser om ikke-ægteskabeligt forældreskab til senere generationer; 1932-fødsels- og faderskabssager er forseglede indtil 2032. Ingen forældre- eller børnekant er oprettet i denne node.
 
 Se forskningssporet «Sofus Petersen, Paakjær: nabopost i Dansk Jord er ikke et slægtskab».
+
+## Et andet «Nybol» i samme bog
+
+På trykt side 447, nr. 3652, står «Madsen, A., Mejeribest., Nybol Andelsmejeri». Opslaget nævner ikke Sofus, Paakjær eller et sogn. Det er ikke et slægtskab og ikke en stedfæstelse af dette Nybøl. Se [Dansk Jord s. 447: Nybol Andelsmejeri er ikke stedfæstet](../claims/dansk-jord-s447-nybol-andelsmejeri.md).
