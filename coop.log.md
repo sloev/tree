@@ -502,3 +502,13 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Work: reviewed current public claim state and active Gerda/Kresten and Evald/Karen documentary questions. No original Danish archival page was available for defensible image-level verification; no public claim, person record, source record, generated site file, date, identity, relationship or confidence field changed.
 - Privacy: no private vault, encrypted plaintext, DNA/match material, raw captures, page images or living-person identifiers accessed.
 - Next: continue only from original archival images or independently verifiable public-safe sources; preserve evidence/inference separation.
+
+
+## 2026-12-10 — Evidensrevision af de svageste led (Gedde-linjen) — DONE / HANDOFF
+
+- Repository/branch: sloev/tree, claude/project-thread-hzf1w7 (PR). Koordineret med åbne PR #3 (ældre aner) og PR #4 (fortællinger); deres nye personposter (p865, p3476 m.fl.) og krops-tekst i p432/p864/p869 er ikke rørt.
+- Fund: p108 født 27.6.1808, død 13.10.1864 på Oringe (Danske Jurister II s. 13); p109 født 12.3.1815 (Garn.), død 9.1.1893 Herlufmagle, forældre Magnus Cornelius Møller og Emilie Charlotte Bertelsen (nye p218/p219, conf probable); p432 født 23.6.1738 Oldenburg, død 9.3.1817 (DBL Rockstroh + Tychsen); dommens begrundelse (DBL) og datoerne 16.11.1808/18.1.1809 støttet af Bielefeldt-dommen; p866 ca. 1723–90 (DBL).
+- Nye kilder: danske-jurister-1736-1936-bind-2-gedde, dbl-rockstroh-h-c-gedde, dbl-c-f-bielefeldt-kommissionsdom-1808, 1807-dk-kapitulationsforhandlingerne. Nye claims: ove-frederik-christopher-gedde-1864-oringe, hans-christopher-gedde-dbl-1738-1817-og-dommen, gedde-line-weakest-evidence-audit-2026-12.
+- Negativt: ingen kilde til Pechernaut-herkomsten; Kleist p434/p435 stadig kun Harbou; Arkivalieronline, Link-Lives og DFS ikke tilgængelige, så ingen kirkebogsbilleder læst.
+- Kontroller: compile --check, check_local_links (0 brudte), check_integrity, compile, site/build, check_generated_links (0 brudte) — alle OK. Genererede filer ikke committet.
+- Handoff: efter fletning af PR #3/#4 fjernes den forældede Geni-sætning i p432, og p869's fødselsår vurderes mod 1724-evidensen i audit-claimen.
