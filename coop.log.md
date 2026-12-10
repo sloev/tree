@@ -587,3 +587,11 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - 10 new persons (p55617, p55621, p27837, p55672, p55673, p111232, p111240, p111242, p222464, p444928); edges added on p27810, p55620, p27836, p13918, p55616, p27808; p55622 corrected to Falk Mogensen Gjøe (d. 1554).
 - Gedde claim: PHT personregister points to PHT 1894 p. 315–316 (ritmester Christian, "Anna f. Geider", Jacob Ernst, Benedicte Eleonore). Not readable from this environment; logged as lead only.
 - Checks: compile --check OK; see PR for full run.
+
+## 2026-12-10 — Nicolai Wilhelm Geddes Dahl/Kleist Gedde-linje og Christian Gedde (1729)
+
+- Agent: Claude (projekttråd "Trace Nicolai Wilhelm Gedde's Kleist line"), branch `claude/project-thread-8hsa48`.
+- 12 nye personer: nicolai-wilhelm-gedde, louise-christiane-henriette-gedde, johan-henrik-dahl, jonas-vilhelm-gedde-dahl, jonas-anton-dahl, julius-fredrik-kleist-gedde, sofus-gedde-dahl, wilhelm-julius-kleist-gedde, christian-gedde-1729, juliane-sophie-kreber, ulrich-gotschalck-gedde (told). Ingen eksisterende personposter ændret.
+- 8 nye kilder (Weilbach, SNL Kleist Gedde, Lampe 1896, Hvem er Hvem 1930, FT1875 Trondheim, FT1900 Romedal, Westerbeek Dahl 2018, Kortviseren) og 2 claims.
+- Slutninger mærket i posterne: Louise/Wilhelm Julius' mor = Juliane von Kleist; Wilhelm Julius' forældre udledt af "onkelen" i SNL. Nicolai Wilhelms dødsdato 1833 i konflikt (4 datoer) — kun år angivet. Atlasbladet i Frederik V's Atlas er værkspor, ikke autograf.
+- Checks: compile --check, local links (0 broken), integrity (0 errors; kun stedregister-advarsler), compile, site build, generated links (0 broken). Genererede filer ikke committet.
