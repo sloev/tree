@@ -563,3 +563,11 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Afvist: Mortensens påstand om, at p217 døde 1806 (modsiges af dåben 1808 og FT 1834).
 - Nye kilder: anker-1885-330-generalspersoner-h-c-gedde, mortensen-2003-dr-hammer-herlufmagle. Ny claim: gedde-weak-links-round-2-2026-12 med præcise arkivmål (Fredrikstad 1787 s. 738–739 m.fl.) og Langeland-mål for Larsen-linjen.
 - Kontroller: compile --check, local links, integrity, compile, build, generated links — OK.
+
+## 2026-12-10 (runde 3) — Claude (projekttråd, opgave 2: mere info på alle noder) — DONE / HANDOFF
+
+- Branch: sloev/tree `claude/project-thread-gmogmx`, genstartet fra main efter merge af PR #4. Kun eksisterende noder og steder; ingen nye personer, ingen kanter ændret.
+- Gedde-linjen: Harbou 1897 (v-kleist.com/FG_allg/Kleist_in_Daenemark.pdf) læst for Christian Frederik von Kleists otte børn → løbebaner/ægteskaber på s_p434_0–6, s_p868_0 (gift 1771 m. grev F. C. Danneskiold-Samsøe), p435. Næstved Museum NÆM 1962:667: blyantsportræt 1834 af Margrethe Jahn g. v. Kleist, hang på Viborggård. Wikipedia (Christian Conrad Sophus Danneskiold-Samsøe) bekræfter Frederikke Louise som mor.
+- Andre linjer: Vosnæsgaard ejerrække/hovedbygning (danskeherregaarde.dk) → p72 + sted; Bogensholm G298 skifteliste: negativt fund for Gaardsted; Magleby Nor-inddæmning (dettabteland.dk) → stedpost Magleby. Langø i Wikipedia er Ulvsund-Langø (navnekollision, ikke brugt).
+- Kontroller: compile --check, local links, integrity (exit 0), compile, site/build, generated links (0 brudte). Genererede filer ikke committet.
+- Leads/negative fund: tree_private Ingest_me/gedde-and-other-lines-round3-2026-12-10.txt.
