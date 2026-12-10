@@ -15,4 +15,6 @@ src:
 - slaegten-wiel-1905-steffens
 ---
 
-Søn af Wiel Gedde og Wenche Malvina Michelet, født i Kristiania i marts 1894. *Norske Slægter* 1912 giver 3. marts; ifølge den private note giver *Slægten Wiel* 1905 den 5. marts. Dagen er uafklaret, til dåben er set.
+Søn af Wiel Gedde og Wenche Malvina Michelet, født i Kristiania i marts 1894. *Norske Slægter* 1912 giver 3. marts; *Slægten Wiel* 1905 giver den 5. marts. Dagen er uafklaret, til dåben er set.
+
+*Slægten Wiel* 1905-oplysningen er nu læst direkte i bogen (trykt s. 185–187).

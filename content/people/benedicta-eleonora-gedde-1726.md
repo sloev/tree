@@ -1,0 +1,22 @@
+---
+id: "benedicta-eleonora-gedde-1726"
+schema: person/v1
+name: "Benedicta Eleonora Gedde"
+sex: "F"
+born: "1726-05-19"
+died: "1783-03-17"
+line: "gedde"
+father: "p864"
+mother: "p865"
+spouse: "johann-daniel-kreber-1719"
+living: false
+conf: "probable"
+src:
+  - "pht-1936-slaegten-kreber"
+---
+
+Ældste datter af generalmajor Samuel Christoph Gedde og Marie Elisabeth Pechernaut de la Remière, og dermed søster til Hans Christopher Gedde (ane 432). Gift 16. juni 1751 i hjemmet på Amalienborg Plads med Johann Daniel Kreber, senere generalløjtnant.
+
+**Delvist dokumenteret (trykt slægtsoversigt med arkivhenvisninger).** PHT 1936 giver fødselsdatoen efter Gamle Enkekasse nr. 1458 og vielsen efter Garnisons Kirkebog. Kirkebogen og enkekassens protokol er ikke set direkte. Thisets stamtavle i PHT 1882 har ifølge PHT 1936 dødsdatoen fejlagtigt som bryllupsdag.
+
+Hendes brordatter Øllegaard Sophia Elisabeth Gedde (datter af Hans Christopher) blev universalarving efter sønnen Christoph Daniel von Kreber (1755–1840).
