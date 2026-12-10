@@ -1,0 +1,53 @@
+---
+id: "gedde-kleist-rosenkrantz-krag-juel-ancestry"
+schema: claim/v1
+branch: "Kleist–Gedde"
+title: "Sophie Rosenkrantz' forfædre: Rosenkrantz, Krag og admiral Niels Juel"
+status: "partial"
+validation: "moderate"
+person_ids:
+  - "p869"
+  - "p1738"
+  - "p1739"
+  - "p3476"
+  - "p3477"
+  - "p3478"
+  - "p3479"
+  - "p6952"
+  - "p6953"
+  - "p6954"
+  - "p6956"
+  - "p6957"
+  - "p6958"
+  - "p6959"
+  - "p13904"
+  - "p13905"
+sources:
+  - "harbou-1897-von-kleist-denmark"
+  - "Dansk biografisk Lexikon XIV, s. 196 (Rosenkrantz, Christian): https://runeberg.org/dbl/14/0198.html"
+  - "Dansk biografisk Lexikon XIV, s. 250 (Rosenkrantz, Jens): https://runeberg.org/dbl/14/0252.html"
+  - "Dansk biografisk Lexikon XIV, s. 256 (Rosenkrantz, Jørgen): https://runeberg.org/dbl/14/0258.html"
+  - "Dansk biografisk Lexikon XIV, s. 223–224 (Rosenkrantz, Holger): https://runeberg.org/dbl/14/0225.html"
+  - "Dansk biografisk Lexikon IX, s. 439–440 (Krag, Niels; Krag, Otte): https://runeberg.org/dbl/9/0441.html"
+  - "Dansk biografisk Lexikon VIII, s. 592–604 (Juel, Niels): https://runeberg.org/dbl/8/0596.html"
+  - "Dansk biografisk Lexikon IX, s. 220 (Kleist, Christian Adam): https://runeberg.org/dbl/9/0222.html"
+---
+
+# Sophie Rosenkrantz' forfædre — Rosenkrantz, Krag og admiral Niels Juel
+
+**Claim:** Sophie Rosenkrantz (gift 1741 med Christian Adam von Kleist, Frederikke Louise Dorthea von Kleists oldemor) var datter af gehejmeråd Christian Rosenkrantz til Skovsbo og Frederikke Louise Krag. Via moderen nedstammer hun fra gehejmeråd Niels Krag og Sophie Juel og dermed fra admiral **Niels Juel** (1629–1697), sejrherren fra Køge Bugt 1677, og Margrethe Ulfeldt. Via faderen nedstammer hun fra Jens Rosenkrantz, rentemester Jørgen Rosenkrantz til Kjeldgaard og rigsråd og teolog Holger Rosenkrantz (1574–1642).
+
+**Evidence:**
+- DBL IX, s. 220: Christian Adam von Kleist blev gift 9. nov. 1741 med Sophie Rosenkrantz, "en Datter af Gehejmeraad Christian R. til Skovsbo". Harbou 1897 tilføjer moderen Frederikke Louise Krag.
+- DBL XIV, s. 196: Christian Rosenkrantz (1672–1736) var søn af Jens Rosenkrantz; gift 2) 28. april 1719 med Frederikke Louise Krag (1696–1766), "Datter af Gehejmeraad Niels K.".
+- DBL IX, s. 439: Niels Krag blev gift 8. feb. 1682 med Sophie, "ældste Datter" af Niels Juel; hans far var Otte Krag, og hans morbror var Oluf Rosenkrantz.
+- DBL VIII, s. 594: Niels Juel blev gift 1661 med Margrethe Ulfeldt (1641–1703), datter af Knud Ulfeldt til Svendstrup og Vibeke Podebusk.
+- DBL XIV, s. 250 og 256: Jens Rosenkrantz var søn af Jørgen Rosenkrantz til Kjeldgaard, som var søn af Holger Rosenkrantz og gift 1637 med Christence Juel.
+
+**Kanter, der er slutninger (ikke direkte kildeudsagn):** Christian Rosenkrantz → Dorthe Friis (moderen udledt af Jens' første ægteskab, der sluttede 1681; Holbek siger det direkte); Jens → Christence Juel; Niels Krag → Anne Rosenkrantz (understøttet af morbroderen Oluf); Sophie Juel → Margrethe Ulfeldt; Jørgen → Sophie Brahe. I alle tilfælde er moderen farens eneste kendte hustru i barnets fødselsår.
+
+**Konflikt:** Harbou 1897 giver Sophie Rosenkrantz fødselsåret 1714, men forældrene blev først gift 1719. Holbek giver 1724, og det passer med dødsalderen 46 år i 1770. Moderkanten står fast efter Harbou; fødselsåret er ikke ændret.
+
+**Missing:** Sophie Rosenkrantz' dåb (ca. 1724, sandsynligvis Rynkeby eller Odense); Holbeks fødselsår 1664 for Sophie Juel; Dorthe Friis' fødselsår; DBL V, s. 441 (Mogens Friis); DBL VIII, s. 571 (Jens Juel).
+
+**Next:** Rynkeby sogns kirkebog for Rosenkrantz-børnenes dåb 1720–1725; Danmarks Adels Aarbogs stamtavler over Rosenkrantz og Krag som uafhængig kontrol; Holmens Kirke for Niels Juels begravelse.
