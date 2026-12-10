@@ -502,3 +502,13 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Work: reviewed current public claim state and active Gerda/Kresten and Evald/Karen documentary questions. No original Danish archival page was available for defensible image-level verification; no public claim, person record, source record, generated site file, date, identity, relationship or confidence field changed.
 - Privacy: no private vault, encrypted plaintext, DNA/match material, raw captures, page images or living-person identifiers accessed.
 - Next: continue only from original archival images or independently verifiable public-safe sources; preserve evidence/inference separation.
+
+## 2026-12-10 — Claude (projekttråd "Enrich existing gedde tree nodes") — DONE / HANDOFF
+
+- Repository/branch: sloev/tree, `claude/project-thread-gmogmx` (PR til main efter brugerens ønske). Scope: kun eksisterende Gedde-noder; ingen nye personer, ingen ændrede forældre-/ægtefællekanter.
+- Kilder læst (PDF-/HTML-tekstlag via webhentning, ikke visuel sidekontrol): Tychsen 1893 (ronlev.dk/bibliotek/2992.pdf) nr. 141, 244, 265; Liebe/Borgstrøm (slaegtsbibliotek.dk/910571.pdf) opslag Gedde, Salomon s. 309; C. J. Anker, PHT 1883 (tidsskrift.dk artikel 79804) selvbiografi nr. 9; KB LOAR/DANER portrætpost 1902/39992; lokalhistoriewiki "Hans Christopher Gedde" (kun som tolkningshjælp).
+- Fund: p432 dødsdom 1808 efter Københavns kapitulation, ændret til afsked i nåde 1809 (ny claim `hans-christopher-gedde-1808-doedsdom`, moderate); p432 generalkvartermester 1788 (identifikation, ikke navnebelæg); p864 hustru Marie Elisabeth Puychernault de la Ramière + Tychsen-karrieredatoer; s_p216_0 født 15.3.1810, død 11.2.1880 København (Liebe/Borgstrøm + KB-katalog), portrætfoto findes; Salomon Gedde udnævnt til generalmajor 3 dage efter sin død (claim-tilføjelse).
+- Ikke fundet: p108 Ove Frederik Christophers død (13.10.1864 kun fra sekundært indeks); Danske Jurister bind II ikke lokaliseret. Frederik Christopher Gedde har en PolSys-politikerpost (polsys.sikt.no 46623), men indholdet kunne ikke læses.
+- Kontroller: compile_content --check, check_local_links, check_integrity (exit 0), compile_content, site/build, check_generated_links (0 brudte). Genererede filer er ikke committet.
+- Privacy: ingen DNA-/matchdata, private vault eller nulevende personer berørt.
+- Next: domsakten 1808 (Generalauditøratet/Krigskancelliet); visuel kontrol af Tychsen s. 30; dåb 15.3.1810 og begravelse 1880 for Vilhelm; rettighedsvurdering af KB-portrættet før lokal kopi.

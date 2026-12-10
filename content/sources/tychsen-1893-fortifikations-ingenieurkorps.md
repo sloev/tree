@@ -10,7 +10,7 @@ source_type: "militærhistorisk personaloversigt"
 original_url: "https://www.ronlev.dk/bibliotek/2992.pdf"
 accessed: "2026-11-19"
 local_copy: null
-page_reference: "Trykt s. 54, nr. 413; alfabetisk register s. 132"
+page_reference: "Trykt s. 54, nr. 413; s. 17, nr. 141; s. 27, nr. 244; s. 29–30, nr. 265; alfabetisk register s. 132"
 ---
 ## Indhold og kildeværdi
 
@@ -24,3 +24,12 @@ Tychsen dokumenterer Nicolais far og militære karriere, men ikke hans ægteskab
 PDF fra Claus Rønlevs bibliotek:
 https://www.ronlev.dk/bibliotek/2992.pdf
 Titelbladet angiver V. E. Tychsen og 1893. Adgang kontrolleret 19. november 2026.
+
+## Yderligere opslag gennemset 10. december 2026
+
+Læst via PDF'ens tekstlag (OCR); enkelte datoer er forvanskede og gengives som de står.
+- **Nr. 141, Samuel Christoph v. Gedde, s. 17:** født 14/7 1691; værkbas 3/5 1710; generalkvartermester 23/8 1743; chef for fortifikationsetaten i Danmark 6/4 1744; generalmajor af infanteriet 16/10 1760; død 2/2 1766. Forældre og hustru nævnes ikke.
+- **Nr. 244, Christian v. Gedde, s. 27:** "Søn af S. C. v. Gedde (Løbe-Nr. 141)", født i Rendsborg 23/5 1729, død 31/10 1798.
+- **Nr. 265, Hans Christopher v. Gedde, s. 29–30:** "Søn af S. C. v. Gedde (Løbe-Nr. 141)", født i Oldenburg 23/6 1738; værkbas 7/8 1748; interimskommandant i København 24/9 1805; chef for Ingeniørkorpset 16/5 1806; "arresteret 1807 og af en i Anledning af Kjøbenhavns Kapitulation" [nedsat kommission] "dømt til at have sit Liv forbrudt 16/n 1808"; "Dommen af Kongen ændret til Afsked i Naade uden Pension 18/j 1809"; hustruen tillagt "en aarlig Pension af 1200 Rdl." ved kgl. resolution af 12/2 1809; død 1817 (dato ulæselig i OCR).
+
+Datoerne "16/n" og "18/j" skal kontrolleres mod den trykte side.
