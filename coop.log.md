@@ -554,3 +554,13 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Flettede PR #3, #4 og #5 til main. Konflikter i p432, p864, p108, p109 og coop.log.md løst ved at bevare begge sider (kilder, erhverv og brødtekst); p109 bruger PR #5's fødested/dødssted (Garnisons sogn, Herlufmagle).
 - Opfølgning fra PR #5's handoff: p869 Sophie Rosenkrantz' fødselsår sat til "ca. 1724" (Holbek + Scheel mod Harbous 1714; forældrene gift 1719); claimtekster opdateret. Den forældede Geni-sætning i p432 erstattet med henvisning til dåben i Fredrikstad 1778.
 - Åbent: Sophie Rosenkrantz' dåb (Rynkeby/Odense ca. 1724).
+
+## 2026-12-10 — Claude (projekttråd "Trace Caroline Gedde's Fischer descendants") — DONE / HANDOFF
+
+- Branch: sloev/tree `claude/project-thread-dqgnhk` (PR). Workstream 1 (Caroline Geddes Fischer-efterslægt i Danmark).
+- 47 nye personposter: Salomon Gedde (father p864, mother p865) og Catharina Elisabeth Qvist; Caroline Frideriche Wilhelmine Gedde × Jens Henrich Fischer; Bryrup-anerne Henrich (ca. 1677–1744) og Palle Fischer (1717–79); Carolines ti levendefødte børn; ægtefæller; barnebørn i Tycho-, Leonhard-, Hans Christoffer- og Ernst Christian-grenene; oldebørnene Lucie Fischer × Otto Frederik Arends og Johan Frederik Fischer × Olivia Lillelund. Eksisterende `fischer-frederik-ernst-fristedt-1846` fik forældrekanter og conf `probable` (var det ugyldige `secondary`).
+- Kilder læst (PDF-tekstlag via webhentning, ikke visuel sidekontrol): Arends 1934 (ronlev.dk/bibliotek/2564.pdf) trykt s. 7–31; GEDCOM-projektet person 14414 (Nicoline Baggesen); KB LOAR 1902/39075 (Johan Frederik Fischer portrætpost). Nye kilder: `gedcom-projektet-nicoline-baggesen-1804`, `kb-portraet-johan-frederik-fischer-1868`. Ny claim: `fischer-bryrup-gedde-efterslaegt-arends-1934` (moderate).
+- Datoer, hvor OCR gør dag/måned utydelig, er kun indført som år. Konflikter bevaret: Caroline født 1775 før forældrenes vielse 1784; Laura (1858) og Georg (1861) født før Leonhards 2. ægteskab 1863; Tychos dåb og død; Mathildes dåb. To Jacob Peter Mynster Fischer og to Mathilder holdt adskilt. Bryrup-Fischer ikke sammenlagt med p866.
+- Negativt: søgning efter uafhængige registre (Wiberg, Topsøe-Jensen, Blegdams Asyl) gav intet læsbart her.
+- Kontroller: compile --check, check_local_links (0 brudte), check_integrity (0 fejl; nye advarsler kun stednavne uden registermatch og kilder uden lokal kopi), compile, site/build, check_generated_links (0 brudte). Genererede filer ikke committet.
+- Next: Vindblæs 1800, Garnisons 1858, Trinitatis/Garnisons 1831; Torslev/Lendum/Hørby duplikater; Topsøe-Jensen for J. P. M. Fischer 1840; Fødselsstiftelsen 1775.
