@@ -33,6 +33,7 @@ Der oprettes ingen person for Regisse, Maren, Dorothea eller Ove Bjelke. Der opr
 
 - Ludvig Daae, «Italieneren Francesco Negris Reise i Norge 1664–1665», afsnit «I. Kantsler Ove Bjelkes Levnet, som Indledning», *Historisk Tidsskrift* (Norge), anden række, sjette bind (Kristiania: Den norske historiske Forening / Grøndahl, 1888). Wikisources artikeloversigt sætter trykket til scansiderne djvu 89–162 og forfatteren til Ludvig Daae. Indeksets `<pagelist 5=1 />` lægger trykt side = djvu-side minus 4, så scanside 95 svarer til trykt side 91. Selve sidetallet er ikke aflæst på papiret. Læst 2026-12-10: [scanside](https://no.wikisource.org/wiki/Side:Historisk_Tidsskrift_(Norway),_Anden_R%C3%A6kke,_sjette_Bind_(1888).djvu/95), [artiklen](https://no.wikisource.org/wiki/Italieneren_Francesco_Negris_Reise_i_Norge_1664%E2%80%931665), [indekset](https://no.wikisource.org/wiki/Indeks:Historisk_Tidsskrift_(Norway),_Anden_R%C3%A6kke,_sjette_Bind_(1888).djvu).
 - Ordlyden ovenfor er taget fra den transskriberede scanside, ikke fra et referat.
+- Wikisources artikelhoved sætter forfatteren til Ludvig Daae og scansiderne til djvu 89–162. Det er læst i artikelwikiteksten samme dag, ikke kun i indholdsfortegnelsen.
 
 ## Missing
 
