@@ -580,3 +580,10 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Negativt: ingen indførsel "Christensen, Jørgen" i indekset passer på p126 (død 1895). De 14 "told"-aner er stadig uden kirkebogsbelæg.
 - Kontroller: compile --check, check_local_links (0 brudte), check_integrity (0 fejl), compile, site/build, check_generated_links (0 brudte). Genererede filer ikke committet.
 - Handoff: hvis p127 skal have fuld dødsdato, indsæt "1890-09-14" med indekset som kilde efter kirkebogskontrol; Lindelse kirkebog for 1794/1800.
+
+## 2026-12-10 — DONE: round 3 deeper history (Brahe, Bille, Ulfeldt, Rosenkrantz to 1477); PHT 1894 Gedde lead
+
+- Agent: Claude; branch `claude/project-thread-2f3vzz` (new PR from main).
+- 10 new persons (p55617, p55621, p27837, p55672, p55673, p111232, p111240, p111242, p222464, p444928); edges added on p27810, p55620, p27836, p13918, p55616, p27808; p55622 corrected to Falk Mogensen Gjøe (d. 1554).
+- Gedde claim: PHT personregister points to PHT 1894 p. 315–316 (ritmester Christian, "Anna f. Geider", Jacob Ernst, Benedicte Eleonore). Not readable from this environment; logged as lead only.
+- Checks: compile --check OK; see PR for full run.
