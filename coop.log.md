@@ -630,3 +630,10 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 
 - Source: user-supplied scan of PHT 3. rk. 3. bd. pp. 312–390 in tree_private/Ingest_me; p. 315 read visually at 600 dpi.
 - Changed: p1728 died 1705-05-02 Møn (ritmester, Hestgarden); p1729 renamed Anna Geider (ca. 1648 – after 1737), Charlotte von Geidern kept as tradition; s_p1728_0 at Kobberstad, Toten 1737; claim updated (Jacob Ernst excluded, Benedicte Eleonore died 17.8.1783).
+
+## 2026-12-10 — Claude (projekttråd "Merge PRs and map private leads", runde 2) — DONE / HANDOFF
+
+- Flettede sloev/tree PR #6–#13 til main (konflikter kun i p435 og coop.log.md; begge sider bevaret). Alle kontroller grønne efter fletning.
+- Ingest-tragt: publish/ready i tree_private blev sammenholdt med content/. To færdige, offentligt sikre filer manglede i træet og er tilføjet uændret: claim `fredrikstad-1801-gedde-hushold` (FT1801 Fredrikstad, H.C. Geddes hus) og kilde `christoffer-giedde-gadda-1657-1664`. Digitalarkivet-siderne kunne ikke genlæses herfra (robots), så indholdet bygger på den tidligere private gennemgang.
+- Bevidst ikke publiceret: forældede staged versioner af p108, p432, lorenz-ove-identity m.fl. (træets versioner er nyere eller bevidst omskrevet); Hirsch-sporet for Ove Samuel (dækket af ove-samuel-gedde-cartography-lead).
+- Resten af Ingest_me er arkivbilleder til indfangning (Arkivalieronline/FamilySearch er blokeret herfra) eller dækkes af de kørende tråde; AI_review_queue behandles af Grok-agenten.
