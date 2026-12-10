@@ -38,7 +38,7 @@ Identifikationen er vurderet ud fra navn, alder, sogn og ægteskabelig stilling.
 
 - Skrøbelev sogns kirkebog, begravelse september 1890, som originalindførsel.
 - Jørgen Christensens (ane 126) død 1895. Blandt de fire indførsler "Christensen, Jørgen" i samme indeks (Longelse 1884, Rudkøbing 1893, Lindelse 1883, Bøstrup 1872) passer ingen på ham. Det er et afgrænset negativt fund i et sekundært indeks, ikke bevis for, at han døde uden for Langeland.
-- Indeksets afsnit J–Z kunne ikke læses, så søskendet Niels Rasmussen Jørgensen (begravet 1873), Marthe Christine Jørgensen (1878) og Larsen-navnene er ikke kontrolleret her.
+- Indeksets afsnit J–Z er nu læst (lokal PDF-kopi, 10.12.2026); fundene står i [Larsen-linjen i dødsindekset 1870–1899](langeland-doedsindeks-1870-1899-larsen-linjen.md). Søskendet Niels Rasmussen Jørgensen (født 5.12.1872, død 1873) står ikke i indekset under Jørgensen, Christensen eller Niels Rasmussen.
 - De 14 aner med konfidens "told" (a224, a225, a252–a255, a504, a505, a508, a509, a1008–a1011) har stadig ingen kirkebogsbelæg. Kirkebogsbilleder (Arkivalieronline), Link-Lives og FamilySearch kunne ikke nås.
 
 ## Next
@@ -46,4 +46,4 @@ Identifikationen er vurderet ud fra navn, alder, sogn og ægteskabelig stilling.
 1. Læs Skrøbelev kirkebogs begravelser 1890 og sammenhold med Bodils dåb 28.3.1829 (Magleby).
 2. Søg Jørgen Christensens død 1895 i Skrøbelev og, hvis han ikke findes der, i udvandrerprotokollerne og amerikanske kilder.
 3. Søg Christen Jørgensens dåb 1794 og Jørgen Christensens begravelse 1800 i Lindelse sogns kirkebog.
-4. Læs resten af dødsindekset 1870–1899 (Jørgensen, Larsen, Madsen) i en browser.
+4. Udført 10.12.2026: hele dødsindekset 1870–1899 er læst; se den nye claim.
