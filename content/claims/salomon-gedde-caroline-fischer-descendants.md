@@ -10,6 +10,7 @@ sources:
   - "salomon-gedde-fischer-descendants-arends-1934"
   - "augustenborg-krigergrave-fischer-1849"
   - "rigsarkivet-soldat-1848-1850-guide"
+  - "faste-artilleriofficerer-liebe-borgstrom"
 ---
 
 ## Claim
@@ -78,3 +79,7 @@ Fødselsdato, mor og familiekontekst peger på én og samme person, men original
 Rigsarkivets vejledning viser en konkret primærkildevej: Register over døde i krigen 1848–1850 (Robert Lemming, 1997–1998) er indscannet og kan læses i Søg i Samlingerne. Der findes desuden lazaretprotokoller under Forsvarets Lægekorps, arkivserien *Lazaretter Treårs-krigen og 1864* (1848–1895); protokollerne er ikke skannet og skal bestilles til læsesalen. Disse protokoller kan indeholde enhed, rang, sygdom samt indlæggelses-, udskrivnings- og dødsdatoer.
 
 **Foreløbig vurdering:** Den militære identifikation er nu væsentligt stærkere end den tidligere korte omtale i Arends, men den er fortsat baseret på sekundære sammenstillinger. Cohen-henvisningen og Rigsarkivets indscannede register giver en konkret, afgrænset næste kontrolopgave.
+
+## Udnævnt til generalmajor efter sin død (tilføjet 10.12.2026)
+
+Liebe og Borgstrøms artilleriofficer-biografier, opslaget "Gedde, Salomon" (trykt s. 309; OCR "Salonion"), oplyser: født 10. februar 1748 i København, død 25. januar 1809. Han var søn af generalmajor Samuel Christoph Gedde og Marie Elisabeth Puychernault de la Ramière og blev gift i 1784 med Catharina Elisabeth Quist. Han var kommandant i Frederiksstad fæstning fra 15. maj 1805 til sin død. Den 28. januar 1809, tre dage efter dødsfaldet, blev han udnævnt til generalmajor, "idet man på dette tidspunkt ikke var vidende om Geddes død". Kilde: `faste-artilleriofficerer-liebe-borgstrom`. Status: `delvist dokumenteret`; ingen kirkebog set.
