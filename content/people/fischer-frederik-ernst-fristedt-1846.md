@@ -5,8 +5,10 @@ name: "Frederik Ernst Fristedt Fischer"
 sex: "M"
 born: "1846-10-20"
 line: "gedde-collateral"
+father: "fischer-ernst-christian-1806"
+mother: "schmidt-frederikke-regine-1814"
 living: false
-conf: "secondary"
+conf: "probable"
 occ:
   - "Emigrated as a young man to the Cape Colony; worked in the diamond mines at Kimberley (Arends 1934, p. 23)."
 src:
