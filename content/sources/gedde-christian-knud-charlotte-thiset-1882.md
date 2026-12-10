@@ -90,3 +90,9 @@ Denne uenighed skal bevares som en egentlig genealogisk kildekonflikt. Thisets a
 | Anker/DBL | Traditionel datering omkring 1648–1707 |
 
 Det er ikke forsvarligt at vælge en enkelt fødsels- eller dødsdato, før mønstringsrullen, begravelsesindførslen og eventuelt skiftet er set direkte.
+
+## Læst på sidebilledet, 10.12.2026
+
+Artiklen er nu læst direkte i Google-scanningen af bindet på archive.org (personalhistori04juligoog, PDF-side 192–199 = trykt s. 170–175). Spørgsmålet (nr. 7, s. 170) er stillet af jægermester E. Schøller, Margaard; svaret s. 172–175 er underskrevet A. Thiset. Det bekræfter gengivelsen ovenfor ord for ord på de afgørende punkter: brevet af 17. februar 1782 fra "Generalmajor Hans Christoffer Gjedde" til "Kammerherre Bertouch" (s. 173, fodnote: "Gen. her. Selskabs Archiv (i Geheime Archivet)"), "Oberst Christian Gjedde, Commandant paa Møen, der døde 1707, 59 Aar gammel", gift med "Charlotte von Geidern fra Churland", søn af "Major Knud Gjedde, der faldt i »den ulykkelige Ulfeldske Krig«". Albert Skeels brev af 30. juli 1612 (trykt i *Ny Danske Magazin* 2. bd. s. 51–52) siger: "Knud Gjedde, Brostrup Gjeddes Søn, er skudt" (s. 174).
+
+Schøllers stamtavle "Til Side 170" er et udfoldeligt blad, som Google-scanningen kun har fanget delvis. De læselige felter stemmer med træets data for Salomon Gedde (f. 10/2 1748, † 25/1 1809, gift med Cathrine Elisabeth Quist). Tavlen nævner også en "Jacob Ernst Gjedde?" (f. 1720, † 8/11 1762) og en Cathrine Bolette (f. 1742), men felterne er beskåret, så de er ikke ført ind i træet. En hel kopi af tavlen kræver et andet eksemplar af bindet.
