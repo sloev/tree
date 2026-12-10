@@ -624,3 +624,9 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Ikke oprettet: Knap-børnene (født før forældrenes vielse 1900); ingen generationer efter børnebørnene (f. 1885–1901).
 - Kontroller: compile --check, check_local_links (0 brudte), check_integrity (0 fejl), compile, site/build, check_generated_links (0 brudte). Genererede filer ikke committet.
 - Next: Slægten Wiel s. 160–221 i fuld kopi; Fredrikshald fødte 1855–1867; Tønsberg 1812/1825; Store Heddinge birk 1726–48.
+
+
+## 2026-12-10 — DONE: PHT 1894 p. 315 read; Christian Gedde d. 2.5.1705, widow Anna Geider
+
+- Source: user-supplied scan of PHT 3. rk. 3. bd. pp. 312–390 in tree_private/Ingest_me; p. 315 read visually at 600 dpi.
+- Changed: p1728 died 1705-05-02 Møn (ritmester, Hestgarden); p1729 renamed Anna Geider (ca. 1648 – after 1737), Charlotte von Geidern kept as tradition; s_p1728_0 at Kobberstad, Toten 1737; claim updated (Jacob Ernst excluded, Benedicte Eleonore died 17.8.1783).
