@@ -22,6 +22,31 @@ person_ids:
   - "p6959"
   - "p13904"
   - "p13905"
+  - "p13906"
+  - "p13907"
+  - "p27812"
+  - "p13908"
+  - "p13909"
+  - "p13912"
+  - "p13914"
+  - "p13915"
+  - "p27830"
+  - "p27828"
+  - "p27829"
+  - "p13916"
+  - "p13918"
+  - "p13919"
+  - "p27836"
+  - "p27808"
+  - "p27809"
+  - "p55616"
+  - "p55618"
+  - "p55619"
+  - "p27810"
+  - "p27811"
+  - "p55620"
+  - "p55622"
+  - "p55623"
 sources:
   - "harbou-1897-von-kleist-denmark"
   - "Dansk biografisk Lexikon XIV, s. 196 (Rosenkrantz, Christian): https://runeberg.org/dbl/14/0198.html"
@@ -39,7 +64,7 @@ sources:
 
 **Evidence:**
 - DBL IX, s. 220: Christian Adam von Kleist blev gift 9. nov. 1741 med Sophie Rosenkrantz, "en Datter af Gehejmeraad Christian R. til Skovsbo". Harbou 1897 tilføjer moderen Frederikke Louise Krag.
-- DBL XIV, s. 196: Christian Rosenkrantz (1672–1736) var søn af Jens Rosenkrantz; gift 2) 28. april 1719 med Frederikke Louise Krag (1696–1766), "Datter af Gehejmeraad Niels K.".
+- DBL XIV, s. 196: Christian Rosenkrantz (1672–1736) var søn af Jens Rosenkrantz; gift 2) 28. april 1719 med Frederikke Louise Krag (1696–1766), datter af gehejmeråd Niels Krag.
 - DBL IX, s. 439: Niels Krag blev gift 8. feb. 1682 med Sophie, "ældste Datter" af Niels Juel; hans far var Otte Krag, og hans morbror var Oluf Rosenkrantz.
 - DBL VIII, s. 594: Niels Juel blev gift 1661 med Margrethe Ulfeldt (1641–1703), datter af Knud Ulfeldt til Svendstrup og Vibeke Podebusk.
 - DBL XIV, s. 250 og 256: Jens Rosenkrantz var søn af Jørgen Rosenkrantz til Kjeldgaard, som var søn af Holger Rosenkrantz og gift 1637 med Christence Juel.
@@ -51,3 +76,14 @@ sources:
 **Missing:** Sophie Rosenkrantz' dåb (ca. 1724, sandsynligvis Rynkeby eller Odense); Holbeks fødselsår 1664 for Sophie Juel; Dorthe Friis' fødselsår; DBL V, s. 441 (Mogens Friis); DBL VIII, s. 571 (Jens Juel).
 
 **Next:** Rynkeby sogns kirkebog for Rosenkrantz-børnenes dåb 1720–1725; Danmarks Adels Aarbogs stamtavler over Rosenkrantz og Krag som uafhængig kontrol; Holmens Kirke for Niels Juels begravelse.
+
+## Udvidelse 10. december 2026 (anden runde)
+
+25 nye forfædre er indsat fra DBL-artiklerne om Jens Juel (VIII, s. 571), Mogens Friis (V, s. 441–443), Holger Rosenkrantz til Glimminge (XIV, s. 231–233), Knud Ulfeldt (XVIII, s. 43–44), Jørgen Rosenkrantz (1523–96) (XIV, s. 251–253) og Axel Brahe (II, s. 587–588).
+
+- **Tycho Brahe:** Sophie Brahe (gift 1598 med Holger den lærde) var datter af Axel Brahe, søn af Otte Brahe til Knudstrup, så astronomen Tycho Brahe var hendes farbror. Moderen Mette Gjøe er udledt af kronologien.
+- **Knud Ulfeldt** faldt 28. sept. 1657 ved Sibbarp i Skåne; hans hustru Vibeke Podebusk er Margrethe Ulfeldts mor ifølge DBL VIII, s. 594.
+- **Jørgen Rosenkrantz (1523–96)** blev forældreløs i Lübeck 1525, studerede i Wittenberg og fik et stille bryllup i 1559, fordi Christian III netop var død. DBL kalder Holger "den lærde" hans søn.
+- **Holger til Glimminge** er identificeret som Anne Rosenkrantz' far via DBL's "Holger R. til Glimminge" og morbroderen Oluf; markeret *sandsynlig*. Moderen Lene Gyldenstjerne er udledt, fordi andet ægteskab var barnløst.
+- **Dorthe Friis' mor er ukendt** (Anne Sehested eller Anna Maria von Offenberg, afhængigt af fødselsåret); ingen kant er indsat.
+

@@ -511,3 +511,13 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Sources: Dansk biografisk Lexikon (Bricka) via runeberg.org, pages cited per record; Dansk Biografisk Leksikon (lex.dk) for p865; Finn Holbek database as secondary only. Inferred mother edges labelled in each body text.
 - Checks: compile_content --check OK; check_local_links 0 broken; check_integrity warnings only; compile + site build OK; check_generated_links 0 broken. Bulletin entry is produced by CI on merge; not yet verified.
 - Open: Sophie Rosenkrantz baptism (1714 vs 1724); Pechernaut de la Remière parentage; Schubart/Woldenberg parents.
+
+
+## 2026-12-10 — DONE: Gedde line before 1691 entered in the tree; 25 further DBL-sourced ancestors
+
+- Agent: Claude; branch `claude/project-thread-2f3vzz` (PR 3).
+- Gedde surname line: new persons p1728 Christian Gedde (probable), p1729 Charlotte von Geidern (probable), p3456 Major Knud Gedde (possible), s_p1728_0 Frederik Wilhelm Gedde (probable). p864 now has parents. Key new citation: DBL 1st ed. V p. 586 (Samuel Christoph Gedde), which names Christian (1648–1707) and Charlotte von Geidern of Courland nobility; also exact dates for p865 (29.7.1705–6.9.1751). Claim: gedde-line-before-1691-christian-charlotte-knud.
+- No edge from p867 to Frederik Wilhelm (hypothesis retained).
+- Noble lines: 25 persons (Juel, Friis, Krag, Rosenkrantz of Glimminge and Rosenholm, Ulfeldt, Podebusk, Brahe, Gjøe, Lange), all page-cited to DBL on Runeberg; inferred mothers labelled.
+- Checks: compile --check, local links 0 broken, integrity warnings only (place-register matches, claim free-text sources), compile + build, generated links 0 broken.
+- Blocked from this environment: slaegtsbibliotek PDFs, FamilySearch, Geni, finnholbek.dk, genealogi.dk PDFs, Wikipedia. Stambog 1693 and the 1782 original letter remain unread.
