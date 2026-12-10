@@ -18,4 +18,6 @@ src:
 - slaegten-wiel-1905-steffens
 ---
 
-Søn af Hans Christopher Gedde og Cathrine Emilie Wiel. Folketællingen 1865 har ham som "Christoffer Ove Fredrik", født 1857. *Norske Slægter* 1912 giver 13. september 1856 og kalder ham grosserer i Stockholm; ifølge den private note giver *Slægten Wiel* 1905 den 15. september 1856 (agent i Stockholm). Dagen er uafklaret.
+Søn af Hans Christopher Gedde og Cathrine Emilie Wiel. Folketællingen 1865 har ham som "Christoffer Ove Fredrik", født 1857. *Norske Slægter* 1912 giver 13. september 1856 og kalder ham grosserer i Stockholm; *Slægten Wiel* 1905 giver den 15. september 1856 (agent i Stockholm). Dagen er uafklaret.
+
+*Slægten Wiel* 1905-oplysningen er nu læst direkte i bogen (trykt s. 185–187).
