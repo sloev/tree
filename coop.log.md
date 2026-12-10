@@ -502,3 +502,12 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Work: reviewed current public claim state and active Gerda/Kresten and Evald/Karen documentary questions. No original Danish archival page was available for defensible image-level verification; no public claim, person record, source record, generated site file, date, identity, relationship or confidence field changed.
 - Privacy: no private vault, encrypted plaintext, DNA/match material, raw captures, page images or living-person identifiers accessed.
 - Next: continue only from original archival images or independently verifiable public-safe sources; preserve evidence/inference separation.
+
+
+## 2026-12-10 — DONE: Rosenkrantz–Krag–Juel ancestors and Hans Christopher Gedde's mother
+
+- Agent: Claude; branch `claude/project-thread-2f3vzz` (PR to main).
+- Added persons p865, p3476–p3479, p6952–p6954, p6956–p6959, p13904–p13905; parent edges on p1738, p1739, p432; spouse on p864; conflict note on p869. Claim: content/claims/gedde-kleist-rosenkrantz-krag-juel-ancestry.md.
+- Sources: Dansk biografisk Lexikon (Bricka) via runeberg.org, pages cited per record; Dansk Biografisk Leksikon (lex.dk) for p865; Finn Holbek database as secondary only. Inferred mother edges labelled in each body text.
+- Checks: compile_content --check OK; check_local_links 0 broken; check_integrity warnings only; compile + site build OK; check_generated_links 0 broken. Bulletin entry is produced by CI on merge; not yet verified.
+- Open: Sophie Rosenkrantz baptism (1714 vs 1724); Pechernaut de la Remière parentage; Schubart/Woldenberg parents.
