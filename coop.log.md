@@ -521,3 +521,21 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Noble lines: 25 persons (Juel, Friis, Krag, Rosenkrantz of Glimminge and Rosenholm, Ulfeldt, Podebusk, Brahe, Gjøe, Lange), all page-cited to DBL on Runeberg; inferred mothers labelled.
 - Checks: compile --check, local links 0 broken, integrity warnings only (place-register matches, claim free-text sources), compile + build, generated links 0 broken.
 - Blocked from this environment: slaegtsbibliotek PDFs, FamilySearch, Geni, finnholbek.dk, genealogi.dk PDFs, Wikipedia. Stambog 1693 and the 1782 original letter remain unread.
+
+## 2026-12-10 — Claude (projekttråd "Enrich existing gedde tree nodes") — DONE / HANDOFF
+
+- Repository/branch: sloev/tree, `claude/project-thread-gmogmx` (PR til main efter brugerens ønske). Scope: kun eksisterende Gedde-noder; ingen nye personer, ingen ændrede forældre-/ægtefællekanter.
+- Kilder læst (PDF-/HTML-tekstlag via webhentning, ikke visuel sidekontrol): Tychsen 1893 (ronlev.dk/bibliotek/2992.pdf) nr. 141, 244, 265; Liebe/Borgstrøm (slaegtsbibliotek.dk/910571.pdf) opslag Gedde, Salomon s. 309; C. J. Anker, PHT 1883 (tidsskrift.dk artikel 79804) selvbiografi nr. 9; KB LOAR/DANER portrætpost 1902/39992; lokalhistoriewiki "Hans Christopher Gedde" (kun som tolkningshjælp).
+- Fund: p432 dødsdom 1808 efter Københavns kapitulation, ændret til afsked i nåde 1809 (ny claim `hans-christopher-gedde-1808-doedsdom`, moderate); p432 generalkvartermester 1788 (identifikation, ikke navnebelæg); p864 hustru Marie Elisabeth Puychernault de la Ramière + Tychsen-karrieredatoer; s_p216_0 født 15.3.1810, død 11.2.1880 København (Liebe/Borgstrøm + KB-katalog), portrætfoto findes; Salomon Gedde udnævnt til generalmajor 3 dage efter sin død (claim-tilføjelse).
+- Ikke fundet: p108 Ove Frederik Christophers død (13.10.1864 kun fra sekundært indeks); Danske Jurister bind II ikke lokaliseret. Frederik Christopher Gedde har en PolSys-politikerpost (polsys.sikt.no 46623), men indholdet kunne ikke læses.
+- Kontroller: compile_content --check, check_local_links, check_integrity (exit 0), compile_content, site/build, check_generated_links (0 brudte). Genererede filer er ikke committet.
+- Privacy: ingen DNA-/matchdata, private vault eller nulevende personer berørt.
+- Next: domsakten 1808 (Generalauditøratet/Krigskancelliet); visuel kontrol af Tychsen s. 30; dåb 15.3.1810 og begravelse 1880 for Vilhelm; rettighedsvurdering af KB-portrættet før lokal kopi.
+
+## 2026-12-10 (runde 2) — Claude (projekttråd, opgave 2: historier/værker/portrætter) — DONE / HANDOFF
+
+- Branch: sloev/tree `claude/project-thread-gmogmx` (PR #4). Kun eksisterende noder; ingen nye personer, ingen kanter ændret.
+- Nye kilder (tekstlag via webhentning; ingen visuel sidekontrol): KB LOAR portrætposter 1902/39991, 1902/37570; Mortensen, Præstø Amts Årbog 2003 (slaegtsbibliotek.dk/907937.pdf); Wikipedia "Viborggård, Næstved Municipality"; Fra Ribe Amt 1904 s. 139–149 (tidsskrift.dk 76667); Digitalarkivet Garnisonsmenigheten konf. 1839 (pk00000002904364) og FT1801 Fredriksten (pf01058190000213); Kartverket mapId 2437, 2445, 2495, 6109, 5921/5924/5939; Weilbach Samuel Christoph Gedde; Tychsen nr. 265 (yderligere karrieretrin).
+- Fund: p109 datoer 12.3.1815–9.1.1893 + portræt; p108 arvede Viborggård 1862 efter testamente 4.6.1825 (artiklens 1806-dødsår for moderen er forkert og markeret som konflikt); s_p434_0 gravminde/ sogneforstanderskab; s_p108_2 ejer af Viborggård 1901 (foreløbigt spor); s_p54_0 forfatter af artikel 1904 (stærk identifikation); frederik-christopher-gedde hustru Andrea Johanne Samsing, søn Ove Gregers f. 19.1.1823 (kirkebog vs. Norske Slægter 1825); p216 FT1801 Ove Gedde premierløjtnant (arbejdshypotese) + Mil nr 86 (1805); p432 Syvårskrigen 1758–61, direktør for geografisk opmåling 1796–1802, kort 1787; p864 Weilbach-værker + Kartverket-kort 1750/1753.
+- Negative/åbne: "Eilert Woldemar Preben Ramm Gedde" er sandsynligvis en katalogfejl (Gedde + Ramm), ingen person oprettet. Borre-familien Gedde (Falkensteen, 1840'erne–1890'erne) er en navnekollision, ikke beslægtet. Portrætter ikke kopieret lokalt (rettigheder ukontrollerede).
+- Kontroller: compile --check, local links, integrity (exit 0), compile, site/build, generated links (0 brudte). Genererede filer ikke committet.

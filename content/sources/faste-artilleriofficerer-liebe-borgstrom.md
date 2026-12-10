@@ -23,3 +23,9 @@ Dette er en uafhængig dansk militærbiografisk sammenstilling, som støtter Ove
 Danskernes Historie Online, PDF:
 https://slaegtsbibliotek.dk/910571.pdf
 Adgang kontrolleret 19. november 2026.
+
+## Opslaget "Gedde, Salomon" (gennemset 10. december 2026)
+
+PDF'ens tekstlag har et opslag "Gedde, Salonion" [Salomon] på trykt s. 309 (OCR "3o9"). Det oplyser: "Søn af generalmajor Samuel Christoph Gedde og hustru Marie Elisabeth Puychernault de la Ramiére"; "Født lo/2 1748 i København, død 25/1 18o9"; "Gift 1784 med Catharina Elisabeth Quist"; kommandant i Frederiksstad fæstning 15/5 1805–25/1 1809; og den 28/1 1809 "nævnt til generalmajor, idet man på dette tidspunkt ikke var vidende om Geddes død".
+
+Bemærk: sidetallet 309 passer ikke med den tidligere sidehenvisning "bind 2, s. 509–510" for Ove Samuel og Vilhelm. Det er ikke afklaret, om PDF'en rummer flere bind, eller om den tidligere henvisning er fejl.
