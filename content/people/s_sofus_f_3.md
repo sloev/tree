@@ -4,7 +4,9 @@ schema: person/v1
 name: "Jørgen Petersen"
 sex: "M"
 born: "1904-09-20"
+died: "1988-07-13"
 bplace: "Nybøl"
+dplace: "Nybøl sogn"
 line: "maternal"
 father: "sofus_f"
 mother: "sofus_m"
@@ -14,6 +16,7 @@ conf: "record"
 occ:
   - "Gårdmand, Nybøl (1930)"
 src:
+  - "Ulkebøl Lokalhistoriske Arkiv, «HP slægtstræ», I1899 — https://www.ulkeboelarkiv.dk/slaegt/index.php?route=%2Fslaegt%2Ftree%2Ftree2%2Findividual%2FI1899%2FJorgen-Petersen (set 2026-12-10; tilføjede felter: died, dplace)"
   - "AO:Folketælling 1921, Nybøl (bsid 85824)"
   - "AO:Nybøl kirkebog 1880–1931, dåb 1904 nr. 12 (bsid 202179, billede 90)"
   - "AO:Folketælling 1930, Nybøl sogn, skema 4, familie 3 (bsid 108949, billede 18)"
