@@ -23,6 +23,7 @@ sources:
   - "Riksarkivets topografiske katalog, Arendal: Croquie af Arendal havn og løb (1816), Havnedir-B XXIX-4: https://asta-content-repo.s3.eu-north-1.amazonaws.com/cd839c43-0051-48f5-ba9b-2a5019907cd7-2.pdf"
   - "Norsk kunstnerleksikon, Nicolai Wilhelm Gedde: https://nkl.snl.no/Nicolai_Wilhelm_Gedde"
   - "Rigsarkivet, Militær og forsvar — Ingeniørkorpsets norske arkiv: https://arkivalieronline.rigsarkivet.dk/da/other/other-collection/81"
+  - "kartverket-gedde-kort-1750-1805"
 ---
 
 # Ove Samuel Gedde og de norske opmaalingskort — foreløbigt kartografisk spor
@@ -247,3 +248,7 @@ En sammenstilling af Riksarkivets topografiske kataloger med biografiske kilder 
 Den samlede kildepost er `gedde-familie-korttradition-tre-generationer-1743-1802.md`, med direkte links til Riksarkivets kataloger og biografiske kilder.
 
 **Vigtig sondring:** Dette er et stærkt fund om familiens militære kort- og ingeniørtradition. Det må ikke bruges som indirekte bevis for, at Ove Samuel tegnede 1796- eller 1805-kortene. De katalogførte attributioner skal stadig efterprøves i originalerne.
+
+## Tilføjelse 10.12.2026: tredje kort fra 1805
+
+Kartverkets kvadratmilkort "Mil nr 86" (1805, 1:10.000, mapId 6109) fører "O. von Gedde" som kartograf. Det er et tredje kort fra 1805 i samme målestok som 32C-6-øst/vest, og det passer med Ove Samuel. Tychsen (1893) giver hans far titlen "Direkteur for Norges geografiske Opmaaling 1796—1802". Tre kvadratmilkort fra 1805 (Mil nr 262, 263, 272) fører "Gedde, Eilert Woldemar Preben Ramm". Det er sandsynligvis to navne slået sammen i katalogfeltet, Gedde og officeren Eilert Waldemar Preben Ramm. Signaturerne er ikke set. Status uændret: `foreløbigt spor`.
