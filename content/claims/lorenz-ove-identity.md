@@ -19,7 +19,9 @@ sources:
 
 ## Identitet og dato
 
-Ove Samuel Geddes identitet rummer fortsat en uløst datokonflikt: 1778 mod 1788 samt 28. februar mod 28. maj. Harbou (1897) angiver 28. februar 1778; Liebe/Borgstrøm angiver 28. maj 1778; Anker (1885) har i OCR-teksten 28. maj 1788. Den oprindelige dåbsindførsel og begravelsesindførsel skal afgøre, om der var én eller to personer med navnet Ove Samuel. Der oprettes ikke en ekstra person uden primærkilder.
+**Opdatering 10.12.2026:** Årstallet er afgjort af dåben i Fredrikstad i juni 1778, hvor faderen er major Hans Christopher Gedde; se [Ove Samuel Geddes dåb 1778](fredrikstad-1778-ove-samuel-gedde-daab.md). 1788 er en læse- eller trykfejl. *Meddelelser fra Krigsarkiverne* IV, s. 80, viser ham i december 1808 som "Kapitajn ved Kronens Regiment" (registret: "Gedde, Ove Samuel, Stabskapitajn"). Dagen, 28. februar eller 28. maj, er stadig åben.
+
+Den ældre gennemgang: Ove Samuel Geddes identitet rummede en datokonflikt: 1778 mod 1788 samt 28. februar mod 28. maj. Harbou (1897) angiver 28. februar 1778; Liebe/Borgstrøm angiver 28. maj 1778; Anker (1885) har i OCR-teksten 28. maj 1788. Den oprindelige dåbsindførsel og begravelsesindførsel skal afgøre, om der var én eller to personer med navnet Ove Samuel. Der oprettes ikke en ekstra person uden primærkilder.
 
 ## Moderidentitet — rettet i stamtræet
 
