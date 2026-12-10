@@ -4,7 +4,9 @@ schema: person/v1
 name: "Asmus Petersen"
 sex: "M"
 born: "1901-12-03"
+died: "1982-07-31"
 bplace: "Nybøl"
+dplace: "Gråsten"
 line: "maternal"
 father: "sofus_f"
 mother: "sofus_m"
@@ -15,6 +17,7 @@ occ:
   - "Forkarl hos faderen, Påkjær, Nybøl (1930)"
   - "Hønseriejer, Nybøl (1940)"
 src:
+  - "Ulkebøl Lokalhistoriske Arkiv, «HP slægtstræ», I1898 — https://www.ulkeboelarkiv.dk/slaegt/index.php?route=%2Fslaegt%2Ftree%2Ftree2%2Findividual%2FI1898%2FAsmus-Petersen (set 2026-12-10; tilføjede felter: died, dplace)"
   - "AO:Folketælling 1930, Nybøl sogn, skema 5, familie 12 (bsid 108949, billede 23)"
   - "AO:Folketælling 1940, Nybøl sogn (bsid 228080, billede 143)"
 ---

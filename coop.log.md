@@ -554,3 +554,13 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Flettede PR #3, #4 og #5 til main. Konflikter i p432, p864, p108, p109 og coop.log.md løst ved at bevare begge sider (kilder, erhverv og brødtekst); p109 bruger PR #5's fødested/dødssted (Garnisons sogn, Herlufmagle).
 - Opfølgning fra PR #5's handoff: p869 Sophie Rosenkrantz' fødselsår sat til "ca. 1724" (Holbek + Scheel mod Harbous 1714; forældrene gift 1719); claimtekster opdateret. Den forældede Geni-sætning i p432 erstattet med henvisning til dåben i Fredrikstad 1778.
 - Åbent: Sophie Rosenkrantz' dåb (Rynkeby/Odense ca. 1724).
+
+## 2026-12-10 — Claude (projekttråd "Research Petersen–Paakjær line in Nybøl", arbejdsstrøm 4) — DONE / HANDOFF
+
+- Branch: sloev/tree `claude/project-thread-pqcx1r` (PR). Kun Paakjær/Sofus-linjen; ingen Gedde-noder rørt.
+- Ny tilgængelig kilde: Ulkebøl Lokalhistoriske Arkivs webtrees-database «HP slægtstræ» (ulkeboelarkiv.dk/slaegt, søgning `search-general&query=Paakjær`). Sekundær, uden viste kildehenvisninger. Ny source `ulkeboel-arkiv-hp-slaegtstrae`, ny source `kaer-halvoe-sander-larsen-2017`.
+- Fund: Maria Catharine Petersen (1.7.1868–19.9.1963) er datter af `sofus_ff`/`sofus_fm`, gift 6.4.1894 med Peter Petersen (1870–1950, Vestballegård, Stenderup), Hestehavegaard på Kær Halvø; seks børn tilføjet. «Asmus Sophus 21.6.1871» er hendes bror (død 1947). Paakjær-linjen er ført tilbage til Martin Petersen (død 1680) og Anne (1627–1693), plus Lorensen-, Nissen-, Zachariasen- og Dybbøl-Petersen-aner.
+- 45 nye personer (`pk_*`, conf probable/possible). Eksisterende Paakjær-noder fik kun felter, der manglede (født/død/sted, far/mor) med Ulkebøl-kilde. Ingen eksisterende værdi er ændret. Konflikter står i claimen `paakjaer-petersen-ulkeboel-slaegtsdatabase-2026-12`.
+- Åbent: dobbeltnode `g_sofus_petersen_paakjaer` = `sofus` (ikke flettet); konflikter for `sofus_ff` (født 24. eller 29.4.1832), `sofus_fmf` (Rasmus eller Asmus), `sofus_m` (død 1947 eller 1949), `sofus_mf` (gift 1860 eller 1861) og `sofus_mm` (født 22. eller 11.5.1834). Nybøl-kirkebøgerne (Arkivalieronline) kan ikke nås herfra.
+- Kontroller: compile --check, check_local_links, check_integrity (errors=0), compile, site/build, check_generated_links (0 brudte). Genererede filer er ikke committet.
+- Privacy: ingen DNA-, match- eller faderskabsdata. Ingen personer født efter 1913. Sofus' børn er fortsat «Privat person».
