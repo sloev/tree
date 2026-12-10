@@ -562,3 +562,9 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - 10 new persons (p55617, p55621, p27837, p55672, p55673, p111232, p111240, p111242, p222464, p444928); edges added on p27810, p55620, p27836, p13918, p55616, p27808; p55622 corrected to Falk Mogensen Gjøe (d. 1554).
 - Gedde claim: PHT personregister points to PHT 1894 p. 315–316 (ritmester Christian, "Anna f. Geider", Jacob Ernst, Benedicte Eleonore). Not readable from this environment; logged as lead only.
 - Checks: compile --check OK; see PR for full run.
+
+
+## 2026-12-10 — DONE: PHT 1894 p. 315 read; Christian Gedde d. 2.5.1705, widow Anna Geider
+
+- Source: user-supplied scan of PHT 3. rk. 3. bd. pp. 312–390 in tree_private/Ingest_me; p. 315 read visually at 600 dpi.
+- Changed: p1728 died 1705-05-02 Møn (ritmester, Hestgarden); p1729 renamed Anna Geider (ca. 1648 – after 1737), Charlotte von Geidern kept as tradition; s_p1728_0 at Kobberstad, Toten 1737; claim updated (Jacob Ernst excluded, Benedicte Eleonore died 17.8.1783).
