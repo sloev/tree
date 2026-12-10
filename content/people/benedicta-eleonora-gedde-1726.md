@@ -12,6 +12,7 @@ spouse: "johann-daniel-kreber-1719"
 living: false
 conf: "probable"
 src:
+  - "personalhistorisk-tidsskrift-1882-gjedde-stamtavle"
   - "pht-1936-slaegten-kreber"
 ---
 
@@ -22,3 +23,5 @@ src:
 Hendes brordatter Øllegaard Sophia Elisabeth Gedde (datter af Hans Christopher) blev universalarving efter sønnen Christoph Daniel von Kreber (1755–1840).
 
 Allerede jægermester C. E. A. Schøller rettede i *Personalhistorisk Tidsskrift* 1894, s. 315 (rettelser til 1882-stamtavlen): "Benedicte Eleonore G. * 17/3 1783, læs: † 17/3 1783". Dødsdatoen er altså bekræftet af to trykte kilder.
+
+**Modstridende kilder (fødselsdag):** Schøllers tavle 1882 har "f. 1726 9/5", PHT 1936 (efter Gamle Enkekasse) 19. maj 1726. Personposten følger 1936.
