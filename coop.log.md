@@ -554,3 +554,12 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Flettede PR #3, #4 og #5 til main. Konflikter i p432, p864, p108, p109 og coop.log.md løst ved at bevare begge sider (kilder, erhverv og brødtekst); p109 bruger PR #5's fødested/dødssted (Garnisons sogn, Herlufmagle).
 - Opfølgning fra PR #5's handoff: p869 Sophie Rosenkrantz' fødselsår sat til "ca. 1724" (Holbek + Scheel mod Harbous 1714; forældrene gift 1719); claimtekster opdateret. Den forældede Geni-sætning i p432 erstattet med henvisning til dåben i Fredrikstad 1778.
 - Åbent: Sophie Rosenkrantz' dåb (Rynkeby/Odense ca. 1724).
+
+## 2026-12-10 — Claude (projekttråd "Research Langeland Larsen line", arbejdsspor 5) — DONE / HANDOFF
+
+- Branch: sloev/tree `claude/project-thread-j3dgsx` (PR). Kun nye filer: kilde `langeland-death-index-1870-1899` og claim `langeland-larsen-line-source-check-2026-12`. Ingen personposter eller kanter ændret.
+- Tilgængelighedstest: Arkivalieronline-billeder, Link-Lives, FamilySearch, olischer.dk-mappe (kun enkeltfiler, ingen oversigt) ikke brugbare. Langeland-dødsindekset 1870–1899 kan læses, men kun A–Hansen (tekstgrænse ca. 120.000 tegn).
+- Fund: indeks "Clausen, Bodil Margrethe, fru, Henninge, Skrøbelev, 61. + 14/9-1890.(SK)" = sandsynligvis p127 (navn, alder, sogn, gift). Klæsø ligger i Lindelse sogn (Klæsøe 1915 s. 1), relevant for a252/a504. Bender 2024: 226 udvandrere fra Skrøbelev, 538 fra Magleby 1868–1909.
+- Negativt: ingen indførsel "Christensen, Jørgen" i indekset passer på p126 (død 1895). De 14 "told"-aner er stadig uden kirkebogsbelæg.
+- Kontroller: compile --check, check_local_links (0 brudte), check_integrity (0 fejl), compile, site/build, check_generated_links (0 brudte). Genererede filer ikke committet.
+- Handoff: hvis p127 skal have fuld dødsdato, indsæt "1890-09-14" med indekset som kilde efter kirkebogskontrol; Lindelse kirkebog for 1794/1800.
