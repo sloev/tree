@@ -1,3 +1,15 @@
+---
+id: "slaegtsbibliotek-921441-agerbaek-name-register-lead"
+schema: source/v1
+label: "Foreløbigt spor: navneregister i Slægtsbibliotek 921441"
+title: "Navneregister fra et delvist læst digitaliseret værk (mulig Agerbæk-slægt)"
+creator: "Danskernes Historie Online / Slægtsforskernes Bibliotek, katalog 921441"
+date: "1900-tallets begyndelse"
+source_type: "digitaliseret trykt slægtsbog, kun udvalgte sider læst"
+accessed: "2026-12-08"
+validation: "foreløbigt spor: fuld titel ikke bekræftet; ikke en kirkebog; ingen slægtskabskant"
+---
+
 # Foreløbigt spor: Navneregister fra digitaliseret slægtsbog (Slaegtsbibliotek 921441)
 
 **Status:** Foreløbigt spor / Arbejdshypotese  
