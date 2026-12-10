@@ -26,3 +26,8 @@ Under stamtavlen står, at den er udarbejdet efter egne annotationer, Benzons st
 PHT 1882 støtter dermed 28. maj 1778 og giver en tidlig, samlet oversigt over de tre brødre. Dens OCR-læsning af vielsesnoteringen er uklar og bør ikke bruges til at hævde 24. februar; Harbou (1897) anfører 24. juni 1806. PHT er et væsentligt modbelæg til *Norske Slægter* (1912), der anfører 1788, men samtidig kalder Ove Samuel den ældste søn og anfører Nicolai Wilhelm som født 1779. Fødselsåret bør fortsat ikke ændres i kanoniske persondata, før original kirkebog eller officerskort er aflæst.
 
 **Direkte kilde:** https://www.genealogi.dk/images/pht/1882/1882.pdf
+
+
+## Hele tavlen læst visuelt (10.12.2026)
+
+Den udfoldede tavle "Til Side 170" er nu læst i sin helhed på et fuldt eksemplar (genealogi.dk 1882.pdf, pdf-s. 179, staged privat). Kilder angivet under tavlen: "Efter egne Annotationer, Benzons Stamtavler, Lengnicks Uddrag af Kirkebøger, Geheime Arkivets personalhist. Samling med en Stamtavle over Slægten, udarbejdet af Godsforvalter Rasmussen paa Gisselfeld, og andre Stykker i samme Arkiv." Tavlen er brugt til at indsætte Frederik Wilhelm Geddes hustru og døtre (Ane Sophie og Øllegaard Sophie, forældrekant for p867), Samuel Christophs døtre Johanne Debora, Anna Christine og Cathrine Bolette, Christian Geddes (1729) syv børn og efterkommere i Kerteminde og Odense, Hans Christophers datter Øllegaard Sophie (1780–1849) og Ove Samuels døtre og svigersønner. Rettelser fra PHT 1894: Jacob Ernst udgår (= Ernst Jacob Gæde), og Benedicte Eleonores "* 17/3 1783" skal læses som dødsdato. Samuel Christophs datter med navnet "Sa[lome?] Jo[hanne?]" (f. 173?) og "En Datter (f. 1736, † 1746)" står ved tavlens fold og er ikke læst sikkert; de er ikke oprettet.
