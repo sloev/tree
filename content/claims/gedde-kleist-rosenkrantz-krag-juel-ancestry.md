@@ -71,7 +71,7 @@ sources:
 
 **Kanter, der er slutninger (ikke direkte kildeudsagn):** Christian Rosenkrantz → Dorthe Friis (moderen udledt af Jens' første ægteskab, der sluttede 1681; Holbek siger det direkte); Jens → Christence Juel; Niels Krag → Anne Rosenkrantz (understøttet af morbroderen Oluf); Sophie Juel → Margrethe Ulfeldt; Jørgen → Sophie Brahe. I alle tilfælde er moderen farens eneste kendte hustru i barnets fødselsår.
 
-**Konflikt:** Harbou 1897 giver Sophie Rosenkrantz fødselsåret 1714, men forældrene blev først gift 1719. Holbek giver 1724, og det passer med dødsalderen 46 år i 1770. Moderkanten står fast efter Harbou; fødselsåret er ikke ændret.
+**Konflikt:** Harbou 1897 giver Sophie Rosenkrantz fødselsåret 1714, men forældrene blev først gift 1719. Holbek giver 1724, og det passer med dødsalderen 46 år i 1770. Axel Scheels Rosenkrantz-artikel (Lokalhistoriewiki) giver også 1724–70. Moderkanten står fast efter Harbou; fødselsåret i personposten er sat til "ca. 1724", indtil dåben er set.
 
 **Missing:** Sophie Rosenkrantz' dåb (ca. 1724, sandsynligvis Rynkeby eller Odense); Holbeks fødselsår 1664 for Sophie Juel; Dorthe Friis' fødselsår; DBL V, s. 441 (Mogens Friis); DBL VIII, s. 571 (Jens Juel).
 

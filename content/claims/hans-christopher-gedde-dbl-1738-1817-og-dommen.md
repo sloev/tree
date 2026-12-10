@@ -34,7 +34,7 @@ Status: `to uafhængige trykte kilder for levetiden; selve dommen ikke set`.
 ## Hvad dette retter
 
 - Personposten havde kun årstallene 1738 og 1817 uden kilde. De er nu 23. juni 1738 og 9. marts 1817 med fødested Oldenburg.
-- Personpostens sidste sætning, at Geni er eneste kilde til faderskabet til Ove Samuel, er forældet: dåben i Fredrikstad 1778 nævner "hr Major Hans Christopher Gedde" som far. Se [Ove Samuel Geddes dåb 1778](fredrikstad-1778-ove-samuel-gedde-daab.md). Sætningen bør fjernes, når de åbne ændringer af personposten er flettet.
+- Personpostens sidste sætning, at Geni er eneste kilde til faderskabet til Ove Samuel, er forældet: dåben i Fredrikstad 1778 nævner "hr Major Hans Christopher Gedde" som far. Se [Ove Samuel Geddes dåb 1778](fredrikstad-1778-ove-samuel-gedde-daab.md). Sætningen er erstattet med en henvisning til dåben (ved sammenfletningen af PR #3–#5).
 
 ## Missing
 

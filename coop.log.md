@@ -548,3 +548,9 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Negativt: ingen kilde til Pechernaut-herkomsten; Kleist p434/p435 stadig kun Harbou; Arkivalieronline, Link-Lives og DFS ikke tilgængelige, så ingen kirkebogsbilleder læst.
 - Kontroller: compile --check, check_local_links (0 brudte), check_integrity, compile, site/build, check_generated_links (0 brudte) — alle OK. Genererede filer ikke committet.
 - Handoff: efter fletning af PR #3/#4 fjernes den forældede Geni-sætning i p432, og p869's fødselsår vurderes mod 1724-evidensen i audit-claimen.
+
+## 2026-12-10 — Claude (projekttråd "Merge PRs and map private leads") — DONE
+
+- Flettede PR #3, #4 og #5 til main. Konflikter i p432, p864, p108, p109 og coop.log.md løst ved at bevare begge sider (kilder, erhverv og brødtekst); p109 bruger PR #5's fødested/dødssted (Garnisons sogn, Herlufmagle).
+- Opfølgning fra PR #5's handoff: p869 Sophie Rosenkrantz' fødselsår sat til "ca. 1724" (Holbek + Scheel mod Harbous 1714; forældrene gift 1719); claimtekster opdateret. Den forældede Geni-sætning i p432 erstattet med henvisning til dåben i Fredrikstad 1778.
+- Åbent: Sophie Rosenkrantz' dåb (Rynkeby/Odense ca. 1724).
