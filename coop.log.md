@@ -615,3 +615,12 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Åbent: dobbeltnode `g_sofus_petersen_paakjaer` = `sofus` (ikke flettet); konflikter for `sofus_ff` (født 24. eller 29.4.1832), `sofus_fmf` (Rasmus eller Asmus), `sofus_m` (død 1947 eller 1949), `sofus_mf` (gift 1860 eller 1861) og `sofus_mm` (født 22. eller 11.5.1834). Nybøl-kirkebøgerne (Arkivalieronline) kan ikke nås herfra.
 - Kontroller: compile --check, check_local_links, check_integrity (errors=0), compile, site/build, check_generated_links (0 brudte). Genererede filer er ikke committet.
 - Privacy: ingen DNA-, match- eller faderskabsdata. Ingen personer født efter 1913. Sofus' børn er fortsat «Privat person».
+
+## 2026-12-10 — Claude (projekttråd "Trace Norwegian Gedde–Wiel–Glückstad branch", workstream 2) — DONE / HANDOFF
+
+- Branch: sloev/tree `claude/project-thread-6h4370` (PR). Kun nye filer: 58 personer, 7 kilder, 3 claims. Ingen eksisterende noder eller kanter ændret (frederik-christopher-gedde refereres kun som far/ægtefælle fra nye poster).
+- Kilder læst (tekstlag via webhentning, ingen visuel sidekontrol): Norske Slægter 1912 s. 129–130 (runeberg norsla12/0141–0142); Kiær 1873 s. 135 (runeberg nolaeger/0147); frhald.no Storgata 11 (FT1865, Digitalarkivet pf01037979005333–5342), Kirkegata 6 og personside Hans Christopher Gedde (kirkebogsuddrag 1840, 1888, 1889, 1893); Digitalarkivet Vestre Bærum vielse 1922 (pv00000010257786); Slægten Wiel 1905 kun ca. s. 1–76 (tekstlaget hentes kun til 120.000 tegn; slaegtsbibliotek.dk er spærret for curl).
+- Fund: Ove Gregers Gedde f. 19.1.1823 Tønsberg, forældre bekræftet af Kiær; hustru Antonette Caroline Seemann f. 20.10.1831 Larvik. Hans Christopher Gedde (1825–1889) er "Faders Broder" til Christopher Gedde (1859) i 1912 → bror til Ove Gregers. Wiel Gedde f. 1863 (FT1865 + 1912); 1905's 1865 er umulig (søster f. 25.7.1865). Regitze Sophie Gedde (1898) bekræftet ved vielse 1922. Margrethe Sofie Kristiane Gedde (1812–1893) sandsynlig datter af F. C. Gedde, oprettet uden forældre.
+- Ikke oprettet: Knap-børnene (født før forældrenes vielse 1900); ingen generationer efter børnebørnene (f. 1885–1901).
+- Kontroller: compile --check, check_local_links (0 brudte), check_integrity (0 fejl), compile, site/build, check_generated_links (0 brudte). Genererede filer ikke committet.
+- Next: Slægten Wiel s. 160–221 i fuld kopi; Fredrikshald fødte 1855–1867; Tønsberg 1812/1825; Store Heddinge birk 1726–48.
