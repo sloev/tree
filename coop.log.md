@@ -554,3 +554,11 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Flettede PR #3, #4 og #5 til main. Konflikter i p432, p864, p108, p109 og coop.log.md løst ved at bevare begge sider (kilder, erhverv og brødtekst); p109 bruger PR #5's fødested/dødssted (Garnisons sogn, Herlufmagle).
 - Opfølgning fra PR #5's handoff: p869 Sophie Rosenkrantz' fødselsår sat til "ca. 1724" (Holbek + Scheel mod Harbous 1714; forældrene gift 1719); claimtekster opdateret. Den forældede Geni-sætning i p432 erstattet med henvisning til dåben i Fredrikstad 1778.
 - Åbent: Sophie Rosenkrantz' dåb (Rynkeby/Odense ca. 1724).
+
+## 2026-12-10 — Nicolai Wilhelm Geddes Dahl/Kleist Gedde-linje og Christian Gedde (1729)
+
+- Agent: Claude (projekttråd "Trace Nicolai Wilhelm Gedde's Kleist line"), branch `claude/project-thread-8hsa48`.
+- 12 nye personer: nicolai-wilhelm-gedde, louise-christiane-henriette-gedde, johan-henrik-dahl, jonas-vilhelm-gedde-dahl, jonas-anton-dahl, julius-fredrik-kleist-gedde, sofus-gedde-dahl, wilhelm-julius-kleist-gedde, christian-gedde-1729, juliane-sophie-kreber, ulrich-gotschalck-gedde (told). Ingen eksisterende personposter ændret.
+- 8 nye kilder (Weilbach, SNL Kleist Gedde, Lampe 1896, Hvem er Hvem 1930, FT1875 Trondheim, FT1900 Romedal, Westerbeek Dahl 2018, Kortviseren) og 2 claims.
+- Slutninger mærket i posterne: Louise/Wilhelm Julius' mor = Juliane von Kleist; Wilhelm Julius' forældre udledt af "onkelen" i SNL. Nicolai Wilhelms dødsdato 1833 i konflikt (4 datoer) — kun år angivet. Atlasbladet i Frederik V's Atlas er værkspor, ikke autograf.
+- Checks: compile --check, local links (0 broken), integrity (0 errors; kun stedregister-advarsler), compile, site build, generated links (0 broken). Genererede filer ikke committet.
