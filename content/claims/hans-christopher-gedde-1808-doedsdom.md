@@ -9,13 +9,15 @@ person_ids:
   - "p432"
 sources:
   - "tychsen-1893-fortifikations-ingenieurkorps"
+  - "raeder-1845-danmarks-krigshistorie-1807-1809-bd1"
+  - "meddelelser-fra-krigsarkiverne-3-4"
 ---
 
 ## Claim
 
 Generalmajor Hans Christopher Gedde (1738–1817), chef for Ingeniørkorpset fra 1806, blev arresteret i 1807. En kommission, der blev nedsat på grund af Københavns kapitulation til briterne, dømte ham i 1808 til at have sit liv forbrudt. Kongen ændrede dommen til afsked i nåde uden pension i 1809. Hans hustru fik samtidig en årlig pension på 1200 rigsdaler.
 
-Status: `delvist dokumenteret`.
+Status: `delvist dokumenteret` (dommens ordlyd kendt fra trykt gengivelse; originalen ikke set).
 
 ## Evidence
 
@@ -23,10 +25,16 @@ Status: `delvist dokumenteret`.
 - **Lokalhistoriewiki, "Hans Christopher Gedde"** (læst 10.12.2026; ingen kildeliste): dødsdom 16. november 1808 "etter det britiske angrepet på København", snart omstødt; afsked i nåde uden pension. Det er en sekundær side uden kilder og bekræfter november; sidebilledet af Tychsen viser nu selv 16/11.
 - Hans hustru i 1809 var hans anden hustru, Øllegaard Sophie Fischer (gift 1789, død 1821). Det er en slutning ud fra ægteskabsdatoerne; Tychsen nævner hende ikke ved navn.
 
+## Dommens ordlyd (Ræder 1845)
+
+Overkrigskommissionens dom af 16. november 1808 er gengivet ordret af J. T. Ræder (1845), trykt s. 476–480, læst på sidebillederne. Kommissionen fandt, at "Generalmajor H. C. Gedde ikke alene har viist sig forsömmelig og efterladen udi sin Charge; men tillige baade directe og indirecte forledet Generalmajor Peymann til Capitulation og derved gjort sig skyldig til Straf efter den 70 Krigsartikel" (s. 478), og dømte: "Generalmajor Hans Christopher Gedde bör have sit Liv forbrudt" (s. 480). Dommen blev først kundgjort de tiltalte 21. januar 1809, efter at kongen havde formildet den.
+
+*Meddelelser fra Krigsarkiverne* III, s. 41, giver forløbet: krigsfiskalen fremlagde anklageskriftet 20. juli 1808, og samme dag blev Peymann, Bielefeldt og Gedde sat i arrest i Citadellet. Ved kongelig resolution af 18. januar 1809 "erholdt [Gedde] Afsked i Naade, men uden Pension". **Modstridende kilder:** DBL's artikel om Bielefeldt daterer anklagen til 20. august 1808; den trykte aktudgave siger 20. juli. Tychsens "arresteret 7/11 1807" er husarresten efter kronprinsens ankomst; arresten i Citadellet fulgte i juli 1808.
+
 ## Missing
 
-- Selve dommen, kommissionens protokol og anklagen. Tychsen siger ikke, hvad Gedde blev anklaget for, eller hvilken rolle han havde under belejringen i august–september 1807.
-- Hvorvidt andre officerer blev dømt sammen med ham. Det er ikke undersøgt her og må ikke antages.
+- Originaldommen og kommissionens protokol i Rigsarkivet (ordlyden kendes nu kun fra Ræders trykte gengivelse).
+- Peymann og Bielefeldt blev dømt i samme sag (Ræder s. 480).
 
 ## Next
 
