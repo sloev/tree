@@ -12,6 +12,9 @@ living: false
 conf: "probable"
 src:
   - "weilbach-christian-gedde"
+  - "pht-1936-slaegten-kreber"
 ---
 
 Datter af kaptajn Daniel Kreber og Catharina Dorothea Freiers. Gift 6. oktober 1755 med ingeniørofficer Christian Gedde (Weilbach). Forældrene er ikke oprettet som personer; vielses- og begravelsessogn er ukendt.
+
+PHT 1936 (Slægten Kreber, s. 136) bekræfter fødsel, død og vielse og placerer vielsen i Københavns Garnisons Kirke. Hendes bror Johann Daniel Kreber var gift med Christians søster Benedicta Eleonora Gedde.
