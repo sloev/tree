@@ -554,3 +554,12 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Flettede PR #3, #4 og #5 til main. Konflikter i p432, p864, p108, p109 og coop.log.md løst ved at bevare begge sider (kilder, erhverv og brødtekst); p109 bruger PR #5's fødested/dødssted (Garnisons sogn, Herlufmagle).
 - Opfølgning fra PR #5's handoff: p869 Sophie Rosenkrantz' fødselsår sat til "ca. 1724" (Holbek + Scheel mod Harbous 1714; forældrene gift 1719); claimtekster opdateret. Den forældede Geni-sætning i p432 erstattet med henvisning til dåben i Fredrikstad 1778.
 - Åbent: Sophie Rosenkrantz' dåb (Rynkeby/Odense ca. 1724).
+
+
+## 2026-12-10 — Evidensrevision runde 2 — DONE / HANDOFF
+
+- Branch claude/project-thread-hzf1w7 (ny PR efter merge af #5).
+- Fund: H.C. Gedde død i København (Anker 1885); 23/6 1738 nu støttet af Tychsen + DBL (Thiset/Anker-varianter bevaret); p865 1705-07-29 bekræftet af Thiset 1882; p434/p435 som forældre til Christiane Sophie Hammer støttet af Mortensen 2003; Viborggaard oprettet af dr. Hammer 1806, hovedbygning 1815.
+- Afvist: Mortensens påstand om, at p217 døde 1806 (modsiges af dåben 1808 og FT 1834).
+- Nye kilder: anker-1885-330-generalspersoner-h-c-gedde, mortensen-2003-dr-hammer-herlufmagle. Ny claim: gedde-weak-links-round-2-2026-12 med præcise arkivmål (Fredrikstad 1787 s. 738–739 m.fl.) og Langeland-mål for Larsen-linjen.
+- Kontroller: compile --check, local links, integrity, compile, build, generated links — OK.
