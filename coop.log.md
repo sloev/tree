@@ -554,3 +554,11 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Flettede PR #3, #4 og #5 til main. Konflikter i p432, p864, p108, p109 og coop.log.md løst ved at bevare begge sider (kilder, erhverv og brødtekst); p109 bruger PR #5's fødested/dødssted (Garnisons sogn, Herlufmagle).
 - Opfølgning fra PR #5's handoff: p869 Sophie Rosenkrantz' fødselsår sat til "ca. 1724" (Holbek + Scheel mod Harbous 1714; forældrene gift 1719); claimtekster opdateret. Den forældede Geni-sætning i p432 erstattet med henvisning til dåben i Fredrikstad 1778.
 - Åbent: Sophie Rosenkrantz' dåb (Rynkeby/Odense ca. 1724).
+
+
+## 2026-12-10 — DONE: round 3 deeper history (Brahe, Bille, Ulfeldt, Rosenkrantz to 1477); PHT 1894 Gedde lead
+
+- Agent: Claude; branch `claude/project-thread-2f3vzz` (new PR from main).
+- 10 new persons (p55617, p55621, p27837, p55672, p55673, p111232, p111240, p111242, p222464, p444928); edges added on p27810, p55620, p27836, p13918, p55616, p27808; p55622 corrected to Falk Mogensen Gjøe (d. 1554).
+- Gedde claim: PHT personregister points to PHT 1894 p. 315–316 (ritmester Christian, "Anna f. Geider", Jacob Ernst, Benedicte Eleonore). Not readable from this environment; logged as lead only.
+- Checks: compile --check OK; see PR for full run.

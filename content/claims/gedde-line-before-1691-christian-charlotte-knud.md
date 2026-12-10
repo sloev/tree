@@ -38,3 +38,8 @@ sources:
 **Next:** Borre kirkebog 1685–93 for børnenes dåb og forældrenes navne; Livgardens mønstringsruller 1685–97; kurlandske ridderskabsregistre for von Geidern/Geidem.
 
 Se også claims: gedde-early-line-knud-christian-charlotte, gedde-early-officer-line-and-ove-giedde-dispute og fischer-gedde-toten-1745-hirsch.
+
+## Nyt spor (10. december 2026): en note i PHT 1894 om "Anna f. Geider"
+
+*Personalhistorisk Tidsskrifts* personregister (G, s. 242–243) henviser under Gedde til 1894, s. 315–316 for "slægt", "Chr. ... ritmester", "Anna ... f. Geider", "Jacob Ernst", "Benedicte Eleonore", "Samuel Christopher" og "Fr. Vilhelm". Det tyder på en kort meddelelse om netop denne officersfamilie, med en hustru "Anna f. Geider" og to ukendte børn. Registret fører desuden Charlotte v. Geidern som "g. K. Gjedde" (1882, s. 173), dvs. gift med en Gedde med forbogstav K., hvilket ikke stemmer med DBL's Christian. Teksten er **ikke læst** (PHT 3. rk. 3. bd, "Diverse", s. 312–390, tidsskrift.dk artikel 78401). Intet er ændret i træet på grundlag af registret.
+

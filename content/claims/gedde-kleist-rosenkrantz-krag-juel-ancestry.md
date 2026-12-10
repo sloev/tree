@@ -47,6 +47,16 @@ person_ids:
   - "p55620"
   - "p55622"
   - "p55623"
+  - "p55617"
+  - "p55621"
+  - "p27837"
+  - "p55672"
+  - "p55673"
+  - "p111232"
+  - "p111240"
+  - "p111242"
+  - "p222464"
+  - "p444928"
 sources:
   - "harbou-1897-von-kleist-denmark"
   - "Dansk biografisk Lexikon XIV, s. 196 (Rosenkrantz, Christian): https://runeberg.org/dbl/14/0198.html"
@@ -86,4 +96,13 @@ sources:
 - **Jørgen Rosenkrantz (1523–96)** blev forældreløs i Lübeck 1525, studerede i Wittenberg og fik et stille bryllup i 1559, fordi Christian III netop var død. DBL kalder Holger "den lærde" hans søn.
 - **Holger til Glimminge** er identificeret som Anne Rosenkrantz' far via DBL's "Holger R. til Glimminge" og morbroderen Oluf; markeret *sandsynlig*. Moderen Lene Gyldenstjerne er udledt, fordi andet ægteskab var barnløst.
 - **Dorthe Friis' mor er ukendt** (Anne Sehested eller Anna Maria von Offenberg, afhængigt af fødselsåret); ingen kant er indsat.
+
+## Udvidelse, tredje runde (10. december 2026)
+
+Ti nye forfædre fra DBL: Beate Bille og hendes far Claus Bille (II, s. 211), Tyge Brahe (II, s. 597), Maren Urup, Knud Ebbesen Ulfeldt og Beate Huitfeldt (XVIII, s. 14), Margrethe Gans, Holger Eriksen Rosenkrantz, rigshofmester Erik Ottesen Rosenkrantz (d. 1503) og Otte Nielsen Rosenkrantz (d. 1477) (XIV, s. 202–204 og 287–288).
+
+- **Beate Bille** er nu udtrykkeligt Axel Brahes mor: DBL nævner Tyge, Steen og Axel som hendes sønner. Hun var hofmesterinde hos dronning Sophie og støttede visesamleren Anders Sørensen Vedel.
+- **Otte Holgersen Rosenkrantz** lånte Christian II penge, skiftede til Frederik I i 1523 og døde i Lübeck i 1525 sammen med sin hustru, efter at have kæmpet mod Søren Norby.
+- **Rettelse:** Mette Gjøes far er den ældre Falk Gjøe (d. 1554), ikke sønnen af samme navn (d. 1594).
+- Mødrene Maren Urup og Margrethe Gans er udledt af kronologien og markeret *sandsynlig*.
 
