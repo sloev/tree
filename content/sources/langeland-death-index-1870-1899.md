@@ -19,8 +19,9 @@ Alfabetisk navneindeks over ca. 7.750 døde og begravede på Langeland 1870–18
 
 ## Adgang
 
-Læst som PDF-tekstlag via webhentning den 10.12.2026. Kun de første ca. 120.000 tegn (efternavne A til og med Hansen) kunne læses; resten af alfabetet (bl.a. Jørgensen, Larsen, Madsen, Thomsen) var ikke tilgængeligt i denne runde. Ingen lokal kopi.
+Først læst som PDF-tekstlag via webhentning den 10.12.2026, hvor kun efternavne A til og med Hansen kunne læses. Samme dag hentet som hel PDF og læst i sin helhed (A–Ø) med pdftotext. Ingen kopi i det offentlige repo.
 
 ## Relevante indførsler
 
 - "Clausen, Bodil Margrethe, fru, Henninge, Skrøbelev, 61. + 14/9-1890.(SK)" — se [Larsen-linjen på Langeland: kildekontrol december 2026](../claims/langeland-larsen-line-source-check-2026-12.md).
+- Larsen-linjens indførsler (Larsen, Hansen, Madsdatter, Jørgensen) — se [Larsen-linjen i dødsindekset 1870–1899](../claims/langeland-doedsindeks-1870-1899-larsen-linjen.md).
