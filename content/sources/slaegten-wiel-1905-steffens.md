@@ -21,3 +21,5 @@ Bogen er en slægtsbog om Wiel-familien på Strømsø (Drammen) og i Fredrikshal
 ## Kildeværdi
 
 Sekundær slægtsbog med mange datoer, men uden løbende kildehenvisninger i den læste del. Den har mindst én påviselig fejl: Wiel Gedde gives som født 17. juni 1865, men søsteren Andrea Petronelle er født 25. juli 1865, og folketællingen 1865 giver Wiel født 1863.
+
+**Tilføjet 10.12.2026:** Bogens trykte s. 160–221 (PDF-side 160–232) er nu hentet og læst i tekstlaget. Afsnittet IV 6 (Cathrine Emilie Wiel × Hans Christopher Gedde) og børnene V 1–10 med børnebørn står trykt s. 184–187.

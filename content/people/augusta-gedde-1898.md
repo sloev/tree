@@ -14,4 +14,6 @@ src:
 - slaegten-wiel-1905-steffens
 ---
 
-Barn af konsul Claus Wiel Gedde og Augusta Spørck i Kristiania, opført i *Norske Slægter* 1912 og *Slægten Wiel* 1905. *Norske Slægter* 1912 læses 12. august, den private note efter 1905 har 12. september. Dåb og senere liv er ikke undersøgt.
+Barn af konsul Claus Wiel Gedde og Augusta Spørck i Kristiania, opført i *Norske Slægter* 1912 og *Slægten Wiel* 1905. *Norske Slægter* 1912 læses 12. august, *Slægten Wiel* 1905 har 12. september. Dåb og senere liv er ikke undersøgt.
+
+*Slægten Wiel* 1905-oplysningen er nu læst direkte i bogen (trykt s. 185–187).
