@@ -3,7 +3,7 @@ id: "liss-pedersen-vester-starup"
 schema: claim/v1
 branch: "Liss Pedersen"
 title: "Pedersen-slægten i Vester Starup: Jens Nielsen Pedersen og husstanden"
-status: "needs"
+status: "partial"
 person_ids:
   - "p10"
   - "p11"
@@ -43,3 +43,8 @@ Den gemte MyHeritage-matchside angiver 57 afventende matches mellem Gedde Family
 Siden er et brugeropbygget slægtstræ og ikke en original kilde. Ingen dødsdato, ægtefælle eller børneoplysning er ændret i stamtræet. Kontrollér især Huldas dødsfald i kirkebog/dødsregister og sammenhold identifikatorer, før matchen accepteres.
 
 *Provenance: MyHeritage, Gedde Web Site, matchende træ Steenberg Web Site — MHTML-kopi ../../media/files/captures/myheritage-tree-matches-300.mhtml, hentet fra sloev/tree/main den 17. november 2026. Eksterne træoplysninger er sekundære, delvist maskerede og ikke kontrolleret mod originalkilder. · imported_on: 2026-11-17*
+
+
+## Evidensopdatering 11. december 2026
+
+The 11 December DDD round extends the Vester Starup branch one generation: FT 1834/1840/1845/1850 places Jens Pedersen (p40) in the family of Peder Jensen (born c. 1801–02, Vejrup) and Sindet/Zindet/Zennet Marie Sørensdatter; FT 1870 supports the later Agerbæk household. This is relevant collateral ancestry for the p10/p20 branch, but the 1891 baptism, 1916 marriage and 1925 census still need their original records. Partial status.
