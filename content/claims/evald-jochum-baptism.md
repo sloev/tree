@@ -3,7 +3,7 @@ id: "evald-jochum-baptism"
 schema: claim/v1
 branch: "Evald Gårdsted Jørgensen"
 title: "Jochum Gaardsted: dåben i Skødstrup 1792"
-status: "needs"
+status: "partial"
 person_ids:
   - "p36"
 sources:
@@ -33,3 +33,8 @@ Image: [Jochum's baptism scan](../../images/jochum-baptism-skodstrup-1792.jpg).
 
 *Provenance: Tidligere Evald-dossier, fuldt indarbejdet 16.11.2026 · imported_on: 2026-11-16*
 
+
+
+## Evidensopdatering 11. december 2026
+
+The public evidence packet preserves the Skødstrup 1792 baptism image (p. 75, BSID 736476, image 43): the entry is reported as naming “Hr. Forpagter Gaardsted paa Vosnæsgaard” and wife Kirstine Marie Jørgensdatter, with Jochum baptised 2 October. The 11 December census round adds later household cross-checks, although the 1801 transcription of Jochum's name is uncertain (“Jonna??”). Keep the exact parent names and wording provisional until the full page and adjacent entries are read; partial status.
