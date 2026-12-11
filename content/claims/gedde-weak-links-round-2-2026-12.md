@@ -3,7 +3,7 @@ id: "gedde-weak-links-round-2-2026-12"
 schema: claim/v1
 branch: "Gedde"
 title: "Svage led, runde 2 (december 2026): nye kontroller, en afvist oplysning og præcise arkivmål"
-status: "needs"
+status: "partial"
 validation: "lead"
 person_ids:
   - "p432"
@@ -63,3 +63,8 @@ Ingen kirkebogsbilleder er læst i denne runde. Arkivalieronline og Link-Lives k
 ## Next
 
 Indsaml billederne under "Præcise arkivmål" i `tree_private/Ingest_me/`, og læs dem visuelt efter metoden.
+
+
+## Evidensopdatering 11. december 2026
+
+Round 3 adds evidence beyond this earlier audit: DDD household transcriptions for the Langeland and Nybøl lines, and visually inspected Militærbiografier 1948 entries (printed pp. 298, 335 and 456) that provide additional printed checks for the Gedde/Fischer relationships. Conflicting readings and original church-book images remain open. This round-2 report is now a partial historical snapshot, superseded in part by the round-3 report.
