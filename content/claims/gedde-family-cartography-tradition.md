@@ -3,7 +3,7 @@ id: "gedde-family-cartography-tradition"
 schema: claim/v1
 branch: "Kleist–Gedde"
 title: "Tre generationer af Gedde-familiens militære korttegnere"
-status: "needs"
+status: "partial"
 validation: "stærkt arkivkatalogbelæg; familieforbindelser understøttet af biografiske kilder; originalsignaturer ikke fuldt kontrolleret"
 person_ids:
   - "p864"
@@ -81,3 +81,8 @@ Et andet Riksarkiv-katalog (område Danmark, trykt s. 10) registrerer Samuel Chr
 - 1755, FF 64: forslag til videre udbygning og ændring af Københavns og Christianshavns fæstning.
 
 Det betyder, at hans dokumenterede katalogførte virke geografisk spænder fra Fredrikstad til København/Christianshavn, og kronologisk fra 1740 til 1755. Det er et stærkere og bredere belæg for hans professionelle fortifikationsarbejde end Fredrikstad-posterne alene.
+
+
+## Statusnotat 11.12.2026
+
+De gennemgåede katalogposter dokumenterer kortarbejde tilskrevet tre generationer, mens biografiske kilder understøtter de centrale far–søn-led. Originaltegninger og fuld signaturkontrol mangler; katalogattribution må ikke sidestilles med autograf.
