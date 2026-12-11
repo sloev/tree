@@ -3,7 +3,7 @@ id: "gedde-fischer-two-wives-parentage"
 schema: claim/v1
 branch: "Kleist–Gedde"
 title: "To Fischer-søstre var Hans Christopher Geddes to hustruer — ikke samme person"
-status: "needs"
+status: "partial"
 validation: "samtidig nekrolog støtter 28.05.1778; Anker/Norske Slægter giver 1788 og Harbou 28.02.1778; dåbsoriginal mangler"
 person_ids:
   - "p432"
@@ -48,3 +48,8 @@ DBL er en sekundær biografisk kilde, Anker (1885) er en militærbiografisk samm
 ## Fødselsdato — ny kildevægtning
 
 Den stærkeste foreløbige dato er **28. maj 1778**: den samtidige *Fædrenelandsk Nekrolog* (1843, trykt s.24–25) angiver denne dato og fødsel i Norge; Liebe/Borgstrøm støtter også 28. maj 1778. Anker (1885) og *Norske Slægter* (1912) angiver 28. maj 1788; Harbou/PHT (1897) angiver 28. februar 1778. Den samtidige nekrolog vægtes højest, og Anker stemmer med dag og måned, men ikke år. **Den kanoniske personpost p216 står fortsat med 28. februar 1778**, indtil dåbsindførslen er kontrolleret; den foreslåede ændring blev ikke fastholdt efter en efterfølgende repository-opdatering.
+
+
+## Evidensopdatering 11. december 2026
+
+The two-wife distinction is supported across DBL, Anker, the 1843 contemporary obituary, NVE report 32 (2014), and the visually read Militærbiografier 1948 pages. These sources distinguish Frederikke Christiane Fischer from her sister Øllegaard Sophie and support the mother assignment for the relevant children. Ove Samuel's exact birth day/month and the original parish entries remain unresolved; partial status.
