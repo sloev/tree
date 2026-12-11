@@ -3,7 +3,7 @@ id: "langeland-larsen-line-source-check-2026-12"
 schema: claim/v1
 branch: "Gerda Larsen"
 title: "Larsen-linjen på Langeland: kildekontrol december 2026 (Bodil Margrethe Clausdatters død 1890)"
-status: "needs"
+status: "partial"
 validation: "moderate"
 person_ids:
   - "p127"
@@ -47,3 +47,8 @@ Identifikationen er vurderet ud fra navn, alder, sogn og ægteskabelig stilling.
 2. Søg Jørgen Christensens død 1895 i Skrøbelev og, hvis han ikke findes der, i udvandrerprotokollerne og amerikanske kilder.
 3. Søg Christen Jørgensens dåb 1794 og Jørgen Christensens begravelse 1800 i Lindelse sogns kirkebog.
 4. Udført 10.12.2026: hele dødsindekset 1870–1899 er læst; se den nye claim.
+
+
+## Statusnotat 11.12.2026
+
+Dødsindeksets konkrete indførsel giver en sammenhængende identifikation af Bodil Margrethe Clausdatter på navn, alder, sogn og civilstand. Kirkebogens originalindførsel mangler fortsat; identifikationen er derfor delvis, ikke endeligt bekræftet.
