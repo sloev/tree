@@ -3,7 +3,7 @@ id: "lorenz-ove-identity"
 schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "Ove Samuel Gedde: fødselsdato og moderens identitet"
-status: "needs"
+status: "partial"
 person_ids:
   - "p216"
   - "p432"
@@ -38,3 +38,8 @@ Den samtidige *Fædrenelandsk Nekrolog* (1843) angiver Ove Samuels mor som Frede
 - Sammenhold med Helsingør-begravelsen i 1843 og samtidige militære personalia.
 
 **Afgrænsning:** Moderidentiteten er nu stærkt understøttet af biografiske kilder og den samtidige nekrolog. Oves præcise fødselsdato og muligheden for en navnebror er fortsat åbne.
+
+
+## Evidensopdatering 11. december 2026
+
+The mother identification is supported by the contemporary Fædrenelandsk Nekrolog (1843), DBL's distinction between Hans Christopher Gedde's two Fischer wives, and NVE report 32 (2014) for the sibling line. The 1948 Militærbiografier side-reading adds a further printed cross-check to the officer-family material. Ove Samuel's exact day/month remains disputed (28 February vs 28 May), and his baptism image has not settled it; partial status.
