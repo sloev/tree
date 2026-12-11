@@ -3,7 +3,7 @@ id: "gedde-early-officer-line-and-ove-giedde-dispute"
 schema: claim/v1
 branch: "Gedde"
 title: "Gedde-officerslægten før 1691: Christian Gedde, Major Knud og den afviste Ove Giedde-forbindelse"
-status: "needs"
+status: "partial"
 validation: "tidlig officerlinje sandsynlig; ældre parentage og noble relation omstridt"
 sources:
   - "rigsarkivet-bertouch-letter-archive-target"
@@ -68,3 +68,8 @@ Den dokumenterede Gedde-officerlinje kan føres tilbage til Samuel Christopher (
 5. Find 1950 Brenner-stamtavlen og H.H. Worsøes brev til Carlo Octavius Gede.
 
 Ingen nye personposter eller forældrerelationer oprettes før originalkilderne er kontrolleret.
+
+
+## Evidensopdatering 11. december 2026
+
+The 11 December cross-check corrects the interpretation of the 1657 Chancellery entries: the 16 February notice refers to Knud Giedde's own company, while Christoffer Giedde receives a separate order for his own Helsingborg company; the 26 March leave is cited to SjT 34, fol. 30, not SkT 9, fol. 30. Brammer (1908), pp. 5–7, further distinguishes Christoffer from Knud and corrects the 1658 company-command attribution. The 1782 Bertouch letter now has a precise archival series/package search route (Generalia in folio, packages 180–199), but the manuscript and SkT/SjT folios remain unread. Knud's parentage and the Ove Giedde connection are still hypotheses; partial status.
