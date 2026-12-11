@@ -3,7 +3,7 @@ id: "liss-hoven-households"
 schema: claim/v1
 branch: "Liss Pedersen"
 title: "Hoven mølle: fire personer og ejendommens succession"
-status: "needs"
+status: "partial"
 person_ids:
   - "a88"
   - "a89"
@@ -46,3 +46,8 @@ The Hoven line is tractable because the mill was a fixed property. The extension
 Next checks are Hoven baptisms 1770–1800 and marriages c.1770–1785, the Hoven mill deed and fire-insurance protocol, the 1834 matrikel, and a full reading of 1834 census household 124565. A mill deed/insurance record may establish property succession and occupation, but it does not replace the parish evidence for parentage.
 
 *Provenance: Tidligere Liss-dossier, fuldt indarbejdet 16.11.2026 · imported_on: 2026-11-16*
+
+
+## Evidensopdatering 11. december 2026
+
+The 11 December census round adds a cross-period Hoven sequence: FT 1801 places Anders Jensen at Hoven Mølle with his brother, miller Knud Jensen, and their widowed mother Karen Christensdatter; FT 1834 identifies Ane Kirstine Eskesdatter as a widow and mill owner; later census entries track the household. These are household/property clues, not proof of biological parentage. The full 1834 household and property succession still need original inspection; partial status.
