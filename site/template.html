@@ -699,7 +699,14 @@ function srcLink(s){
     const suffix=s.slice(direct.index+direct[0].length).replace(/^\s*\(/,'').replace(/\)\s*$/,'').trim();
     let label=prefix||suffix||'Åbn kilden';
     if(/^Link-Lives:?$/i.test(label)) label='Link-Lives — konkret personpost';
-    return '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(label) + '</a>' + (suffix&&prefix?' <span class="muted">'+esc(suffix)+'</span>':'');
+    const all=(s.match(/https?:\/\/[^\s)<>]+/gi)||[]).map(u=>u.replace(/[.,;]+$/,''));
+    const a=(u,t)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>';
+    const scanOf=u=>{const r=u.match(/^https?:\/\/runeberg\.org\/((?:dbl|adelaarbog)\/[^#?\s]+?)\.html$/i);return r?'https://runeberg.org/img/'+r[1]+'.5.png':''};
+    const more=all.slice(1).map((u,i)=>a(u,'side '+(i+2)));
+    const scans=all.map(scanOf).filter(Boolean);
+    const extra=more.concat(scans.map((u,i)=>a(u,'sidescanning'+(scans.length>1?' '+(i+1):''))));
+    const rest=all.length>1?suffix.replace(/https?:\/\/[^\s)<>]+/gi,'').replace(/\s*\bog\b\s*/g,' ').trim():suffix;
+    return a(url,label) + (rest&&prefix?' <span class="muted">'+esc(rest)+'</span>':'') + (extra.length?' <span class="muted">· </span>'+extra.join(' <span class="muted">·</span> '):'');
   }
   if(/^litteraturpriser\.dk$/i.test(s.trim())) return '<a href="https://litteraturpriser.dk/aut/GEvaldGaardstedJoergensen.htm" target="_blank" rel="noopener">Litteraturpriser.dk — Evald Gaardsted-Jørgensen (omtaler også Liss Pedersen)</a>';
   if(/^Store norske leksikon:\s*Gedde \(slekt\)/i.test(s)) return '<a href="https://snl.no/Gedde" target="_blank" rel="noopener">'+esc(s)+'</a>';
