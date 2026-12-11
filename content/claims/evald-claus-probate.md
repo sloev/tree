@@ -3,7 +3,7 @@ id: "evald-claus-probate"
 schema: claim/v1
 branch: "Evald Gårdsted Jørgensen"
 title: "Claus Gaardsted: skifte og Bogensholm-auktion i 1811"
-status: "needs"
+status: "partial"
 person_ids:
   - "p72"
 ---
@@ -45,3 +45,8 @@ Source: [Rolsøgård G302 index, 1778–1816](https://slaegt.dk/media/jnnnvuml/a
 DAISY lists a name register to the probate protocol (1794–1917), probate designations/death notifications (1795–1851), probate protocol for Sønder Djurs and Mols (1794–1824), auction protocol (1792–1814), a wider auction protocol (1753–1928), auction case files (1791–1928), and a justitsprotokol (1688–1919) with the 1803–1814 subseries. Rigsarkivet's Arkivalieronline lists the justitsprotokol as scanned and viewable online. The published G298 estate extract previously checked does not list Claus Gaardsted; this is a jurisdiction-level alternative, not evidence that a Claus file has been found. Search the probate name register and death notifications around 1811 first, then follow the entry into the 1794–1824 probate protocol; search the 1792–1814 auction protocol and auction case files separately for the widow's 1811 sale.
 
 *Provenance: Direkte kontrol af Rigsarkivet og publicerede skifteuddrag, 17.11.2026 · imported_on: 2026-11-17*
+
+
+## Evidensopdatering 11. december 2026
+
+The 11 December Gaardsted round links three published probate extracts: Isgård G299 no. 56 (1775) names Kirsten Jensdatter's children including Claus, Isgård G299 no. 21 (1768) records earlier family context, and Rolsøgård G302 no. 11 (1787) names Claus Gaardsted as brother/legal guardian of Karen Christensdatter and points back to the 1764 Dejret probate. This strengthens the sibling/household hypothesis, but original folios and the separate 1811 probate/auction remain uninspected; partial status.
