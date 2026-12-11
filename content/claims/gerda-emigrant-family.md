@@ -3,7 +3,7 @@ id: "gerda-emigrant-family"
 schema: claim/v1
 branch: "Gerda Larsen"
 title: "Jørgen Christensen og Bodil Margrethe: børnene og Amerika-rejsen"
-status: "needs"
+status: "partial"
 validation: "delvist dokumenteret"
 person_ids:
   - "p126"
@@ -105,3 +105,8 @@ Der findes særskilte scannede registre på Arkivalieronline, som bør kontrolle
 - Indirekte mormonudvandring via København 1872–1894: https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=23522258
 
 Disse er register-/billedvisninger, ikke i sig selv navnefund. Søgningen skal først identificere en konkret person med sammenfaldende alder, fødested og sidste opholdssted.
+
+
+## Evidensopdatering 11. december 2026
+
+The child register and Link-Lives baptism references establish a substantial part of the Jørgen Christensen/Bodil Margrethe family group, including eight named children and the 1873 death of Niels Rasmussen Jørgensen. The reported ninth child and the claim that seven children emigrated remain unverified; no passenger or arrival record has been identified. This dossier is partially documented as a family reconstruction, not as proof of the emigration story.
