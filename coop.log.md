@@ -637,3 +637,12 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Ingest-tragt: publish/ready i tree_private blev sammenholdt med content/. To færdige, offentligt sikre filer manglede i træet og er tilføjet uændret: claim `fredrikstad-1801-gedde-hushold` (FT1801 Fredrikstad, H.C. Geddes hus) og kilde `christoffer-giedde-gadda-1657-1664`. Digitalarkivet-siderne kunne ikke genlæses herfra (robots), så indholdet bygger på den tidligere private gennemgang.
 - Bevidst ikke publiceret: forældede staged versioner af p108, p432, lorenz-ove-identity m.fl. (træets versioner er nyere eller bevidst omskrevet); Hirsch-sporet for Ove Samuel (dækket af ove-samuel-gedde-cartography-lead).
 - Resten af Ingest_me er arkivbilleder til indfangning (Arkivalieronline/FamilySearch er blokeret herfra) eller dækkes af de kørende tråde; AI_review_queue behandles af Grok-agenten.
+
+
+## 2026-12-11 — 20 claim dossiers reconciled to partial evidence
+
+- Reconciled 20 stale claim-status labels from `needs`/`hypothesis` to `partial`, with a dated evidence note in each affected dossier.
+- Scope: Langø purchase/causeway; Ove Samuel and the Fischer sisters; Gedde weak-link audits and early officer identity; Liss/Paakjær census and household evidence; Gaardsted probate/baptism; and the Langeland emigrant-family dossier.
+- The change records progress only. Original deeds, church-book images, probate folios, the Bertouch letter, migration records and unresolved date/identity conflicts remain open as stated in the dossiers.
+- No canonical parent-child edges, dates or person identities were changed. DDD transcriptions and compiled secondary sources are explicitly distinguished from inspected originals.
+- The site rebuild should regenerate the front-page open count and a Danish Nyhedsbulletin item from these claim changes.
