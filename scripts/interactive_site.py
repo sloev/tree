@@ -471,6 +471,66 @@ def build():
                 write_redirect(old_page, old_page.stem, index_targets[folder])
         write_redirect(out_dir / "index.html", folder, index_targets[folder])
 
+    # Public to-do page: manual retrieval tasks for the family researcher.
+    tasks_path = ROOT / "content" / "tasks.md"
+    if tasks_path.exists():
+        tm = re.match(r"\A---\s*\n(.*?)\n---\s*\n?(.*)\Z", tasks_path.read_text(encoding="utf-8"), re.S)
+        if not tm:
+            raise SystemExit("content/tasks.md has no YAML front matter")
+        tdata = yaml.safe_load(tm.group(1)) or {}
+        if tdata.get("schema") != "manual-tasks/v1":
+            raise SystemExit("content/tasks.md has an invalid schema")
+        people_names = {str(m["id"]): str(m.get("name") or m["id"]) for m, _b, _p in people_records}
+        e = lambda v: html.escape(str(v or ""), quote=True)
+        def link(url, text=None):
+            return '<a href="' + e(url) + '" target="_blank" rel="noopener">' + e(text or url) + '</a>'
+        tasks = [t for t in (tdata.get("tasks") or []) if str(t.get("status") or "open") != "done"]
+        parts = []
+        for g in tdata.get("groups") or []:
+            gt = [t for t in tasks if t.get("group") == g.get("id")]
+            if not gt:
+                continue
+            parts.append('<section><h2>' + e(g.get("title")) + '</h2><p class="how">' + e(g.get("how")) + '</p>')
+            for t in gt:
+                persons = []
+                for pid in t.get("persons") or []:
+                    if str(pid) not in people_names:
+                        raise SystemExit(f"tasks.md: unknown person id {pid}")
+                    persons.append('<a href="../?person=' + e(pid) + '">' + e(people_names[str(pid)]) + '</a>')
+                fetch = ''.join('<li>' + e(x) + '</li>' for x in t.get("fetch") or [])
+                parts.append(
+                    '<article class="task" id="' + e(t.get("id")) + '"><h3>' + e(t.get("title")) + '</h3>'
+                    + '<p>' + e(t.get("why")) + '</p>'
+                    + ('<p class="who">Personer: ' + ', '.join(persons) + '</p>' if persons else '')
+                    + '<dl><dt>Hvor</dt><dd>' + link(t.get("url")) + '</dd>'
+                    + '<dt>Login</dt><dd>' + e(t.get("login")) + '</dd>'
+                    + '<dt>Hent</dt><dd><ul>' + fetch + '</ul></dd>'
+                    + '<dt>Filnavn</dt><dd><code>' + e(t.get("filename")) + '</code></dd>'
+                    + '<dt>Læg den i</dt><dd>' + link(tdata.get("upload_url"), "Ingest_me (din private forskningsmappe)") + '</dd></dl></article>'
+                )
+            parts.append('</section>')
+        done = tdata.get("done") or []
+        done_html = ('<section><h2>Klaret</h2><ul>' + ''.join('<li>' + e(x) + '</li>' for x in done) + '</ul></section>') if done else ''
+        page_html = (
+            '<!doctype html><html lang="da"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>' + e(tdata.get("title")) + '</title><style>'
+            'body{font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f3f5f2;color:#1b2422;margin:0}'
+            'main{max-width:860px;margin:0 auto;padding:24px 20px 64px}h1,h2,h3{font-family:Georgia,serif;font-weight:400}'
+            'h2{margin-top:2.2em;border-bottom:1px solid #c3ccc7;padding-bottom:.3em}.how,.meta{color:#4d5955}'
+            '.task{background:#fbfcfa;border:1px solid #d9e0dc;border-radius:8px;padding:4px 18px 10px;margin:14px 0}'
+            'dl{display:grid;grid-template-columns:8em 1fr;gap:4px 12px}dt{color:#6f7c77}dd{margin:0}dd ul{margin:0;padding-left:1.2em}'
+            'code{font-size:.85em;word-break:break-all}a{color:#7a2e1f}'
+            '@media (prefers-color-scheme:dark){body{background:#121614;color:#eef2ef}.task{background:#1a1f1d;border-color:#2b3330}.how,.meta,dt{color:#b9c3bf}a{color:#e08a74}}'
+            '</style></head><body><main><p><a href="../">← Til slægtssiden</a></p>'
+            '<h1>' + e(tdata.get("title")) + '</h1>'
+            '<p>' + e(tm.group(2).strip()) + '</p>'
+            '<p class="meta">Opdateret ' + e(tdata.get("updated")) + ' · ' + str(len(tasks)) + ' åbne opgaver. Navngivning: ' + e(tdata.get("naming")) + '</p>'
+            + ''.join(parts) + done_html + '</main></body></html>'
+        )
+        (DOCS / "opgaver").mkdir(parents=True, exist_ok=True)
+        (DOCS / "opgaver" / "index.html").write_text(page_html, encoding="utf-8")
+
     persons_dir = DOCS / "persons"
     persons_dir.mkdir(parents=True, exist_ok=True)
     write_redirect(persons_dir / "index.html", "Personer", "../#personer")
