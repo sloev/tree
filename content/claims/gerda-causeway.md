@@ -3,7 +3,7 @@ id: "gerda-causeway"
 schema: claim/v1
 branch: "Gerda Larsen"
 title: "Langø-dæmningen: anlægget i 1911"
-status: "needs"
+status: "partial"
 person_ids:
   - "p62"
   - "p63"
@@ -65,3 +65,8 @@ Sources:
 Rudkøbing Byhistoriske Arkivs Øboer-register identificerer Lisbeth Skovs artikel “Langø og dæmningen” (Øboer 2011) og bekræfter i resuméet 1911-anlægget på 334 m udført af Marius Christensen med sønner og svigersøn. En anden publiceret fremstilling om Marius' sølvbæger 1933 beskriver dæmningen som ca. 530 alen, med 5.000–10.000 m³ jord, og fortæller, at fiskerne protesterede, men at en ministeriel resolution gik dem imod. Det styrker eksistensen af en konkret myndighedsafgørelse og giver søgeordene fiskernes indsigelse, Marius Christensen, Langø og dæmningsarbejdet. Det beviser ikke resolutionens dato, myndighed eller journalnummer. Næste trin er at bestille Lisbeth Skovs artikel og følge dens noter til den ministerielle resolution samt søge i relevante ministerielle, amtslige og kommunale journalsager 1910–1912.
 
 *Provenance: Direkte kontrol af Rudkøbing Byhistoriske Arkivs Øboer-register og den publicerede sølvbægerfremstilling; kontrolleret 17.11.2026. Selve resolutionen og de samtidige sagsakter er ikke gennemset. · imported_on: 2026-11-17*
+
+
+## Evidensopdatering 11. december 2026
+
+Mortensen, De viste vejen (1969), p. 91, reports the main causeway work in 1911 and describes the dispute with fishermen and a ministerial resolution; the Øboer 2011 archive-register summary independently confirms a 334 m causeway built in 1911. This corroborates the central event, builders and chronology. The resolution itself, its date and the contemporary administrative record remain outstanding; partial status.
