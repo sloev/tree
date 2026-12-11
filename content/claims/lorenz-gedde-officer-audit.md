@@ -3,7 +3,7 @@ id: "lorenz-gedde-officer-audit"
 schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "Gedde-officerslægten: navnebrødre, dødsdatoer og Fischer-søstrene"
-status: "needs"
+status: "partial"
 person_ids:
   - "p108"
   - "p216"
@@ -205,3 +205,8 @@ Additional derivative-tree leads from the uploaded search snapshot `Alle resulta
 These are candidate profile/name-variant leads only. The sibling groups are unverified, and the Christian Gedde result must not be merged with either of the already-conflicting Christian Gedde candidates on name similarity. Locate the underlying profile details and then seek independent contemporary records before changing identities or relationships.
 
 *Provenance: Uploaded Downloads.zip; SHA-256 Downloads.zip: a9d0047872d38addb8fa060442d246d08f803cd7976b51c4caa5dd64fb701170. MyHeritage result snapshots dated 17 November 2026. Snapshot filenames/pages below are the source locators; the truncated search URLs printed in the PDFs are not treated as direct record permalinks. · imported_on: 2026-11-17*
+
+
+## Evidensopdatering 11. december 2026
+
+The 11 December audit now includes visual reading of Militærbiografier 1948, vol. 1, pp. 298, 335 and 456, adding page-level printed support for Fischer and Gedde identities and family links. The 10 December Nicolai Wilhelm/Dahl round adds Lampe 1896 and other Norwegian biographical cross-checks while preserving the four conflicting 1833 death dates and the uncle/fosterage distinction. This is substantive progress, but original Norwegian parish records and the Christian Gedde namesake conflict remain open; partial status.
