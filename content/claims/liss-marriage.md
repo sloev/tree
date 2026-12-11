@@ -3,7 +3,7 @@ id: "liss-marriage"
 schema: claim/v1
 branch: "Liss Pedersen"
 title: "Liss' vielse i 1843: uoverensstemmelse om ægtefællens navn"
-status: "needs"
+status: "partial"
 validation: "lead"
 sources:
   - "liss-sf-a410"
@@ -86,3 +86,8 @@ Den digitale 1966-udgave af *Brudstykker af Sdr. Feldings Sogns Historie* (Jens 
 Kilderegistreringer: [Mette Pedersdatter-navnesøster](../sources/liss-mette-pedersdatter-1797.md), [Brudstykker 1966 — negativ søgning](../sources/liss-brudstykker-1966.md).
 
 *Provenance: Strømming-profiler for Mette Pedersdatter og Peder Clausen; DS-Wiki/Arkivalieronline-samlingslinks; Danskernes Historie Online PDF af *Brudstykker af Sdr. Feldings Sogns Historie*, kontrolleret 21.11.2026. Ingen original vielsesindførsel blev læst.*
+
+
+## Evidensopdatering 11. december 2026
+
+DDD-folketællingerne 1845 og 1850 i Skarrild samt 1870 i Sønder Omme viser Jens Peder Larsen med hustru Kjersten Frederiksdatter; FT 1834/1840 i Assing viser enken Karen Sørensdatter hos Larsen-børnene. Det afklarer den hidtidige ægtefællehypotese til fordel for Kjersten, men erstatter ikke vielsesindførslen fra 1843 eller originalkontrol af navnesøsteren Mette.
