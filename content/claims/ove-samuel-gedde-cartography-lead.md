@@ -3,7 +3,7 @@ id: "ove-samuel-gedde-cartography-lead"
 schema: claim/v1
 branch: "Kleist–Gedde"
 title: "Ove Samuel Gedde og de norske opmaalingskort"
-status: "needs"
+status: "partial"
 validation: "foreløbigt spor"
 person_ids:
   - "p216"
@@ -252,3 +252,8 @@ Den samlede kildepost er `gedde-familie-korttradition-tre-generationer-1743-1802
 ## Tilføjelse 10.12.2026: tredje kort fra 1805
 
 Kartverkets kvadratmilkort "Mil nr 86" (1805, 1:10.000, mapId 6109) fører "O. von Gedde" som kartograf. Det er et tredje kort fra 1805 i samme målestok som 32C-6-øst/vest, og det passer med Ove Samuel. Tychsen (1893) giver hans far titlen "Direkteur for Norges geografiske Opmaaling 1796—1802". Tre kvadratmilkort fra 1805 (Mil nr 262, 263, 272) fører "Gedde, Eilert Woldemar Preben Ramm". Det er sandsynligvis to navne slået sammen i katalogfeltet, Gedde og officeren Eilert Waldemar Preben Ramm. Signaturerne er ikke set. Status uændret: `foreløbigt spor`.
+
+
+## Statusnotat 11.12.2026
+
+Kartverkets officielle katalog tilskriver Ove Samuel Gedde 1805-kortet 32C-6-øst; et vestligt modstykke og 1796-kortet har endnu kun katalog-/aggregatorbelæg. Nekrologen viser hans samtidige militære løbebane, så identitet og konkret udførelse skal stadig kontrolleres.
