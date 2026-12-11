@@ -3,7 +3,7 @@ id: "liss-assing-baptism"
 schema: claim/v1
 branch: "Liss Pedersen"
 title: "Jens Peder Larsen: dåb i Assing omkring 1812"
-status: "hypothesis"
+status: "partial"
 ---
 
 ## Claim
@@ -54,3 +54,8 @@ Rigsarkivets navnesøgningsvejledning bekræfter, at kirkebøgerne 1812–1918 e
 Arkivalieronline katalogiserer en særskilt **Enesteministerialbog for Assing Sogn (1723–1815)**. Den er altså den relevante bog til den foreslåede dåb i 1812; den almindelige Assing-kirkebogsserie, der fremgår af DAISY fra 1816, er ikke den rigtige indgang til 1812. Arkivalieronline har også en særskilt **Enesteministerialbog for Sønder Felding Sogn (1723–1815)**. Begge poster linker videre til billedviseren (Assing epid 24284385; Sønder Felding epid 24284384). Dette er en konkret lokalisering af de primære kilder, men selve 1812-indførslen er endnu ikke aflæst. Gennemgå Assing-bogens fødsels-/dåbsindførsler omkring 29. februar 1812; transskriber navn, forældre, bopæl og faddere. Kontrollér derefter om Sønder Felding-bogen kan bidrage med samtidige familie-/tilflytningsspor. De to bøger er separate sognearkivalier, selv om de dækker samme tidsrum.
 
 *Provenance: Direkte kontrol af Arkivalieronline ENB-katalog og billedviserlinks, 17.11.2026; indførslen er endnu ikke transskriberet. · imported_on: 2026-11-17*
+
+
+## Evidensopdatering 11. december 2026
+
+DDD census work on 11 December 2026 now independently supports family context: FT 1845/1850/1870 place Jens Peder Larsen with Kjersten Frederiksdatter; FT 1834/1840 in Assing records Karen Sørensdatter as a likely mother in the Larsen household. This helps resolve the spouse discrepancy but does not replace the Assing baptism around 1812 or prove Jens Peder's parents. Partial status.
