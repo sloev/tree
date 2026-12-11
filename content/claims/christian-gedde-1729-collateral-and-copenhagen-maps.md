@@ -3,7 +3,7 @@ id: "christian-gedde-1729-collateral-and-copenhagen-maps"
 schema: claim/v1
 branch: "Kleist–Gedde"
 title: "Christian Gedde (1729–1798): sidelinje og Københavnskort"
-status: "needs"
+status: "partial"
 validation: "moderate"
 person_ids:
   - "christian-gedde-1729"
@@ -35,3 +35,8 @@ sources:
 **Missing:** vielsesindførslen 1755; Juliane Sophie Krebers begravelse 1777; Christians begravelse i Højelse 1798; Fredrikshalds dåbsbog 1770; Kerteminde kirkebog 1803, 1818 og 1836; Det Kgl. Biblioteks katalogpost og signatur for atlasbladet; ordren af marts 1756 (Weilbach om Samuel Christoph).
 
 **Next:** Højelse sogn (Ramsø herred) 1798; Fredrikshald ministerialbok 1770 på Digitalarkivet; Kerteminde kirkebog; Hirsch' officerskartotek bd. 4-1 for Christian og Ulrich; KB's kortsamling for Frederik V's Atlas.
+
+
+## Statusnotat 11.12.2026
+
+Weilbach og Tychsen uafhængigt understøtter Christians fødsel, død og far, mens Kortviseren tilskriver ham kvarterkortene 1757–58. Ulrich Gotschalck-leddet hviler fortsat kun på afledte slægtssider, og kirkebogsoriginaler mangler.
