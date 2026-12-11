@@ -3,7 +3,7 @@ id: "kleist-gedde-1806-crosscheck"
 schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "Kleist–Gedde: Muttrin-forbindelsen og ægteskabet i 1806"
-status: "needs"
+status: "partial"
 validation: "partial"
 person_ids:
   - "p1736"
@@ -99,3 +99,8 @@ En vigtig afgrænsning: SNL-artiklen om Gedde-familien siger, at den norske offi
 Kilden styrker den danske Gedde–Kleist-forbindelse uafhængigt af Harbou (1897). Samme bidrag citerer et brev fra Hans Christoffer, dateret 17. februar 1782, som retter Samuel Christoffers far til oberst Christian Gjedde, søn af major Knud Gjedde. Den tidligere påstand om nedstamning via kanselliråd Knud og admiral Ove Gjedde bør derfor ikke gentages som fastslået; den konkrete adelige forbindelse er uafklaret.
 
 Kilde: https://tidsskrift.dk/personalhistorisk_tidsskrift/article/download/79868/114992/166519, trykt s.170–174. Originalbrevet fra 1782 skal stadig lokaliseres.
+
+
+## Statusnotat 11.12.2026
+
+Harbou giver en nummereret Muttrin-kæde og vielsesdatoen 24. juni 1806; uafhængige biografiske opslagsværker og en senere dåbsindførsel understøtter dele af familien. Selve vielsesindførslen og afgørende dåbsoriginaler mangler fortsat.
