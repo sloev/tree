@@ -3,7 +3,7 @@ id: "evald-tohde-probate"
 schema: claim/v1
 branch: "Evald Gårdsted Jørgensen"
 title: "Dejret-skiftet 1764: Christen Christensen Gårdsted/Tohde? og stedbørnene"
-status: "needs"
+status: "partial"
 person_ids:
   - "p36"
 sources:
@@ -154,3 +154,8 @@ Kildekritisk begrænsning: G299- og G302-PDF'erne oplyser selv, at person- og st
 Tre kildeposter er nu oprettet under `content/sources/` for G299-skifteuddraget, G299-fæsteregisteret og G302-skifteuddraget og knyttet til denne claim. Ingen personidentitet eller relation er opgraderet til etableret; ingen forældre-/søskendekanter, kanoniske data eller genererede filer er ændret.
 
 *Provenance: genåbning og sammenstilling af de publicerede G299/G302-PDF'er 23.11.2026; originale arkivalier ikke tilgået.*
+
+
+## Evidensopdatering 11. december 2026
+
+Sammenstillingen af G299 nr. 32 (1772), nr. 50 (1774), nr. 56 (1775) og Rolsøgård G302 nr. 11 (1787) giver en sammenhængende personkreds omkring Karen Christensdatter, Erik Hvol, Claus Gaardsted og stedfaderen Niels Jensen Degn. Registeruddragene støtter en identifikationshypotese, men originalfolioerne og ordlyden om stedbørn er ikke kontrolleret. Ingen biologisk far eller nye forældrekanter kan udledes.
