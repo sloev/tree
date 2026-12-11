@@ -3,7 +3,7 @@ id: "liss-west-jutland-collateral"
 schema: claim/v1
 branch: "Liss Pedersen"
 title: "Vestjyske sidegrene: Assing, Sønder Felding, Sønder Omme og Pårup"
-status: "hypothesis"
+status: "partial"
 person_ids:
   - "as_p11_1"
   - "as_p11_6"
@@ -55,3 +55,8 @@ To synlige matchgrupper vedrører børn i den allerede registrerede Mads Christe
 Dette er kun sekundære matchforslag fra Steenberg-træet. Dødsårene 1959 og 1955 er ikke føjet til personerne, og ingen ægtefæller, børn eller andre kanter er oprettet. Kontrollér de relevante døds-/begravelsesregistre og kirkebøger, og løs dubletterne før eventuelle rettelser.
 
 *Provenance: MyHeritage, Gedde Web Site, matchende træ Steenberg Web Site — MHTML-kopi ../../media/files/captures/myheritage-tree-matches-300.mhtml, hentet fra sloev/tree/main den 17. november 2026. Eksterne træoplysninger er sekundære, delvist maskerede og ikke kontrolleret mod originalkilder. · imported_on: 2026-11-17*
+
+
+## Evidensopdatering 11. december 2026
+
+The 11 December census round adds record-located evidence for part of the West Jutland material: FT 1845/1850/1870 supports the Jens Peder Larsen–Kjersten Frederiksdatter household; FT 1834/1840 points to Karen Sørensdatter as a likely mother for a46; FT 1801/1834 adds Hoven mill household context; and FT 1845 identifies a likely father for Ana Knudsdatter. These do not connect every collateral family to the direct line. Keep unlinked people separate; partial status.
