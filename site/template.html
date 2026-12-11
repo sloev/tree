@@ -703,7 +703,8 @@ function srcLink(s){
     const all=(s.match(/https?:\/\/[^\s)<>]+/gi)||[]).map(u=>u.replace(/[.,;]+$/,''));
     const a=(u,t)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>';
     const scanOf=u=>{const r=u.match(/^https?:\/\/runeberg\.org\/((?:dbl|adelaarbog)\/[^#?\s]+?)\.html$/i);return r?'https://runeberg.org/img/'+r[1]+'.5.png':''};
-    const more=all.slice(1).map((u,i)=>a(u,'side '+(i+2)));
+    const isImg=u=>/\.(jpe?g|png|gif|tiff?)(\?|#|$)/i.test(u);
+    const more=all.slice(1).map((u,i)=>a(u,isImg(u)?'sidescanning':'side '+(i+2)));
     const scans=all.map(scanOf).filter(Boolean);
     const extra=more.concat(scans.map((u,i)=>a(u,'sidescanning'+(scans.length>1?' '+(i+1):''))));
     const rest=all.length>1?suffix.replace(/https?:\/\/[^\s)<>]+/gi,'').replace(/\s*\bog\b\s*/g,' ').trim():suffix;
