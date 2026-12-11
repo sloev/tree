@@ -127,6 +127,20 @@ tasks:
       - "Torslev / Lendum / Hørby, kontraministerialbøger 1858 og 1861: Laura Wilhelmine og Georg Ernst Theodor Fischer"
       - "Augustenborg, kontraministerialbog løbenr. 249/136: Fischer, menig, 19.6.1849"
     filename: "FISCHER_Tycho-Johan_bur1858_Garnisons_AO.jpg osv."
+  - id: ao-lis-pedersen
+    group: ao
+    title: "Liss Pedersens aner: kirkebøger og tællingsbilleder i Ribe og Ringkøbing amter"
+    why: "Seks nye forældreled hviler på DDD-transskriptioner; dåb og vielser vil bevise dem."
+    persons: ["p40", "a82", "p42", "a87", "a46", "a88"]
+    url: "https://arkivalieronline.rigsarkivet.dk/da/"
+    login: "Nej"
+    fetch:
+      - "Faaborg (Ribe amt) kirkebog: vielse 1852 Peder Jensen × Karen Johnsen (alder, fødested, far); dåb ca. 1830–31 Jens, søn af Peder Jensen og Sindet Marie Sørensdatter i Agerbæk; begravelse Karen Johnsen 1860–70"
+      - "Vester Starup kirkebog: dåb ca. 1795–96 Niels, søn af Jeppe Nielsen og Karen Madsdatter på Skovende; begravelse Mette Cathrine Pedersdatter 1850–60"
+      - "Assing kirkebog: dåb 29.2.1812 Jens Peder (faderens fulde navn)"
+      - "Hoven kirkebog: vielser Anders Jensen × Ane Kirstine Eskesdatter (ca. 1806–08) og Christen Pallesen × Kirsten Marie Jensdatter (ca. 1810–20)"
+      - "Tællingsbilleder: FT-1801 Vester Starup (Skovende hh. 2); FT-1834–1850 Faaborg (Agerbæk); FT-1860/1870 Faaborg (Vrenderup); FT-1834/1840 Assing; FT-1845/1850 Skarrild; FT-1801/1834 Hoven"
+    filename: "PEDERSEN_Jens_bapt1830_Faaborg_AO.jpg, JENSEN_Peder_vielse1852_Faaborg_AO.jpg osv."
   # ---------- Digitalarkivet ----------
   - id: da-toten
     group: da
