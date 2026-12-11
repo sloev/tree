@@ -3,7 +3,7 @@ id: "langeland-doedsindeks-1870-1899-larsen-linjen"
 schema: claim/v1
 branch: "Gerda Larsen"
 title: "Larsen-linjen i dødsindekset Døde og begravede på Langeland 1870–1899"
-status: "needs"
+status: "partial"
 validation: "moderate"
 person_ids:
   - "as_p14_1"
@@ -56,3 +56,8 @@ Hele dødsindekset for Langeland 1870–1899 er nu læst (A–Ø). To børn i La
 
 1. Kontroller de to nye dødsdatoer og de fem spor i Magleby kirkebog (Arkivalieronline).
 2. Søg Jørgen Christensens død uden for Langeland, eventuelt i USA (familien rejste derover en tid).
+
+
+## Statusnotat 11.12.2026
+
+Det gennemlæste lokalhistoriske indeks giver to stærke navne-/alder-/sogn-match, som allerede er ført ind i personposter, samt fem tydeligt afgrænsede, endnu usikre spor. Indekset er sekundært, og kirkebogsoriginalerne mangler; derfor kun delvist behandlet.
