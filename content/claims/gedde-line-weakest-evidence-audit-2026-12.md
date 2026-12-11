@@ -3,7 +3,7 @@ id: "gedde-line-weakest-evidence-audit-2026-12"
 schema: claim/v1
 branch: "Gedde"
 title: "Evidensrevision december 2026: de svageste led i anetavlen, rangeret"
-status: "needs"
+status: "partial"
 validation: "lead"
 person_ids:
   - "p432"
@@ -47,3 +47,8 @@ Alle originalkilder nævnt under punkterne ovenfor. Arkivalieronline, Link-Lives
 ## Next
 
 Prioritér i denne rækkefølge: (1) Hans Christophers dåb 1738 og begravelse 1817; (2) Ove Frederik Christophers begravelse 1864; (3) Charlottes dåb 1815; (4) Sophie Rosenkrantz' dåb ca. 1724; (5) Kleist-døtrenes dåb i Assens; (6) Larsen-linjens dåb og vielser på Langeland.
+
+
+## Evidensopdatering 11. december 2026
+
+Subsequent rounds advanced several entries: the 1948 military-biography pages were read visually for the Gedde/Fischer family; round 3 added independent printed support for p867 and p1728 parentage plus census corroboration in Langeland/Paakjær; round 5 re-read DBL and Kleist family-history sections and corrected the Muttrin/Tychow chains while retaining unresolved maternal links. This remains a partial audit because original registers and several identity/date conflicts remain.
