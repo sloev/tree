@@ -3,7 +3,7 @@ id: "liss-hoven-mill"
 schema: claim/v1
 branch: "Liss Pedersen"
 title: "Hoven mølle: Ane Kirstine Eskesdatters ejerskab"
-status: "needs"
+status: "partial"
 person_ids:
   - "a44"
   - "a45"
@@ -25,3 +25,8 @@ Original skøde-/matrikel-/brandforsikringsmateriale og de relevante Hoven kirke
 ## Next
 
 Sammenhold 1834-folketælling, møllens ejendomshistorie og kirkebøgernes dåb/vielser.
+
+
+## Evidensopdatering 11. december 2026
+
+The 11 December DDD round independently rechecked the Hoven mill household across 1801 and 1834: Anders Jensen appears at the mill in 1801 with miller Knud Jensen and their mother Karen Christensdatter; Ane Kirstine Eskesdatter is recorded as a widowed mill owner in 1834. This strengthens the occupation/ownership trail but does not establish a biological link or a title transfer. Original census image, deeds and insurance records remain open; partial status.
