@@ -28,3 +28,10 @@ The same book establishes a collateral descent from Major-General Salomon Gedde:
 2. Cape Colony immigration and naturalisation records.
 3. Kimberley mine/employer, municipal, church, civil, probate and cemetery records.
 4. Fuur baptism and the Fischer/Gedde marriage chain in original parish registers.
+
+### Negative søgninger (12.12.2026)
+
+- **eGGSA, gravsteder i Northern Cape** (søgning på efternavnene Fischer og Fisher i hele Northern Cape-samlingen, som omfatter Kimberleys kirkegårde, bl.a. Dutoitspan og West End): ingen Frederik/Friderik/Frederick Fischer eller Fisher med passende årstal. Fischer-træffene er boerfamilier fra 1900-tallet; Fisher-træffene (fx Hugh 1855–1881, James –1875) passer ikke. Det modbeviser ikke en død i Kimberley, fordi indekset kun dækker bevarede og fotograferede gravsten. Søgeside: https://gravesnortherncape.eggsa.org/Search/new_ncsearchGraves.htm
+- **Sydafrikas Nationalarkiv (NAAIRS)**, hvor dødsboer fra Kimberley (Master of the Supreme Court) er registreret, kunne ikke nås fra arbejdsmiljøet. Det er næste søgning.
+
+Status er uændret: Kimberley er et sekundært rapporteret arbejdssted, ikke et dokumenteret dødssted.
