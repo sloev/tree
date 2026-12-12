@@ -53,3 +53,12 @@ Brugeren har lagt scanningen af PHT 3. rk. 3. bd. s. 312–390 i Ingest_me. Side
 **Konsekvenser i træet:** Christians dødsdato er sat til 2. maj 1705. Samuel Christophs mor er omdøbt til Anna Geider (f. ca. 1648, død efter 1737), med "Charlotte von Geidern" bevaret som traditionens navn. DBL's oberst- og kommandanttitel og dødsåret 1707 er markeret som afvist.
 
 **Next:** Rentekammerets referatsager 6.2.1706 (sandsynligvis enkens pensionsansøgning) og 30.12.1737; Toten kirkebog for Anna Geiders begravelse efter 1737; Hverringes godsarkiv.
+
+## Note: Hirsch-kortene for Gedde læst (12. december 2026)
+
+Hirsch' officerskartotek, bind 4-1, ark 24–33, er læst i skanningen ([kildepost](../sources/hirsch-bind-4-1-gedde-kort-1639-1843.md)). Det tilføjer:
+
+1. **Christian:** f. i Jylland 1639; tjeneste i Sverige, Polen og hos hertugen af Kurland; kornet i Livgarden til hest 1677, ritmester 1693; † i København 2.5.1705; gift med Anna Geider ([udsnit](../../images/hirsch-4-1-ark24-christian-gedde-1639.jpg)). Fødselsåret 1639 stemmer med Stambogen 1693.
+2. **Anna Geider som mor til begge kendte sønner:** ark 28 (Friederich Wilhelm) og ark 33 (Samuel Christoffer, [udsnit](../../images/hirsch-4-1-ark33-samuel-christoffer-gedde-1691.jpg)). Tidligere stod kun Friederich Wilhelm udtrykkeligt som hendes søn.
+3. **Ældste søn:** "Poul Christian (el. Carl Christian) vist ældste Søn af Ritm. Christian", rytter i faderens kompagni 1700, kornet, såret ved Ramillies 1706, gift i Brabant ([udsnit](../../images/hirsch-4-1-ark32-poul-christian-gedde.jpg)). Det er stamtavlens "Christian, løjtnant i Brabant" (`christian-gedde-brabant`).
+4. **Ingen major Knud i kartoteket ud over den adelige Knud:** Bind 4-1 har kun to Knud-kort. Det ene er Knud til Vadskærgaard, søn af rigsadmiral Ove Gjedde, ritmester 1657, † 1707 ([udsnit](../../images/hirsch-4-1-ark29-knud-gedde-1657.jpg)). Det andet er en adelig Knud, født 1707. Ove Gjedde blev gift 1622, så hans søn Knud kan næppe være far til en mand født 1639. Kartoteket har intet kort for en "major Knud Gedde, død 1658". Det beviser ikke, at han ikke fandtes, men 1782-brevets "søn af major Knud" står nu uden støtte i Hirsch.

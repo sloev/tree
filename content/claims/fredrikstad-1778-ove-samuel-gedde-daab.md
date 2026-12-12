@@ -47,3 +47,9 @@ Samme bog viser også "Major Gedde" og "Frue Gedde" som faddere i Fredrikstad i 
 - Kontroller dagstallet (4/14) og kaptajnens navn i fuld opløsning.
 - Identificer "Frue Majorinne Fischer" (Frederikke Christianes mor, gift med en major Fischer?) og "Fröcken Fischer".
 - Find Hans Christopher Geddes og Frederikke Christiane Fischers vielse (ca. 1776–1777), sandsynligvis på Toten eller i Fredrikstad.
+
+## Udsnit af kirkebogssiden (lagt frem 12. december 2026)
+
+![Fredrikstad ministerialbok 1750–1804, s. 440: Ove Samuel Geddes dåb 4. juni 1778](../../images/fredrikstad-1778-ove-samuel-gedde-daab.jpg)
+
+Udsnittet er fra Digitalarkivets skanning af Fredrikstad ministerialbok 1750–1804, bilde kb20061016020630, side 440. Digitalarkivets transkription registrerer dåben som 4. juni 1778: https://www.digitalarkivet.no/view/255/pd00000013949092. Det støtter læsningen "d. 4" frem for "d. 14".

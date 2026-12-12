@@ -256,3 +256,11 @@ Næste kontrol: åbne registeret direkte i Arkivalieronline og afklare dets indh
 ## Link correction — 18 November 2026
 
 The former v-kleist.com PDF URL returned HTTP 404 in the repository link audit. The Harbou 1897 work is also available as the catalogued digital copy at [Danskernes Historie Online](https://slaegtsbibliotek.dk/2023/938476.pdf). This replacement is a digitised edition, not a newly inspected primary source; all historical interpretations and validation levels remain unchanged.
+
+## Note: Hirsch-kortet giver fødsel 8. januar og dåb 19. januar 1775 (12. december 2026)
+
+Hirsch' officerskartotek, bind 6-2, ark 14–15, er læst i skanningen ([udsnit](../../images/hirsch-6-2-ark14-15-frederik-christian-kleist-1775.jpg), [kildepost](../sources/hirsch-bind-6-2-kleist-kort.md)): "Friderich Christian, Søn af Major Christian Friederich og Anna Margrethe v. Schubart — f. 8/1 1775, dbt. 19/1 s. A." Han var page og kadet fra 1788, fændrik i Sjællandske Jægerkorps 1793, stabskaptajn 1808, kompagnichef 1811, fik afsked med majors karakter 1816 og døde 21. maj 1848.
+
+Det er en uafhængig bekræftelse af Harbous 8. januar. Den giver desuden en konkret dåbsdato, så Selmers "3. januar" er i strid med både fødsel og dåb. Navnet på kortet er Frederik Christian, ikke "Christian Frederik Vilhelm". Dødsdatoen 21.5.1848 er den samme som Harbous.
+
+**Næste skridt:** slå dåben 19. januar 1775 op i Kolding Sankt Nikolaj (C 469-3 og C 469-7). Kirkebogen er stadig ikke set, så status ændres ikke.

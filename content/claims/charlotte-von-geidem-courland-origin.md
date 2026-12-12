@@ -9,6 +9,7 @@ sources:
   - "rigsarkivet-bertouch-letter-archive-target"
   - "riksarkivet-bertouch-general-in-folio-gedde-1782"
   - "gedde-christian-knud-charlotte-thiset-1882"
+  - "hirsch-bind-4-1-gedde-kort-1639-1843"
 ---
 
 # Charlotte von Geidem fra Kurland — en direkte baltisk forskningsvej
@@ -44,3 +45,11 @@ En online genealogisk diskussion fra 2012 foreslog Charlotte Amalie de la Trémo
 - Identifikation med Charlotte Amalie de la Trémoille eller familien von Geldern: **spekulation, ikke dokumenteret**.
 
 Ingen konkret kurlandsk adelslinje må tilføjes til træet, før en original vielses-, dåbs-, skifte- eller adelsregisterkilde identificerer hende.
+
+## Note: Christian Gedde tjente seks år hos hertugen af Kurland (Hirsch, læst 12. december 2026)
+
+Hirsch' officerskartotek, bind 4-1, ark 24, giver den første konkrete forklaring på Kurland-traditionen. Ritmester Christian Gedde, "f. i Jylland 1639", tjente tre år som musketer i Sverige, fem år som kornet i Polen og **seks år hos hertugen af Kurland**, før han kom i dansk tjeneste omkring 1675–76 ([udsnit](../../images/hirsch-4-1-ark24-christian-gedde-1639.jpg), [kildepost](../sources/hirsch-bind-4-1-gedde-kort-1639-1843.md)).
+
+Samme kort kalder hustruen **Anna Geider**, og ark 33 siger, at Samuel Christoffer var "Søn af Ritm. Christian og Anna Gejder". Det styrker, at "Charlotte von Geidem" i 1782-brevet er den samme kvinde som Anna Geider, og at de mødtes, mens Christian var i kurlandsk tjeneste (efter kortets rækkefølge omkring 1669–1675). Det sidste er en slutning, ikke en oplysning på kortet.
+
+**Konsekvens for søgningen:** Hun skal søges som Anna Geider/Gejder (født ca. 1648) i kurlandske kilder fra omkring 1665–1680, ikke kun som adelig "von Geidem". Kortet kalder hende ikke adelig. Kurland-genealogens indgang og de trykte værker i kildeposten `kurland-geidern-research-route` er stadig de rigtige næste skridt.

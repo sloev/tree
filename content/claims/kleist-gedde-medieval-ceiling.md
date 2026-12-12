@@ -54,7 +54,7 @@ Ingen original indførsel er afskrevet i dette spor:
 - Vor Frelsers dåb af Christian Adam, angivet 1. oktober 1705 (klokkerens navneregister 1704–1822 er frigivet på Arkivalieronline; selve opslaget er ikke læst).
 - Christian Frederiks dåb 1743 i Rendsburg (Christkirche eller St. Marien — sognet er ikke angivet).
 - Vielse Schubart 3. december 1770 og Frederikkes fødsel 5. januar 1786 (Bredstedt er første, ikke sikre, sogn).
-- Ove Samuels egen dåb, som skal afgøre 28. maj (PHT 1882) mod 28. februar (Harbou 1897).
+- Ove Samuels egen dåb er fundet: Fredrikstad 4. juni 1778 (se `fredrikstad-1778-ove-samuel-gedde-daab`, [udsnit af kirkebogen](../../images/fredrikstad-1778-ove-samuel-gedde-daab.jpg)). Indførslen har ingen fødselsdag, men en dåb en uge efter 28. maj passer med PHT 1882 og nekrologen 1843 og taler imod Harbous 28. februar.
 - Et officers- eller skiftearkiv, der navngiver Ove Samuels far, før nogen linje trækkes videre til Samuel Christoph Gedde eller den adelige Gjedde-stamme.
 
 ## Next

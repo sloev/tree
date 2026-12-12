@@ -66,3 +66,9 @@ At denne Knud er Ove Gieddes søn Knud, død 1707, bygger ikke på kalenderen al
 3. Ændr ikke officerslinjens Christian Gedde eller hans formodede far.
 
 *Proveniens: trykt kancelliuddrag, genlæst 2026-12-05. Originalakterne er ikke inspiceret. Status: delvist dokumenteret for ordlyd og henvisninger; arbejdshypotese for identitet.*
+
+## Note: Hirsch identificerer hververen i 1657 (12. december 2026)
+
+Hirsch' officerskartotek, bind 4-1, ark 29, læst i skanningen ([udsnit](../../images/hirsch-4-1-ark29-knud-gedde-1657.jpg)): "Knud (af den adelige Linie) til Vadskjærgaard (Skodborg H.), Søn af Rigsadmiral Ove og Dorthe Urne Knudsd. — Hofjunker 1655 — erholdt 16/2 1657 Patent paa som Ritm. at maatte hverve 50 Ryttere (Bestall. Protokol 1657/60) og fik 3/2 anvist Løbeplads og Underhold for sine 50 Ryttere i Lund (Skaanske Tegn. IX fol. 12)". Kortet fortsætter med præste- og fogedrytterne fra Helsingborg len (Skaanske Tegn. IX fol. 22), ritmesterregnskab 4.4.1657–24.2.1658, major i Norge 1659, oberstløjtnant 1660 og død 1707.
+
+Hirsch knytter altså selv de tre 1657-breve til rigsadmiralens søn og giver rangen ritmester. Han henviser til andre protokoller end kancelliets brevbøger (Bestallingsprotokollen og Skånske Tegnelser), så det er en uafhængig vej til samme konklusion. Kilde: [hirsch-bind-4-1-gedde-kort-1639-1843](../sources/hirsch-bind-4-1-gedde-kort-1639-1843.md).
