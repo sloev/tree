@@ -413,3 +413,13 @@ The public family tree should include the credible historical evidence and the f
 The 2025 Tychow-Dubberow volume is useful evidence of the modern family-association reconstruction, but it is not an independent primary witness to the disputed Hans paternity. The 1477 wording and the later Hans tradition should remain visible side by side. The source-stemma analysis and archive retrieval targets above remain active leads; publication does not close the research.
 
 *Provenance: Tidligere Lorenz-dossier, fuldt indarbejdet 16.11.2026 · imported_on: 2026-11-16*
+
+## Delvist afklaret 12. december 2026: Reimer/Bartes-punktet er løst
+
+Den formodede konflikt kom fra Quandts korte referat af lehnbrevet i § 2 (Allgemeine Geschichte s. 45), hvor kommaerne får «Pribbeslaw zu Muttrin mit seinen Söhnen, die Brüder Reymer und Bartes» til at ligne én gruppe. Quandt gengiver selv brevets indhold fuldt i § 12 w (s. 233, orig. s. 265): Oldervateren havde tre sønner; fra den ene stammer Muttrin- og Damen-folkene, *«von einem andern die Brüder Reymer und Bartes zu Tichow, Jurgen und Peter Gebrüder zu Dubberow»*, fra den tredje Vilnow og Raddatz ([udsnit](../../images/kleist-quandt-1477-lehnbrief-reimer-bartes.jpg), [PDF s. 235](https://www.v-kleist.com/FG/Genealogie/AllgemeineGeschichte.pdf#page=235)). Pribbeslaws sønner står unavngivne, og Reimer og Bartes hører til en anden stamme.
+
+Quandts godsgennemgang siger det samme: «Tichow, 1425. 1477, Sitz des Hans und seiner Söhne» (s. 239, [udsnit](../../images/kleist-quandt-tichow-sitz-des-hans.jpg)). Tychow-Dubberow-bindet har Hans Clest (I. 24) på Tychow omkring 1425 og hans sønner Reimer og Bartes som besiddere 1477 (s. 131, [udsnit](../../images/kleist-dubberow-tychow-hans-sons-reimer-bartes.jpg)), og kalder dem fætre til Jürgen og Peter på Dubberow (s. 136, [udsnit](../../images/kleist-dubberow-reimer-bartes-vettern.jpg)). Lehnbrevet, Quandt og slægtsbogen er altså enige. Der er ingen kildekonflikt om Reimers og Bartes' far.
+
+Konsekvens i træet: Hans på Tychow er tilføjet som far til Bartes (`p222336`, conf *probable*, fordi navnet Hans ikke står i selve brevet). Tychow-Dubberow-stammen (Bartes → Andreas → Carsten → Bernd → Christian II.60) og Muttrin-stammen (til Cartz Ulrik) er fortsat adskilte i træet; de mødes kun i den unavngivne Oldervater før 1477, som ikke er oprettet som person. Lehnbrevet selv (Urk. 125, Stettin) er ikke set i original; det er Quandts udgave, der citeres.
+
+De øvrige punkter i dette audit (broen 1289–1364 og de enkelte Muttrin-led før 1500) er ikke behandlet her og holder sporet åbent.

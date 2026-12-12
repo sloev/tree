@@ -3,7 +3,8 @@ id: "lorenz-kleist-stems"
 schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "Kleist-slægterne: Muttrin og Tychow-Dubberow må ikke flettes"
-status: "needs"
+status: "partial"
+validation: "Quandts fulde gengivelse af lehnbrevet 1477 (§ 12 w) og Tychow-Dubberow-bindet s. 131/136/143 læst og udsnit publiceret; stammerne holdes adskilt i træet"
 person_ids:
   - "p868"
 ---
@@ -152,11 +153,19 @@ The uploaded Tychow chain and Muttrin chain are not to be spliced. The 1477 Reim
 
 ## Note: Collateral von Stojentin and Muttrin profile leads (17 November 2026)
 
-The uploaded MyHeritage “von Kleist” result snapshots contain two useful collateral comparison targets:
+The uploaded commercial genealogy-portal “von Kleist” result snapshots contain two useful collateral comparison targets:
 
 - “Anna von Kleist, von Boehn (born von Stojentin a.d.h. Doberow)” appears in `151.pdf`, p.7, with an approximate birth around 1480 and death around 1500; a second tree result in `153.pdf`, p.6, gives an approximate birth around 1470. The name, dates and details differ between submitted trees.
 - “Elisabeth von Manteuffel, auf Polzin (born von Kleist auf Muttrin)” appears in `161.pdf`, p.8, with birth circa 1492 and death before 1560. Other profiles give circa 1492–1600 in `155.pdf`, p.7, and circa 1523–1600 in `160.pdf`, p.4.
 
 These may help identify collateral Stojentin/Muttrin branches and test whether older pedigree compilations have conflated people. They are derivative user-tree entries, not independent evidence. Do not merge these profiles, connect them to the Danish line, or use them to bridge the Muttrin and Tychow-Dubberow stems without primary-source proof.
 
-*Provenance: Uploaded Downloads.zip; SHA-256 Downloads.zip: a9d0047872d38addb8fa060442d246d08f803cd7976b51c4caa5dd64fb701170. MyHeritage result snapshots dated 17 November 2026. Snapshot filenames/pages below are the source locators; the truncated search URLs printed in the PDFs are not treated as direct record permalinks. · imported_on: 2026-11-17*
+*Provenance: Uploaded Downloads.zip; SHA-256 Downloads.zip: a9d0047872d38addb8fa060442d246d08f803cd7976b51c4caa5dd64fb701170. Genealogy-portal result snapshots dated 17 November 2026. Snapshot filenames/pages below are the source locators; the truncated search URLs printed in the PDFs are not treated as direct record permalinks. · imported_on: 2026-11-17*
+
+## Afklaret 12. december 2026: Reimer og Bartes er ikke sønner af Pribbeslaw
+
+Den formodede konflikt kom fra Quandts korte referat af lehnbrevet i § 2 (Allgemeine Geschichte s. 45), hvor kommaerne får «Pribbeslaw zu Muttrin mit seinen Söhnen, die Brüder Reymer und Bartes» til at ligne én gruppe. Quandt gengiver selv brevets indhold fuldt i § 12 w (s. 233, orig. s. 265): Oldervateren havde tre sønner; fra den ene stammer Muttrin- og Damen-folkene, *«von einem andern die Brüder Reymer und Bartes zu Tichow, Jurgen und Peter Gebrüder zu Dubberow»*, fra den tredje Vilnow og Raddatz ([udsnit](../../images/kleist-quandt-1477-lehnbrief-reimer-bartes.jpg), [PDF s. 235](https://www.v-kleist.com/FG/Genealogie/AllgemeineGeschichte.pdf#page=235)). Pribbeslaws sønner står unavngivne, og Reimer og Bartes hører til en anden stamme.
+
+Quandts godsgennemgang siger det samme: «Tichow, 1425. 1477, Sitz des Hans und seiner Söhne» (s. 239, [udsnit](../../images/kleist-quandt-tichow-sitz-des-hans.jpg)). Tychow-Dubberow-bindet har Hans Clest (I. 24) på Tychow omkring 1425 og hans sønner Reimer og Bartes som besiddere 1477 (s. 131, [udsnit](../../images/kleist-dubberow-tychow-hans-sons-reimer-bartes.jpg)), og kalder dem fætre til Jürgen og Peter på Dubberow (s. 136, [udsnit](../../images/kleist-dubberow-reimer-bartes-vettern.jpg)). Lehnbrevet, Quandt og slægtsbogen er altså enige. Der er ingen kildekonflikt om Reimers og Bartes' far.
+
+Konsekvens i træet: Hans på Tychow er tilføjet som far til Bartes (`p222336`, conf *probable*, fordi navnet Hans ikke står i selve brevet). Tychow-Dubberow-stammen (Bartes → Andreas → Carsten → Bernd → Christian II.60) og Muttrin-stammen (til Cartz Ulrik) er fortsat adskilte i træet; de mødes kun i den unavngivne Oldervater før 1477, som ikke er oprettet som person. Lehnbrevet selv (Urk. 125, Stettin) er ikke set i original; det er Quandts udgave, der citeres.
