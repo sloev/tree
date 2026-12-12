@@ -3,7 +3,8 @@ id: "lorenz-woyten-stojentin"
 schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "von Woyten og von Stojentin: identiteter og afstamningspåstande"
-status: "hypothesis"
+status: "partial"
+validation: "Tychow-Dubberow-bindet s. 143 med note 325 læst og udsnit publiceret; Georg II.55 er Christinas mand; ældre Woyten/Stojentin-led holdes uden for træet"
 person_ids:
   - "p217"
 ---
@@ -167,15 +168,21 @@ Search the cited Zedler article and contemporary church, probate or estate recor
 
 *Provenance: Tværgående forskningsledger, indarbejdet 16.11.2026 · imported_on: 2026-11-16*
 
-## Note: Christina von Woyten: MyHeritage/Geni result cluster (17 November 2026)
+## Note: Christina von Woyten: slægtsportal/Geni result cluster (17 November 2026)
 
 The uploaded search snapshot `200.pdf` records the first 50 results for “Christina von Woyten” (snapshot dated 17 November 2026; 20,353 results were reported by the search page):
 
-- p.1: a Geni World Family Tree result “Christina von Woyten” lists Georg (Jürgen) II.44 von Kleist as a husband and Hedwig Maria von Kleist as a child. The same page contains a MyHeritage “Christina Von Below (født Von Woyten)” profile.
-- p.2–3: several MyHeritage trees repeat variants “Christina von Kleist (født von Woyten)” and “Christina von Below (født von Woyten)”. One profile gives birth year 1610 and a private/redacted father styled von Woyten; some list Regina von Kleist (born von Woyten) as a sibling.
+- p.1: a Geni World Family Tree result “Christina von Woyten” lists Georg (Jürgen) II.44 von Kleist as a husband and Hedwig Maria von Kleist as a child. The same page contains a genealogy-portal “Christina Von Below (født Von Woyten)” profile.
+- p.2–3: several portal trees repeat variants “Christina von Kleist (født von Woyten)” and “Christina von Below (født von Woyten)”. One profile gives birth year 1610 and a private/redacted father styled von Woyten; some list Regina von Kleist (born von Woyten) as a sibling.
 - p.3: the Mattick tree lists Catharina von Puttkamer (born von Woyten) as a sibling.
 - p.5: one tree styles her “Christina von Kleist/Von Below (født Von Woyten a. Versin)”, gives circa 1610–1645, and shows both parents as private/redacted; the mother's displayed maiden style is von Stojentin. A second profile on the same page repeats the circa 1610 birth and Regina von Kleist sibling association.
 
 This cluster is useful for targeted identity comparison, but repeated profiles are not independent evidence and may copy a common pedigree. The search result does not establish that all Christina von Woyten / von Below / von Kleist entries are one woman, nor does it settle which Georg is meant. No redacted/private parent identity has been inferred or reproduced. Keep the two-Georg distinction and all competing Christina identities open until contemporary records or independently sourced scholarship resolve them.
 
-*Provenance: Uploaded Downloads.zip; SHA-256 Downloads.zip: a9d0047872d38addb8fa060442d246d08f803cd7976b51c4caa5dd64fb701170. MyHeritage result snapshots dated 17 November 2026. Snapshot filenames/pages below are the source locators; the truncated search URLs printed in the PDFs are not treated as direct record permalinks. · imported_on: 2026-11-17*
+*Provenance: Uploaded Downloads.zip; SHA-256 Downloads.zip: a9d0047872d38addb8fa060442d246d08f803cd7976b51c4caa5dd64fb701170. Genealogy-portal result snapshots dated 17 November 2026. Snapshot filenames/pages below are the source locators; the truncated search URLs printed in the PDFs are not treated as direct record permalinks. · imported_on: 2026-11-17*
+
+## Afklaret 12. december 2026: de to Georg-personer
+
+Tychow-Dubberow-bindet (tysk original, s. 143) skiller de to Georg-personer ad: Georg II.55 på Gr.-Tychow († efter 1645) havde kun datteren Hedwig Maria, gift med oberst Christian II.60, som arvede hans len; hans hustru var Christina v. Woyten, enke efter Otto v. Below på Pustamin og datter af Benedictus v. Woyten på Versin, fyrstelig pommersk hauptmand i Bütow, og Elisabeth v. Stojenthin fra Giesebitz. Note 325 siger udtrykkeligt, at v. d. Osten fejlagtigt tillægger hende Georg II.44 på W.-Tychow ([udsnit](../../images/kleist-dubberow-georg-II55-christina-woyten.jpg), [PDF s. 145](https://www.v-kleist.com/FG/Dubberow.pdf#page=145)). Den barnløse første ægtefælle, som v. d. Osten giver Georg II.44 (s. 36), er altså samme Christina, fejlplaceret. Oberstens ægteskab med Hedwig Maria, Georgs datter, står også på s. 161 ([PDF s. 163](https://www.v-kleist.com/FG/Dubberow.pdf#page=163)).
+
+Træet følger allerede slægtsbogen: Christina (`p13899`) er gift med Georg II.55 (`p13898`), forældre Benedictus og Elisabeth, og Otto v. Below er kun første ægtefælle. Ældre Woyten- og Stojentin-generationer (Zedler-sekvensen og Hans v. Stojentin 1446–1517) er bevidst ikke oprettet i træet og forbliver ubekræftede spor; de kræver Zedler bd. 59 og arkivkilder, før de kan bruges.
