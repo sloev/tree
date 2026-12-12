@@ -2,11 +2,18 @@
 
 This repository is the public, curated publication layer for the family-history project. It is NOT an intake, OCR, private research or DNA-analysis workspace.
 
+## Branch policy — mandatory for every agent
+- **Work only on `main`.** Commit and push directly to `main`.
+- **Never create branches** (including `claude/*`, `ccr-*`, feature, review, or temporary agent branches).
+- **Never open pull requests** for routine research, publication, or automation work.
+- Do not suggest or wait for a branch/PR workflow. The private publication workflow already commits public-safe material straight to `main`.
+- Only create a branch if the user explicitly orders one for a named exception; otherwise stay on `main`.
+
 ## Mandatory startup
 1. Read `AGENT_PROTOCOL.yaml` (machine-readable contract).
 2. Read `research_method.md` and the latest relevant entries in `coop.log.md`.
 3. Inspect the relevant person, claim, source, place and media records before editing.
-4. Confirm the current branch and working tree. Work on `main` unless a task explicitly requires a review branch.
+4. Confirm the current branch is `main`. If you are not on `main`, switch to `main` before any edit. Do not create a new branch.
 
 ## Roles
 - **Genealogical researcher:** develop evidence-backed historical claims using only approved/public-safe material.
