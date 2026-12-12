@@ -1,6 +1,6 @@
 ---
 id: 1880-blaagaardsgade-directory-fischer-asylbestyrinde
-type: source
+schema: source/v1
 title: 1880 København adressebog — Blaagaardsgade 30, Fischer Asylbestyrinde
 validation: lead
 status: hypothesis
