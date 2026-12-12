@@ -1,5 +1,14 @@
-protocol_version: "1.1"
+protocol_version: "1.2"
 repository_role: public_publication
+branch_policy:
+  required_branch: main
+  agents_must:
+    - "Commit and push only to main"
+  agents_must_not:
+    - "create_branches"
+    - "create_feature_or_agent_branches"
+    - "open_pull_requests_for_routine_work"
+  exception: "Only when the user explicitly orders a named branch for a specific exception"
 source_of_truth:
   structured_records: "content/**/*.md"
   media: ["images/**", "media/files/**"]
@@ -35,9 +44,14 @@ workflow:
   trigger_scope: ["content/**", "images/**", "media/files/**", "site/**", "scripts/**"]
   newsbulletin: "One concise Danish story per substantive public research/media commit."
   privacy: "Never copy private DNA, match-level or living-person data."
+  agent_git:
+    branch: main
+    create_branches: false
+    open_pull_requests: false
 completion:
   - "Research claim has source references and an explicit validation status."
   - "Contradictions and unresolved questions remain visible."
   - "Nyhedsbulletin entry appears for substantive public work."
   - "Build and integrity checks pass."
   - "coop.log.md records factual handoff."
+  - "All agent commits landed on main; no agent-created branches."
