@@ -15,6 +15,7 @@ sources:
   - "danske-jurister-1736-1936-bind-2-gedde"
   - "danske-jurister-1736-1936"
   - "personalhistorisk-tidsskrift-1882-gjedde-stamtavle"
+  - "hof-statskalender-1847-magnus-cornelius-moller"
 ---
 
 ## Claim
@@ -34,14 +35,14 @@ Status: `trykt belæg; kirkebøgerne ikke set`.
 
 - Oringe var stedet for Østifternes Sindssygeanstalt, som åbnede i 1858 (Psykiatrihistorisk Museum Oringe). Kilden siger kun "paa Oringe". Den siger ikke, at han var patient, og det skal ikke skrives som et faktum, før en begravelsesindførsel eller en patientprotokol er set.
 - Overgangen fra "Bestyrer" til "Ejer" af Viborggaard er ikke dateret. Personposten siger fortsat, at han bestyrede gården for mosteren 1840–50.
-- Magnus Cornelius Møller og Emilie Charlotte Bertelsen er oprettet som personer (p218, p219) med `conf: probable`, fordi de kun hviler på dette ene trykte opslag.
+- Magnus Cornelius Møller og Emilie Charlotte Bertelsen er oprettet som personer (p218, p219) med `conf: probable`, fordi faderskabet kun hviler på dette ene trykte opslag. Kalenderne 1839 og 1847 bekræfter hans embede, ikke at han var Charlottes far.
 
 ## Missing
 
 - Begravelsen i Vordingborg Landsogns kirkebog, oktober 1864, og en eventuel dødsattest.
 - Charlottes dåb i Garnisons Kirke, marts 1815, som skal bekræfte forældrene.
 - Charlottes begravelse i Herlufmagle, januar 1893.
-- Magnus Cornelius Møllers levetid og stilling i Hof- og Statscalenderen.
+- Magnus Cornelius Møllers fødsel og død. Embedet er nu læst i Hof- og Statskalenderen 1839 og 1847; se [1839–1847: Magnus Cornelius Møller fra administrator til directeur](magnus-cornelius-moller-brandassurance-1839-1847.md).
 
 ## Next
 
