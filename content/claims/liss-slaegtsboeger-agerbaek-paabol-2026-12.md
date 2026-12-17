@@ -5,7 +5,7 @@ branch: "Jørgensen (Liss Pedersens aner)"
 title: "To slægtsbøger i familieeje fører Liss Pedersens fars og mors linjer tre led længere tilbage"
 status: "partial"
 validation: "sekundære slægtsbøger, læst på fotos; de citerede kirkebøger og protokoller er ikke selv set"
-person_ids: ["a80","a81","a160","a161","a162","a163","a320","a321","a322","a323","a324","a325","a326","a327","p40","p41","p20","p21","p10","p11","p22","p23","a44","a45","a90","a91","a180","a181","a182","a183"]
+person_ids: ["a80", "a81", "a160", "a161", "a162", "a163", "a320", "a321", "a322", "a323", "a324", "a325", "a326", "a327", "p40", "p41", "p20", "p21", "p10", "p11", "p22", "p23", "a44", "a45", "a90", "a91", "a180", "a181", "a182", "a183", "a642", "a643", "a644", "a645", "a646", "a648", "a649", "a650", "a651", "a652", "a654", "a1296", "a1298", "a1299", "a1300", "a1302", "a1303", "a2592", "a2598", "a2604", "a5184"]
 source_ids: ["slaegtsbog-peder-jensen-agerbaek-1975","slaegtsbog-christen-andersen-kirsten-christensdatter-paabol","skoede-nr-starup-1892-jens-pedersen-niels-pedersen"]
 ---
 
@@ -45,6 +45,24 @@ To slægtsbøger, som familien har bevaret, dækker begge Liss Pedersens foræld
 
 ![Hulda Christensen](../../images/christensen-slaegtsbog-hulda-christensen.jpg)
 
+**Runde 2 (17.12.2026):** Agerbæk-bogens ældre anetavle er nu læst for ane 18–30, 48–55, 96–108 og 192 og giver 21 nye aner (a642–a654, a1296–a1303, a2592–a5184): Jens Hermandsen på Lykkesgaard/Rebelsig/Knoldkær i Vejrup, Christen Nielsen Helle i Vilslev, Søren Hansen i Hunderup, Søren Pedersen Smed i Aatte (fæstebrev 1738), Peder Olufsen og Jacob Jensen i Hulvad, Christen Christensen i Glejbjerg og Christen Kolbech i Terpling, og bag dem Nørbølling-gården i Folding sogn, der kan følges i matriklerne 1688 og 1664 til Peder Knudsen. Led med kirkebogsdata i bogen står som *sandsynlige*; de fire ældste, der kun hviler på matrikler, står som *fortalt*.
+
+![Ane 18–22: Jens Hermandsen, Edel, Christen Nielsen Helle, Karen Jesdatter, Søren Hansen](../../images/agerbaek-1975-ane-18-22-hermandsen-helle-hunderup.jpg)
+
+![Fæstebrev fra Sønderskov 3. januar 1738 til Søren Pedersen Smed på gården i Aatte (faksimile i bogen)](../../images/agerbaek-1975-faestebrev-1738-soeren-pedersen-smed-aatte.jpg)
+
+![Ane 24–25: Søren Pedersen Smed og Anne Hansdatter](../../images/agerbaek-1975-ane-24-25-soeren-pedersen-smed-anne-hansdatter.jpg)
+
+![Ane 26–30: Peder Olufsen, Karen Jacobsdatter, Christen Christensen, Christen Kolbech](../../images/agerbaek-1975-ane-26-30-hulvad-glejbjerg-terpling.jpg)
+
+![Ane 48–51: Peder Sørensen Smed (fæstebrev 1744), Hans Christensen, Dorthe Sørensdatter](../../images/agerbaek-1975-ane-48-51-noerboelling-aatte-faestebrev-1744.jpg)
+
+![Ane 52–55: Oluff Jespersen, Jacob Jensen, Johanne Andersdatter](../../images/agerbaek-1975-ane-52-55-eskelund-hulvad.jpg)
+
+![Ane 96–108 i matriklen 1688](../../images/agerbaek-1975-ane-96-108-matrikel-1688.jpg)
+
+![Ane 192: Peder Knudsen i matriklen 1664](../../images/agerbaek-1975-ane-192-peder-knudsen-matrikel-1664.jpg)
+
 Slægtsbøgernes folketællingsuddrag stemmer med de folketællinger, træet allerede bygger på (FT-1834/1845 Agerbæk; FT-1834 Hoven). Hver ny ane har slægtsbogen som eneste kilde og står derfor som *sandsynlig*.
 
 ## Differences and open questions
@@ -52,7 +70,8 @@ Slægtsbøgernes folketællingsuddrag stemmer med de folketællinger, træet all
 - Christen Andersen (a44): bogen skriver født 9. januar 1819, Link-Lives' dåbstransskription 19. januar 1819. Træet beholder 19.1., indtil Hoven kirkebog er set.
 - Ane Else Jensen/Pedersen (p21): bogen kalder hende Jensen; folketællingerne Pedersen (datter af Peder Jensen).
 - Johanne Kirstine Sørensdatters (a163) død og vielse står ikke i den fotograferede del af bogen.
-- Agerbæk-bogens anetavle fortsætter til mindst 6.–7. generation (Aatte, Nørbølling, Hulvad, Terpling, Vilslev, Hunderup). De ældre led er registreret privat som spor og tilføjes, når siderne er læst ordentligt.
+- Agerbæk-bogens ældre led er tilføjet i runde 2. Bogen nævner to mulige hustruer, som ikke er oprettet: ane 49 "måske" Dorthea Hansdatter (begravet 1767, 76 år) og ane 53 "måske" Karen Ifversdatter. Faderen til Jens Pedersen på Lykkesgaard (ane 16–17) og Anna Sørensdatters mor (ane 23) står ikke i de fotograferede sider.
+- Bogens generationsoverskrifter tæller fra Peder Jensen som 1. generation til ane 192 som 8. generation; træet bruger kun anenumrene.
 
 ## Missing
 

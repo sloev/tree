@@ -8,7 +8,7 @@ source_type: "trykt slægtsbog (sekundær; anetavle bygget på kirkebøger, folk
 original_url: null
 accessed: "2026-12-17"
 local_copy: null
-page_reference: "Anetavlen 1.–3. generation (ane 2–15); efterkommeroversigten afsnit I–I.A.1"
+page_reference: "Anetavlen ane 2–30, 48–55, 96–108 og 192; efterkommeroversigten afsnit I–I.A.1"
 ---
 ## Hvad kilden siger
 
@@ -29,3 +29,5 @@ Sekundær fremstilling, men med detaljerede henvisninger: dåbsdage, faddere, fo
 ## Brugt i træet
 
 Ane 80–81 (dåb, vielse, død), nye aner 160–163 og 320–327, samt dødsdatoer for Jens Pedersen (p40), Kirsten Marie Nielsen (p41), Niels Pedersen (p20) og Ane Else (p21). Se [påstanden](../claims/liss-slaegtsboeger-agerbaek-paabol-2026-12.md).
+
+Runde 2 (17.12.2026): 21 ældre aner fra anetavlen (ane 18–192), herunder fæstebrevene fra Sønderskov 1738 og 1744 og matrikeluddragene 1664 og 1688.
