@@ -42,3 +42,9 @@ Den officielle Arkivalieronline ENB-oversigt viser, at Assing har en **Enestemin
 Assing enesteministerialbog (FKVD 1810–1815), 1812: «Den 29 Febr: fødte Lars Christensen Dørling og Hustrue Karen Sørensdatter i Paarup Melgaard en Søn, der samme dag ved Hjemmedaab fik Navnet: Jens Peder.» Det giver Jens Peder Larsens fødsel og forældre. Kirkens fremstilling med faddere står senere i 1812 og er ikke læst endnu. Se [scanningsudsnittet](../../images/assing-1812-jens-peder-larsen-daab.jpg).
 
 *Provenance: Arkivalieronline, læst i originalscanning 17.12.2026; udsnit vist som medie. · imported_on: 2026-12-17*
+
+## Note: Dåben blev stadfæstet i kirken 27. marts 1812
+
+«Den 27 Martii blev Lars Dørlings Søns Daab (: fra 29 Febr:) stadfæstet i Kirken.» Faddere: Ellen Heningsdatter, Paarup, bar ham; Mette Chrestensdatter ibid.; Søren Jensen, Østergaard; Chresten Sørensen, Astrup [læsning usikker]; Jens Heningsen. Samme dag holdt moderen kirkegang. Se [scanningsudsnittet](../../images/assing-1812-jens-peder-fremstilling.jpg).
+
+*Provenance: Arkivalieronline, læst i originalscanning 17.12.2026; udsnit vist som medie. · imported_on: 2026-12-17*
