@@ -3,7 +3,7 @@ id: "lorenz-danish-kleist-1775"
 schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "Frederik Christian von Kleist: dåb i Kolding 1775 og identitet"
-status: "needs"
+status: "partial"
 person_ids:
   - "p868"
 ---
@@ -264,3 +264,13 @@ Hirsch' officerskartotek, bind 6-2, ark 14–15, er læst i skanningen ([udsnit]
 Det er en uafhængig bekræftelse af Harbous 8. januar. Den giver desuden en konkret dåbsdato, så Selmers "3. januar" er i strid med både fødsel og dåb. Navnet på kortet er Frederik Christian, ikke "Christian Frederik Vilhelm". Dødsdatoen 21.5.1848 er den samme som Harbous.
 
 **Næste skridt:** slå dåben 19. januar 1775 op i Kolding Sankt Nikolaj (C 469-3 og C 469-7). Kirkebogen er stadig ikke set, så status ændres ikke.
+
+## Note: Dåben er fundet i Kolding Sankt Nikolajs kirkebog (14. december 2026)
+
+Indførslen er læst i originalen: Kolding Sankt Nikolaj, enesteministerialbog FKVD 1751–1815 (Arkivalieronline, ny scanning i farver), s. 177, opslag 93 ([udsnit af kirkebogen](../../images/kolding-1775-frederik-christian-kleist-daab.jpg), [billedet i Arkivalieronline](https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=24257105#736168,98871529)).
+
+Ordret, under «Ægte Børn Døbte» 1775: «Janr. 19. Hr. Major von Kleistes Friderich Christian. Test[es]: Frue Geheime Raadinde von der L[ühe?], Frue Obrist Lieutenantinde v. Friis, Hr. Geheime Conferentz Raad von Bülow, Hr. Obriste von Wol[f]sgeil [?], Hr. general Adjudant v. Waltersdorff.» Usikre læsninger er markeret med [?].
+
+Det bekræfter dåben 19. januar 1775 i Kolding og at barnet hed Friderich Christian og var søn af Major von Kleist, som Hirsch-kortet og Harbou siger. Kirkebogen har ingen fødselsdato, så 8. januar hviler fortsat på Hirsch og Harbou. Selmers 3. januar strider ikke mod dåben, men har ingen støtte i en primær kilde. Status ændres til «partial»: dåb, navn og fader er dokumenteret i originalen, fødselsdatoen er det ikke.
+
+Fadderne bør identificeres senere (bl.a. generaladjudant Waltersdorff og gehejmekonferensråd von Bülow). Samme bog har i februar 1774 «Majorinde von Kleist» som fadder ved et andet barn (s. 181, opslag 95).
