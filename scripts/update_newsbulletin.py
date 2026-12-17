@@ -5,6 +5,7 @@ import argparse, json, re, subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 import yaml
+from bulletin_describe import describe
 
 ROOT=Path(__file__).resolve().parents[1]
 CONTENT=ROOT/"content"
@@ -68,20 +69,60 @@ def prior_date(before):
     value=subprocess.check_output(["git","show","-s","--format=%cs",before],cwd=ROOT,text=True).strip()
     return value or datetime.now(timezone.utc).date().isoformat()
 
-def short_list(items,limit=3):
-    labels=[x["label"] for x in items]
-    if not labels:
-        return ""
-    shown=", ".join(labels[:limit])
-    if len(labels)>limit:
-        shown+=f" (+{len(labels)-limit})"
-    return shown
+def load_bulletins(raw):
+    bulletin_start=raw.find("bulletins:")
+    front_matter_end=raw.find("\n---", raw.find("---")+3)
+    if bulletin_start < 0 or front_matter_end < 0:
+        raise SystemExit("activity.md bulletins field/front matter not found; refusing to overwrite")
+    bulletin_value_start=raw.find("[", bulletin_start)
+    if bulletin_value_start < 0 or bulletin_value_start > front_matter_end:
+        raise SystemExit("activity.md bulletins JSON array not found; refusing to overwrite")
+    return json.loads(raw[bulletin_value_start:front_matter_end].strip())
+
+def write_bulletins(raw,bulletins,snapshot=None):
+    if snapshot is not None:
+        raw=re.sub(r"(?m)^stats_snapshot:.*\n","",raw)
+    replacement=("stats_snapshot: "+json.dumps(snapshot,ensure_ascii=False,separators=(",",":"))+"\n" if snapshot is not None else "")
+    replacement+="bulletins: "+json.dumps(bulletins,ensure_ascii=False,separators=(",",":"))
+    bulletin_start=raw.find("bulletins:")
+    front_matter_end=raw.find("\n---", raw.find("---")+3)
+    if bulletin_start < 0 or front_matter_end < 0:
+        raise SystemExit("Could not locate activity front matter safely")
+    ACTIVITY.write_text(raw[:bulletin_start]+replacement+raw[front_matter_end:],encoding="utf-8")
+
+GENERIC=("Redaktionel ændring i slægtshistorien","Der er tilføjet nyt historisk materiale","Kildegrundlag og åbne spørgsmål fremgår af de berørte poster","Se de berørte poster")
+
+def rewrite_all():
+    """Re-describe every stored bulletin from its recorded paths (current file contents)."""
+    raw=ACTIVITY.read_text(encoding="utf-8")
+    bulletins=load_bulletins(raw)
+    kept=[];rewritten=dropped=0
+    for item in bulletins:
+        if not isinstance(item,dict):
+            continue
+        story=describe(item.get("paths") or [])
+        if story:
+            for key in ("title","body","label","links","more","images","people"):
+                item.pop(key,None)
+            item.update(story)
+            rewritten+=1
+            kept.append(item)
+        elif any(g in str(item.get("title",""))+str(item.get("body","")) for g in GENERIC):
+            dropped+=1
+        else:
+            kept.append(item)
+    write_bulletins(raw,kept)
+    print(f"Rewrote {rewritten} bulletins, dropped {dropped} with nothing concrete, kept {len(kept)}.")
 
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--before",default="")
     ap.add_argument("--after",default="HEAD")
+    ap.add_argument("--rewrite-all",action="store_true",help="re-describe every stored bulletin")
     args=ap.parse_args()
+    if args.rewrite_all:
+        rewrite_all()
+        return
     paths=changed_paths(args.before,args.after)
     paths=[p for p in paths if p!="content/activity.md"]
     research=[p for p in paths if p.startswith("content/") and p not in ("content/activity.md","content/STATUS.md","content/README.md")]
@@ -90,92 +131,34 @@ def main():
         print("No substantive public research/media changes; bulletin unchanged.")
         return
 
-    entries={"people":{},"claims":{},"sources":{},"places":{},"media":{}}
-    for path in research:
-        if path=="content/person-enrichment.md":
-            enrichment_changes(path,args.before,"people",entries)
-        elif path=="content/research-enrichment.md":
-            enrichment_changes(path,args.before,"claims",entries)
-        elif path.startswith("content/people/") and path.endswith(".md"):
-            add_entry(entries,path,"people")
-        elif path.startswith("content/claims/") and path.endswith(".md"):
-            add_entry(entries,path,"claims")
-        elif path.startswith("content/sources/") and path.endswith(".md"):
-            add_entry(entries,path,"sources")
-        elif path.startswith("content/places/") and path.endswith(".md"):
-            add_entry(entries,path,"places")
-        elif path.startswith("content/media/") and path.endswith(".md"):
-            add_entry(entries,path,"media")
-
-    # If binary media changed, resolve its descriptive metadata where available.
-    for path in media:
-        for record in sorted((CONTENT/"media").glob("*.md")):
-            meta,_=parse_record(record.read_text(encoding="utf-8"))
-            if meta.get("file")==path:
-                add_entry(entries,str(record.relative_to(ROOT)),"media")
-
     raw=ACTIVITY.read_text(encoding="utf-8")
-    bulletin_start=raw.find("bulletins:")
-    front_matter_end=raw.find("\n---", raw.find("---")+3)
-    if bulletin_start < 0 or front_matter_end < 0:
-        raise SystemExit("activity.md bulletins field/front matter not found; refusing to overwrite")
-    bulletin_value_start=raw.find("[", bulletin_start)
-    if bulletin_value_start < 0 or bulletin_value_start > front_matter_end:
-        raise SystemExit("activity.md bulletins JSON array not found; refusing to overwrite")
-    bulletins=json.loads(raw[bulletin_value_start:front_matter_end].strip())
+    bulletins=load_bulletins(raw)
     commit=args.after if args.after and set(args.after)!={"0"} else subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
     if any(isinstance(x,dict) and x.get("commit")==commit for x in bulletins):
         print("Bulletin already exists for this commit.")
         return
-
-    people=list(entries["people"].values())
-    claims=list(entries["claims"].values())
-    sources=list(entries["sources"].values())
-    places=list(entries["places"].values())
-    media_items=list(entries["media"].values())
-    categories=[]
-    if people: categories.append("Personer: "+short_list(people))
-    if claims: categories.append("Forskningsspor: "+short_list(claims,2))
-    if sources: categories.append("Kilder: "+short_list(sources,2))
-    if places: categories.append("Steder: "+short_list(places,2))
-    if media_items: categories.append("Billeder: "+short_list(media_items,2))
-
-    if claims:
-        title=claims[0]["label"]
-    elif people:
-        title="Personoplysninger: "+short_list(people,2)
-    elif sources:
-        title="Kildearbejde: "+short_list(sources,2)
-    elif places:
-        title="Steder i slægtshistorien: "+short_list(places,2)
-    elif media_items:
-        title="Historiske billeder: "+short_list(media_items,2)
-    else:
-        title="Redaktionel ændring i slægtshistorien"
-    body=" · ".join(categories) if categories else "Der er tilføjet nyt historisk materiale."
-    body+=". Kildegrundlag og åbne spørgsmål fremgår af de berørte poster."
-
+    expanded=list(research)
+    for path,kind in (("content/person-enrichment.md","people"),("content/research-enrichment.md","claims")):
+        if path in research:
+            found={"people":{},"claims":{},"sources":{},"places":{},"media":{}}
+            enrichment_changes(path,args.before,kind,found)
+            expanded+=[x["path"] for x in found[kind].values()]
+    story=describe(expanded+media)
+    if not story:
+        print("Nothing concrete to describe; no bulletin added.")
+        return
     now=datetime.now(timezone.utc)
     item={
       "date":now.date().isoformat(),
       "date_label":now.strftime("%d.%m.%Y"),
       "created_at":now.isoformat(timespec="seconds").replace("+00:00","Z"),
-      "title":title,"body":body,"paths":research+media,"commit":commit,
-      "people":[x["id"] for x in people]
+      "paths":list(dict.fromkeys(expanded+media)),"commit":commit,**story
     }
     bulletins.insert(0,item)
 
     snapshot=prior_counts(args.before)
     snapshot["date"]=prior_date(args.before)
-    stats_line="stats_snapshot: "+json.dumps(snapshot,ensure_ascii=False,separators=(",",":"))
-    raw=re.sub(r"(?m)^stats_snapshot:.*\n","",raw)
-    replacement=stats_line+"\nbulletins: "+json.dumps(bulletins,ensure_ascii=False,separators=(",",":"))
-    bulletin_start=raw.find("bulletins:")
-    front_matter_end=raw.find("\n---", raw.find("---")+3)
-    if bulletin_start < 0 or front_matter_end < 0:
-        raise SystemExit("Could not locate activity front matter safely")
-    raw=raw[:bulletin_start]+replacement+raw[front_matter_end:]
-    ACTIVITY.write_text(raw,encoding="utf-8")
+    write_bulletins(raw,bulletins,snapshot)
     print(f"Added content-specific Nyhedsbulletin story for {commit}.")
 
 if __name__=="__main__":

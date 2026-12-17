@@ -653,3 +653,8 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - New `scripts/markdown_render.py` renders all record Markdown to HTML at build time (Python-Markdown from requirements.txt; tables, lists, fenced code). Raw HTML in records is escaped, links to `../claims/x.md`, `../people/…`, `../sources/…`, `../places/…`, `../media/…` become site routes, and `../../images/x.jpg` becomes `media/x.jpg` (the build copies those images to docs/media).
 - `interactive_site.py` now emits `*_html` fields; `site/template.html` shows them in `.md` blocks. Raw text is kept only where search needs it.
 - Checked locally: compile --check, build, check_generated_links (0 broken); headless browser on all 147 claims and a 40-person sample: no raw Markdown left, no broken embedded images, no JS errors.
+
+## 2026-12-17 — Nyhedsbulletin describes concrete additions
+- `scripts/update_newsbulletin.py` now builds each story with `scripts/bulletin_describe.py`: the title and text come from the published news note (content/news) or the claim's own summary; people named (by id or unique full name), claims, sources and places become links; published scans tied to the update show as thumbnails. No story is written when nothing concrete can be described (no more "Redaktionel ændring i slægtshistorien").
+- `--rewrite-all` re-describes stored bulletins from their recorded paths. Run once: 160 rewritten, 5 generic ones with nothing to describe dropped, 192 kept.
+- Renderer (`scripts/interactive_site.py`, template CSS) shows the label, paragraphs, thumbnails and record links. Fixed a root-relative claim link in news-lango-family-photo note that failed check_local_links.

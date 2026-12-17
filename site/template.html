@@ -387,6 +387,16 @@ body:not(.show-uncertain) .ft-item.uncertain>.ft-line{display:none}
   #nyheder .bulletin-item p{line-height:1.55}
 }
 
+/* Nyhedsbulletin: konkrete henvisninger og miniaturer af scanninger. */
+#nyheder .bulletin-item .bulletin-points{margin:0;padding-left:1.2em;color:var(--ink-2);line-height:1.55;max-width:76ch}
+#nyheder .bulletin-thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+#nyheder .bulletin-thumb{display:block;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--paper)}
+#nyheder .bulletin-thumb img{display:block;height:96px;width:auto;max-width:180px;object-fit:cover}
+#nyheder .bulletin-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+#nyheder .bulletin-link{display:inline-flex;gap:5px;align-items:baseline;padding:3px 9px;border:1px solid var(--rule);border-radius:999px;font-size:.82rem;line-height:1.35;color:var(--ink);text-decoration:none;background:var(--paper)}
+#nyheder a.bulletin-link:hover{border-color:var(--accent);color:var(--accent)}
+#nyheder .bulletin-link span{font:500 .66rem/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
 /* Nyhedsbulletin: vis nyeste først og fold ældre indlæg sammen. */
 #nyheder .bulletin-more-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:2px}
 #nyheder .bulletin-more-wrap .muted{font-size:.82rem}
