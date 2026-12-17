@@ -26,3 +26,9 @@ Originale dåbsindførsler i Magleby 1829 og 1830 samt vielsesindførslen i Tved
 ## Next
 
 Gennemgå Magleby dåb 1829 og 1830 og Tved-vielsen 1838; registrér forældrene først efter kontrol af originalbillederne.
+
+## Note: Negativ kontrol i Magleby
+
+Magleby Fødte Mænd 1828–1838 har ingen Niels Christiansen født 24. marts 1829 (indførslerne februar–april 1829 er gennemset), og Fødte Kvinder 1828–1838 har ingen Inge Marie Rasmussen født 24. september 1830. Fødslerne skal derfor søges i et nabosogn. Tved 1838 er ikke undersøgt endnu.
+
+*Provenance: Arkivalieronline, læst i originalscanning 17.12.2026; udsnit vist som medie. · imported_on: 2026-12-17*
