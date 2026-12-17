@@ -7,6 +7,7 @@ No tree.json or other editable JSON source is read or written.
 from __future__ import annotations
 
 import html
+import urllib.parse
 import json
 import re
 from datetime import datetime, timezone
@@ -305,17 +306,75 @@ def build():
         except (TypeError, ValueError, OverflowError):
             return 0
 
+    def bulletin_inline(text):
+        """Escape, then allow **bold**, *italic*, [text](https://…) and bare https links."""
+        out = html.escape(text, quote=False)
+        out = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
+                     lambda m: '<a href="' + html.escape(m.group(2), quote=True) + '" target="_blank" rel="noopener">' + m.group(1) + '</a>', out)
+        out = re.sub(r'(?<!["=>])(https://[^\s<)]+[^\s<).,;])',
+                     lambda m: '<a href="' + m.group(1) + '" target="_blank" rel="noopener">' + m.group(1) + '</a>', out)
+        out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
+        out = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", out)
+        return out
+
+    def bulletin_body(text):
+        parts = []
+        for para in re.split(r"\n\s*\n", str(text or "").strip()):
+            lines = [l for l in para.splitlines() if l.strip()]
+            if not lines:
+                continue
+            bullets = [l for l in lines if l.startswith("• ")]
+            head = [l for l in lines if not l.startswith("• ")]
+            if head:
+                parts.append("<p>" + bulletin_inline(" ".join(head)) + "</p>")
+            if bullets:
+                parts.append('<ul class="bulletin-points">' + "".join("<li>" + bulletin_inline(b[2:]) + "</li>" for b in bullets) + "</ul>")
+        return "".join(parts)
+
+    # The page routes on the query parameter alone (see initialClaim/initialSource in the template).
+    link_routes = {"person": "?person={}", "claim": "?claim={}", "source": "?source={}",
+                   "place": "?place={}", "media": "?media={}"}
+    link_names = {"person": "Person", "claim": "Forskningsspor", "source": "Kilde", "place": "Sted", "external": "Original"}
+
     bulletin_html = ""
     for item in sorted((x for x in bulletins if isinstance(x, dict)), key=bulletin_timestamp, reverse=True):
         date = html.escape(str(item.get("date") or ""))
         label = html.escape(str(item.get("date_label") or date))
+        kind = html.escape(str(item.get("label") or "Opdatering"))
         title = html.escape(str(item.get("title") or "Opdatering om slægtsforskningen"))
-        body = html.escape(str(item.get("body") or ""))
         created_at = html.escape(str(item.get("created_at") or date))
+        images = ""
+        for img in item.get("images") or []:
+            src = str(img.get("src") or "")
+            if not re.fullmatch(r"media/[\w.\-]+", src):
+                continue
+            alt = html.escape(str(img.get("alt") or ""), quote=True)
+            href = html.escape("?media=" + urllib.parse.quote(str(img.get("id") or ""), safe=""), quote=True)
+            images += f'<a class="bulletin-thumb" href="{href}" title="{alt}"><img src="{html.escape(src, quote=True)}" alt="{alt}" loading="lazy"></a>'
+        chips = ""
+        for link in item.get("links") or []:
+            kind_key = str(link.get("type") or "")
+            if kind_key == "external":
+                href_raw = str(link.get("href") or "")
+                if not href_raw.startswith("https://"):
+                    continue
+                extra = ' target="_blank" rel="noopener"'
+            elif kind_key in link_routes:
+                href_raw = link_routes[kind_key].format(urllib.parse.quote(str(link.get("id") or ""), safe=""))
+                extra = ""
+            else:
+                continue
+            chips += (f'<a class="bulletin-link bl-{kind_key}" href="{html.escape(href_raw, quote=True)}"{extra}>'
+                      f'<span>{link_names[kind_key]}</span> {html.escape(str(link.get("label") or ""))}</a>')
+        if item.get("more"):
+            chips += f'<span class="bulletin-link muted">+ {int(item["more"])} flere</span>'
         bulletin_html += (
             f'<article class="bulletin-item auto-bulletin" data-created-at="{created_at}">'
-            f'<time datetime="{date}">{label}</time><span class="conf probable">Automatisk opdatering</span>'
-            f'<h3>{title}</h3><p>{body}</p></article>'
+            f'<time datetime="{date}">{label}</time><span class="conf probable">{kind}</span>'
+            f'<h3>{title}</h3>{bulletin_body(item.get("body"))}'
+            + (f'<div class="bulletin-thumbs">{images}</div>' if images else "")
+            + (f'<div class="bulletin-links">{chips}</div>' if chips else "")
+            + '</article>'
         )
 
     # Homepage statistics are computed from Markdown source records, never snapshots.
