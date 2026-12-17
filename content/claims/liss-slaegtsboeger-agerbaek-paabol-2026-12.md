@@ -63,6 +63,10 @@ To slægtsbøger, som familien har bevaret, dækker begge Liss Pedersens foræld
 
 ![Ane 192: Peder Knudsen i matriklen 1664](../../images/agerbaek-1975-ane-192-peder-knudsen-matrikel-1664.jpg)
 
+**Runde 3:** Blandt familiens papirer er Niels Pedersens (p20) forstærkningspas fra 1.1.1892 (født 1861, 37. bataillon) og hans aftægtskontrakt, tinglyst 1.8.1935, da han som fhv. gårdejer overdrog gården i Nr. Starup.
+
+![Forstærkningspas 1892 for Niels Pedersen (Starup)](../../images/forstaerkningspas-1892-niels-pedersen-starup.jpg)
+
 Slægtsbøgernes folketællingsuddrag stemmer med de folketællinger, træet allerede bygger på (FT-1834/1845 Agerbæk; FT-1834 Hoven). Hver ny ane har slægtsbogen som eneste kilde og står derfor som *sandsynlig*.
 
 ## Differences and open questions
