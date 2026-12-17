@@ -29,3 +29,9 @@ Slå Niels Jørgensen og bruden op i Vor Frue Kirkes vielsesregister 1814–1891
 Arkivalieronline's official list of church-register finding aids explicitly includes **København Vor Frue Sogn — Register til Vor Frue Kirkes vielser 1814–1891**. This is the correct index to start with for the 1854 marriage already identified in the dossier. The register should provide the reference to the relevant marriage entry; then inspect the original main and duplicate parish registers and transcribe the groom's birthplace exactly, along with age, occupation, residence, parents and witnesses. The ambiguous reading “Hove/Høje/Høve” must remain unresolved until the original entry is read. The index is a finding aid, not proof of the birthplace or identity.
 
 *Provenance: Arkivalieronline official register listing and Rigsarkivet churchbook guide, checked 17.11.2026; the 1854 entry itself has not yet been read. · imported_on: 2026-11-17*
+
+## Note: Kontrabogen 1854 angiver intet fødested
+
+Vor Frue kontraministerialbog, Viede 1838–1860, nr. 131: tjenestekarl Niels Jørgensen, 28 år, og pigen Johanne Sophie Hansdatter, 29 år, viet fredag 7. juli 1854 i kirken. Kontrabogen har kun alder, bopæl og forlovere, ikke fødested. Spørgsmålet er derfor stadig åbent; hovedministerialbogen og vielsesregisteret er endnu ikke læst. Se [scanningsudsnittet](../../images/vorfrue-1854-niels-jorgensen-vielse.jpg).
+
+*Provenance: Arkivalieronline, læst i originalscanning 17.12.2026; udsnit vist som medie. · imported_on: 2026-12-17*

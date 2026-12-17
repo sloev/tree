@@ -3,7 +3,7 @@ id: "liss-baptism"
 schema: claim/v1
 branch: "Liss Pedersen"
 title: "Dåb i Pårup Melgaard, 1812"
-status: "hypothesis"
+status: "partial"
 person_ids:
   - "a46"
   - "a47"
@@ -36,3 +36,9 @@ Rigsarkivet oplyser, at kirkebøger fra før ca. 1814 normalt er enesteministeri
 Den officielle Arkivalieronline ENB-oversigt viser, at Assing har en **Enesteministerialbog 1723–1815** (billedviser epid 24284385), og at Sønder Felding har sin egen tilsvarende bog (epid 24284384). Det afklarer hvilken primærkilde der skal undersøges for 1812, men bekræfter ikke, at den foreslåede dåb findes i bogen. Først når indførslen er læst, kan den bruges til identifikation.
 
 *Provenance: Arkivalieronline, ENB-oversigt og de to billedviserindgange, kontrolleret 17.11.2026. · imported_on: 2026-11-17*
+
+## Note: Fødslen i Pårup Melgaard 1812 er fundet
+
+Assing enesteministerialbog (FKVD 1810–1815), 1812: «Den 29 Febr: fødte Lars Christensen Dørling og Hustrue Karen Sørensdatter i Paarup Melgaard en Søn, der samme dag ved Hjemmedaab fik Navnet: Jens Peder.» Det giver Jens Peder Larsens fødsel og forældre. Kirkens fremstilling med faddere står senere i 1812 og er ikke læst endnu. Se [scanningsudsnittet](../../images/assing-1812-jens-peder-larsen-daab.jpg).
+
+*Provenance: Arkivalieronline, læst i originalscanning 17.12.2026; udsnit vist som medie. · imported_on: 2026-12-17*
