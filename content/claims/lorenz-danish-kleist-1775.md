@@ -4,7 +4,6 @@ schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "Frederik Christian von Kleist: dåb i Kolding 1775 og identitet"
 status: "partial"
-validation: "Dåbsindførslen 19.1.1775 læst i Kolding ministerialbog og udsnit publiceret; fødselsdag 8.1. efter Hirsch/Harbou, ingen fødselsdag i kirkebogen"
 person_ids:
   - "p868"
 ---
@@ -275,11 +274,3 @@ Ordret, under «Ægte Børn Døbte» 1775: «Janr. 19. Hr. Major von Kleistes Fr
 Det bekræfter dåben 19. januar 1775 i Kolding og at barnet hed Friderich Christian og var søn af Major von Kleist, som Hirsch-kortet og Harbou siger. Kirkebogen har ingen fødselsdato, så 8. januar hviler fortsat på Hirsch og Harbou. Selmers 3. januar strider ikke mod dåben, men har ingen støtte i en primær kilde. Status ændres til «partial»: dåb, navn og fader er dokumenteret i originalen, fødselsdatoen er det ikke.
 
 Fadderne bør identificeres senere (bl.a. generaladjudant Waltersdorff og gehejmekonferensråd von Bülow). Samme bog har i februar 1774 «Majorinde von Kleist» som fadder ved et andet barn (s. 181, opslag 95).
-
-## Dåben læst i kirkebogen 17. december 2026
-
-Kolding Sankt Nikolaj, præstens ministerialbog 1751–1815, fol. 177, døbte 1775 ([udsnit](../../images/kolding-1775-01-19-frederik-christian-v-kleist-daab.jpg), [Arkivalieronline, bsid 736168, billede 98871529](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=736168#736168,98871529)):
-
-> Januar 19. Hr. Major von Kleistes Friederich Christian. — Test: Frue Geheime Raadinde von der Lieth, Frue Oberst Leutnantinde v. Friis, Hr. Geheime Conferentz Raad von Bülow, Hr. Obriste von Wolfsgeil, Hr. General Adjutant v. Waltersdorff.
-
-Dåben er altså 19. januar 1775, og barnet er søn af major von Kleist. Indførslen har ingen fødselsdag og nævner ikke moren. Hirsch' kort (8. januar født, 19. januar døbt) og Harbou (8. januar) passer med dåbsdatoen; Selmers 3. januar har ingen støtte i kirkebogen. Træet beholder 8. januar som fødselsdag efter Hirsch og Harbou. Degnens parallelle bog (C 469-7) er ikke gennemset.
