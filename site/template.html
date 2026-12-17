@@ -133,6 +133,19 @@ button{font:inherit;color:inherit}
 .drawer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px}
 .drawer .src{font:400 .74rem/1.55 var(--f-data);color:var(--ink-2);word-break:break-word}
 .drawer .note{font-size:.9rem;line-height:1.6}
+/* Markdown rendered from records (notes, research, sources) */
+.md{overflow-wrap:anywhere;line-height:1.55}
+.md>:first-child{margin-top:0}.md>:last-child{margin-bottom:0}
+.md p,.md ul,.md ol,.md blockquote,.md pre,.md table{margin:0 0 .7em}
+.md h1,.md h2,.md h3,.md h4,.md h5,.md h6{font-size:1rem;font-weight:600;margin:1em 0 .4em}
+.md ul,.md ol{padding-left:1.3em;display:block}
+.md li{margin:.15em 0}
+.md blockquote{border-left:2px solid var(--rule-2);padding-left:10px;color:var(--ink-2)}
+.md img{max-width:100%;height:auto;display:block;margin:.4em 0;border:1px solid var(--rule)}
+.md code{font-family:var(--f-data);font-size:.85em}
+.md pre{white-space:pre-wrap}
+.md table.md-table{border-collapse:collapse;display:block;overflow-x:auto;font-size:.85em}
+.md table.md-table th,.md table.md-table td{border:1px solid var(--rule);padding:3px 6px;text-align:left;vertical-align:top}
 .plist{display:flex;flex-direction:column;gap:3px}
 .chip{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;color:var(--ink-2)}
 button.linkish{all:unset;cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule-2);text-underline-offset:3px}
@@ -778,7 +791,7 @@ function openPerson(id, push=true){
      <h2 id="d-name" style="font-size:1.5rem">${esc(p.name)}</h2>
      <a class="linkish" href="${esc(p.permalink)}">Åbn personens permanente visning ↗</a>
      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="ink2" style="font-size:.9rem">${esc(rel(p))}</span><span class="conf ${p.conf}">${confLabel[p.conf]||p.conf}</span></div></div>
-   ${personPhotos.length?'<div class="person-evidence">'+personPhotos.map(ph=>{const i=DATA.photos.indexOf(ph);return i<0?'':`<figure><a href="${esc(photoSourceUrl(ph))}" target="_blank" rel="noopener"><img src="${IMGS[i]}" alt="${esc(ph.title)}"></a><figcaption><b>${esc(ph.title)}</b>${esc(ph.caption||'')}<span>${evidenceLabel(ph.evidence_role)}</span><span>${esc(ph.credit||'')}</span></figcaption></figure>`;}).join('')+'</div>':''}
+   ${personPhotos.length?'<div class="person-evidence">'+personPhotos.map(ph=>{const i=DATA.photos.indexOf(ph);return i<0?'':`<figure><a href="${esc(photoSourceUrl(ph))}" target="_blank" rel="noopener"><img src="${IMGS[i]}" alt="${esc(ph.title)}"></a><figcaption><b>${esc(ph.title)}</b>${ph.caption_html||esc(ph.caption||'')}<span>${evidenceLabel(ph.evidence_role)}</span><span>${esc(ph.credit||'')}</span></figcaption></figure>`;}).join('')+'</div>':''}
    <dl>${lifeTxt?`<dt>Liv</dt><dd>${lifeTxt}</dd>`:''}
      ${p.occ.length?`<dt>Erhverv</dt><dd><ul>${p.occ.map(o=>`<li>${esc(o)}</li>`).join('')}</ul></dd>`:''}
      ${p.res.length?`<dt>Boede</dt><dd><ul>${p.res.map(r=>`<li><span style="font-family:var(--f-data);font-size:.8rem">${r[0]}</span> ${placeLink(r[1])}${r[2]?` <span class="muted">· ${esc(r[2])}</span>`:''}</li>`).join('')}</ul></dd>`:''}
@@ -791,7 +804,7 @@ function openPerson(id, push=true){
      ${kids.length?`<dt>Børn</dt><dd>${list(kids.map(q=>personLink(q)))}</dd>`:''}
      ${stepkids.length?`<dt>Stedbørn</dt><dd>${list(stepkids.map(q=>personLink(q)))}</dd>`:''}
    </dl>
-   ${p.note?`<p class="note">${esc(p.note)}</p>`:''}
+   ${p.note_html?`<div class="note md">${p.note_html}</div>`:p.note?`<p class="note">${esc(p.note)}</p>`:''}
    ${p.src.length?`<div><div class="eyebrow" style="margin-bottom:6px">Kilder</div><div class="src">${p.src.map(srcLink).join('<br>')}</div></div>`:''}`;
   wire(dBody);
   drawer.hidden=false; scrim.hidden=false; document.body.classList.add('drawer-open'); dBody.scrollTop=0;
@@ -991,17 +1004,17 @@ function renderForskning(){
       const claimPhotos=(DATA.photos||[]).filter(ph=>(ph.claim_ids||[]).includes(c.id));
       return `<article class="claim" id="claim-${c.id}">
       <div class="claim-foot"><span class="eyebrow">${esc(c.branch)}</span><span class="conf ${c.status==='needs'?'probable':'possible'}">${labels[c.status]||c.status}</span></div>
-      <h3>${esc(c.title)}</h3><p>${linkifyText(c.claim)}</p>
+      <h3>${esc(c.title)}</h3><div class="md">${c.claim_html||''}</div>
       ${claimPhotos.length?'<div class="claim-evidence" aria-label="Billedkilder knyttet til forskningssporet">'+claimPhotos.map(ph=>{const i=DATA.photos.indexOf(ph);return i<0?'':`<figure><a href="${esc(photoSourceUrl(ph))}" target="_blank" rel="noopener"><img src="${IMGS[i]}" alt="${esc(ph.title)}"></a><figcaption><b>${esc(ph.title)}</b><span>${evidenceLabel(ph.evidence_role)}</span><span>${esc(ph.credit||'')}</span></figcaption></figure>`;}).join('')+'</div>':''}
       <details><summary>Hvorfor er det ikke valideret — og hvad mangler?</summary>
-        <div><span class="claim-label">Hvad vi har</span><p>${linkifyText(c.evidence)}</p></div>
-        <div><span class="claim-label">Hvad der mangler</span><p>${linkifyText(c.missing)}</p></div>
-        <div><span class="claim-label">Næste kontrol</span><p>${linkifyText(c.next)}</p></div>
-        ${(c.research_notes||[]).length?'<div><span class="claim-label">Samlet forskningsmateriale ('+c.research_notes.length+' noter)</span>'+c.research_notes.map(n=>'<details class="research-note"><summary>'+esc(n.title)+(n.context&&n.context!==n.title?' · '+esc(n.context):'')+'</summary><div style="white-space:pre-wrap;overflow-wrap:anywhere">'+linkifyText(n.text)+'</div><p class="muted" style="font-size:12px">Overført fra '+esc(n.provenance||'ældre forskningsmateriale')+'</p></details>').join('')+'</div>':''}
+        <div><span class="claim-label">Hvad vi har</span><div class="md">${c.evidence_html||''}</div></div>
+        <div><span class="claim-label">Hvad der mangler</span><div class="md">${c.missing_html||''}</div></div>
+        <div><span class="claim-label">Næste kontrol</span><div class="md">${c.next_html||''}</div></div>
+        ${(c.research_notes||[]).length?'<div><span class="claim-label">Samlet forskningsmateriale ('+c.research_notes.length+' noter)</span>'+c.research_notes.map(n=>'<details class="research-note"><summary>'+esc(n.title)+(n.context&&n.context!==n.title?' · '+esc(n.context):'')+'</summary><div class="md">'+(n.text_html||linkifyText(n.text))+'</div><p class="muted" style="font-size:12px">Overført fra '+esc(n.provenance||'ældre forskningsmateriale')+'</p></details>').join('')+'</div>':''}
         ${(c.sources||[]).some(x=>String(x.url||'').startsWith('https://'))?'<div><span class="claim-label">Kilder og videre læsning</span><ul class="claim-sources">'+c.sources.filter(x=>String(x.url||'').startsWith('https://')).map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.label)+'</a></li>').join('')+'</ul></div>':''}
         ${personSources.length?'<div><span class="claim-label">Kilder på de tilknyttede personer</span><ul class="claim-sources">'+personSources.map(x=>'<li>'+srcLink(x.source)+' <span class="muted">('+esc(x.person)+')</span></li>').join('')+'</ul></div>':''}
       </details>
-      <details class="claim-original"><summary>Hele den oprindelige forskningspost</summary><div style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(c.body||"")}</div></details>
+      <details class="claim-original"><summary>Hele den oprindelige forskningspost</summary><div class="md">${c.body_html||''}</div></details>
       <div class="claim-foot"><span class="count">Spor-ID: ${esc(c.id)}</span><span class="count">${(c.research_notes||[]).length} overførte noter</span></div>
     </article>`;
     }).join('')||'<p class="muted">Ingen spor matcher søgningen.</p>';
@@ -1037,7 +1050,7 @@ function renderKort(){
     d.hidden=false;
     document.getElementById('pd-title').textContent=pl;
     const detail=(DATA.place_details||[]).find(x=>x.name===pl);
-    d.innerHTML=`<span class="muted">${esc(DATA.places[pl]?.[2]||detail?.meta?.region||"Sted")} · ${ev[pl].length} hændelser</span>`+(detail?.body?`<p style="white-space:pre-wrap">${esc(detail.body)}</p>`:"")+`<a class="linkish" href="${esc(DATA.place_urls?.[pl]||"#")}">Permanent link ↗</a>`+ev[pl].map(e=>`<span>${personLink(e.p)} <span class="muted">${esc(e.what)}</span></span>`).join('')+`<button class="linkish" id="pd-all" style="margin-top:6px">Vis alle steder</button>`;
+    d.innerHTML=`<span class="muted">${esc(DATA.places[pl]?.[2]||detail?.meta?.region||"Sted")} · ${ev[pl].length} hændelser</span>`+(detail?.body_html?`<div class="md">${detail.body_html}</div>`:"")+`<a class="linkish" href="${esc(DATA.place_urls?.[pl]||"#")}">Permanent link ↗</a>`+ev[pl].map(e=>`<span>${personLink(e.p)} <span class="muted">${esc(e.what)}</span></span>`).join('')+`<button class="linkish" id="pd-all" style="margin-top:6px">Vis alle steder</button>`;
     wire(d);
     document.getElementById('pd-all').addEventListener('click',()=>{d.hidden=true;document.getElementById('pd-title').textContent='Steder efter antal hændelser';});
   }
@@ -1373,19 +1386,19 @@ function renderKilder(){
     const m=s.meta||{}, box=document.getElementById('source-detail'); box.hidden=false;
     box.innerHTML='<h3>'+esc(s.title)+'</h3><p class="muted">Kilde-ID: '+esc(s.id)+'</p>'+
       ['original_url','url','archive','reference','accessed','local_copy','file'].filter(k=>m[k]).map(k=>k==='local_copy'?'<p><b>'+esc(k)+':</b> <a href="media/files/captures/'+esc(String(m[k]).split('/').pop())+'">Åbn lokal kopi</a></p>':'<p><b>'+esc(k)+':</b> '+esc(m[k])+'</p>').join('')+
-      '<div style="white-space:pre-wrap;overflow-wrap:anywhere">'+esc(s.body||'')+'</div>';
+      '<div class="md">'+(s.body_html||'')+'</div>';
     box.scrollIntoView({behavior:'smooth',block:'start'});
   }
   window.__showSourceRecord=showSource;
-  document.getElementById('gallery').innerHTML=DATA.photos.map((ph,i)=>`<figure id="media-${esc(ph.id||i)}"><a href="${esc(photoSourceUrl(ph))}" target="_blank" rel="noopener"><img src="${IMGS[i]}" alt="${esc(ph.title)}"></a><figcaption><b>${esc(ph.title)}</b>${esc(ph.caption)}<span class="muted">${esc(ph.credit)}</span><button class="linkish" type="button" data-media-open="${esc(ph.id||i)}">Vis registrering</button></figcaption></figure>`).join('');
+  document.getElementById('gallery').innerHTML=DATA.photos.map((ph,i)=>`<figure id="media-${esc(ph.id||i)}"><a href="${esc(photoSourceUrl(ph))}" target="_blank" rel="noopener"><img src="${IMGS[i]}" alt="${esc(ph.title)}"></a><figcaption><b>${esc(ph.title)}</b>${ph.caption_html||esc(ph.caption)}<span class="muted">${esc(ph.credit)}</span><button class="linkish" type="button" data-media-open="${esc(ph.id||i)}">Vis registrering</button></figcaption></figure>`).join('');
   function showMedia(id){
     const ph=(DATA.photos||[]).find(x=>String(x.id)===String(id));
     const rec=(DATA.media_details||[]).find(x=>String(x.id)===String(id)); if(!ph&&!rec)return;
     const m=rec?.meta||ph?.meta||{}, box=document.getElementById('media-detail'); box.hidden=false;
-    const title=rec?.title||ph?.title||String(id), caption=ph?.caption||m.caption||'';
-    box.innerHTML='<h3>'+esc(title)+'</h3><p>'+esc(caption)+'</p>'+
+    const title=rec?.title||ph?.title||String(id), caption=ph?.caption_html||esc(ph?.caption||m.caption||'');
+    box.innerHTML='<h3>'+esc(title)+'</h3><p>'+caption+'</p>'+
       ['credit','evidence_role','original_url','accessed','rights','file'].filter(k=>m[k]||ph?.[k]).map(k=>'<p><b>'+esc(k)+':</b> '+esc(m[k]||ph?.[k])+'</p>').join('')+
-      '<div style="white-space:pre-wrap;overflow-wrap:anywhere">'+esc(rec?.body||ph?.body||'')+'</div>';
+      '<div class="md">'+(rec?.body_html||ph?.body_html||'')+'</div>';
     box.scrollIntoView({behavior:'smooth',block:'start'});
   }
   document.querySelectorAll('[data-media-open]').forEach(b=>b.addEventListener('click',()=>showMedia(b.dataset.mediaOpen)));

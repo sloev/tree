@@ -646,3 +646,10 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - The change records progress only. Original deeds, church-book images, probate folios, the Bertouch letter, migration records and unresolved date/identity conflicts remain open as stated in the dossiers.
 - No canonical parent-child edges, dates or person identities were changed. DDD transcriptions and compiled secondary sources are explicitly distinguished from inspected originals.
 - The site rebuild should regenerate the front-page open count and a Danish Nyhedsbulletin item from these claim changes.
+
+## 2026-12-17 — Markdown rendering on the public site
+
+- Person cards, Forskningsspor (claim, evidence, missing, next, research notes and the full original record), place, source and media details and photo captions showed raw Markdown (`**`, `##`, `[tekst](url)`, tables, `![…](../../images/…)`).
+- New `scripts/markdown_render.py` renders all record Markdown to HTML at build time (Python-Markdown from requirements.txt; tables, lists, fenced code). Raw HTML in records is escaped, links to `../claims/x.md`, `../people/…`, `../sources/…`, `../places/…`, `../media/…` become site routes, and `../../images/x.jpg` becomes `media/x.jpg` (the build copies those images to docs/media).
+- `interactive_site.py` now emits `*_html` fields; `site/template.html` shows them in `.md` blocks. Raw text is kept only where search needs it.
+- Checked locally: compile --check, build, check_generated_links (0 broken); headless browser on all 147 claims and a 40-person sample: no raw Markdown left, no broken embedded images, no JS errors.

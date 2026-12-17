@@ -15,6 +15,7 @@ import shutil
 
 from compile_content import read_records, private as is_private
 from compile_stories import compile_stories
+from markdown_render import MarkdownRenderer
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "site" / "template.html"
@@ -52,6 +53,13 @@ def build():
     media_records = records("media", "media/v1")
     place_records = records("places", "place/v1")
     source_records = records("sources", "source/v1")
+    # One Markdown renderer for every record text the site displays.
+    md = MarkdownRenderer({
+        folder: {path.stem: str(meta["id"]) for meta, _body, path in recs}
+        for folder, recs in (("people", people_records), ("claims", claims_records),
+                             ("places", place_records), ("sources", source_records),
+                             ("media", media_records))
+    })
     # The site configuration is a single Markdown record at content/site-config.md.
     import yaml
     cfg_path = ROOT / "content" / "site-config.md"
@@ -127,6 +135,7 @@ def build():
             "src": [] if hidden else (meta.get("src") if "src" in meta else extra.get("src") or []),
             "res": [] if hidden else (meta.get("res") if "res" in meta else extra.get("res") or []),
             "note": "" if hidden else (meta.get("note") or body or None),
+            "note_html": "" if hidden else md.block(meta.get("note") or body),
             "rel": None if hidden else (meta.get("rel") if "rel" in meta else extra.get("rel")),
             "sibof": None if hidden else (meta.get("sibof") if "sibof" in meta else extra.get("sibof")),
             "step": None if hidden else (meta.get("step") if "step" in meta else extra.get("step")),
@@ -150,7 +159,7 @@ def build():
             places[name] = coords
             place_slug = site_slug(meta["id"])
             place_urls[name] = "?place=" + str(meta["id"]) + "#kort"
-        place_details.append({"id": str(meta["id"]), "name": name, "data": coords, "body": place_body, "meta": meta})
+        place_details.append({"id": str(meta["id"]), "name": name, "data": coords, "body_html": md.block(place_body), "meta": meta})
 
     photos = []
     imgs = []
@@ -166,6 +175,7 @@ def build():
             "file": file,
             "title": meta.get("title") or Path(file).stem,
             "caption": meta.get("caption") or "",
+            "caption_html": md.inline(meta.get("caption")),
             "credit": meta.get("credit") or "",
             "link": meta.get("link") or file,
             "person_ids": [str(x) for x in (meta.get("person_ids") or [])],
@@ -175,7 +185,7 @@ def build():
             "original_url": meta.get("original_url"),
             "accessed": meta.get("accessed"),
             "rights": meta.get("rights"),
-            "body": media_body,
+            "body_html": md.block(media_body),
             "meta": meta,
         })
 
@@ -187,14 +197,21 @@ def build():
             "branch": meta.get("branch") or "",
             "title": meta.get("title") or str(meta["id"]),
             "status": meta.get("status") or "needs",
-            "body": body,
+            "body_html": md.block(body),
             "claim": section(body, "Claim"),
+            "claim_html": md.block(section(body, "Claim")),
+            "evidence_html": md.block(section(body, "Evidence")),
+            "missing_html": md.block(section(body, "Missing")),
+            "next_html": md.block(section(body, "Next")),
             "evidence": section(body, "Evidence"),
             "missing": section(body, "Missing"),
             "next": section(body, "Next"),
             "sources": meta.get("sources") if "sources" in meta else extra.get("sources") or [],
             "person_ids": meta.get("person_ids") if "person_ids" in meta else extra.get("person_ids") or [],
-            "research_notes": meta.get("research_notes") if "research_notes" in meta else extra.get("research_notes") or [],
+            "research_notes": [
+                dict(n, text_html=md.block(n.get("text"))) if isinstance(n, dict) else n
+                for n in (meta.get("research_notes") if "research_notes" in meta else extra.get("research_notes") or [])
+            ],
             "dossier": meta.get("dossier") or extra.get("dossier"),
         })
 
@@ -258,8 +275,8 @@ def build():
     # different image files (including the Sofus gravestone under Evald).
     imgs = ["media/" + Path(item["file"]).name for item in photos]
 
-    source_details = [{"id": str(meta["id"]), "title": str(meta.get("label") or meta.get("title") or meta["id"]), "meta": meta, "body": body} for meta, body, _path in source_records]
-    media_details = [{"id": str(meta["id"]), "title": str(meta.get("title") or meta["id"]), "meta": meta, "body": body} for meta, body, _path in media_records]
+    source_details = [{"id": str(meta["id"]), "title": str(meta.get("label") or meta.get("title") or meta["id"]), "meta": meta, "body_html": md.block(body)} for meta, body, _path in source_records]
+    media_details = [{"id": str(meta["id"]), "title": str(meta.get("title") or meta["id"]), "meta": meta, "body_html": md.block(body)} for meta, body, _path in media_records]
     data = {
         "people": people,
         "place_details": place_details,
@@ -411,6 +428,9 @@ def build():
         src = (ROOT / item["file"]).resolve()
         if ROOT.resolve() in src.parents and src.is_file():
             shutil.copy2(src, media_out / Path(item["file"]).name)
+    # Images embedded in record Markdown (../../images/x.jpg -> media/x.jpg).
+    for src in sorted(md.images):
+        shutil.copy2(src, media_out / src.name)
     for meta, _body, _path in source_records:
         local_copy = meta.get("local_copy")
         if local_copy:
