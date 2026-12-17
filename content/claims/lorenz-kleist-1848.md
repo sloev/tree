@@ -31,3 +31,13 @@ Hirsch' officerskartotek, bind 6-2, ark 14–15, er læst i skanningen ([udsnit]
 Det er en uafhængig bekræftelse af Harbous 8. januar. Den giver desuden en konkret dåbsdato, så Selmers "3. januar" er i strid med både fødsel og dåb. Navnet på kortet er Frederik Christian, ikke "Christian Frederik Vilhelm". Dødsdatoen 21.5.1848 er den samme som Harbous.
 
 **Næste skridt:** slå dåben 19. januar 1775 op i Kolding Sankt Nikolaj (C 469-3 og C 469-7). Kirkebogen er stadig ikke set, så status ændres ikke.
+
+## Dåben læst i kirkebogen 17. december 2026
+
+Kolding Sankt Nikolaj, præstens ministerialbog 1751–1815, fol. 177, døbte 1775 ([udsnit](../../images/kolding-1775-01-19-frederik-christian-v-kleist-daab.jpg), [Arkivalieronline, bsid 736168, billede 98871529](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=736168#736168,98871529)):
+
+> Januar 19. Hr. Major von Kleistes Friederich Christian. — Test: Frue Geheime Raadinde von der Lieth, Frue Oberst Leutnantinde v. Friis, Hr. Geheime Conferentz Raad von Bülow, Hr. Obriste von Wolfsgeil, Hr. General Adjutant v. Waltersdorff.
+
+Dåben er altså 19. januar 1775, og barnet er søn af major von Kleist. Indførslen har ingen fødselsdag og nævner ikke moren. Hirsch' kort (8. januar født, 19. januar døbt) og Harbou (8. januar) passer med dåbsdatoen; Selmers 3. januar har ingen støtte i kirkebogen. Træet beholder 8. januar som fødselsdag efter Hirsch og Harbou. Degnens parallelle bog (C 469-7) er ikke gennemset.
+
+Begravelsesprotokollen for Garnisons Kirkegård 1848 er stadig ikke læst, så dette spor forbliver åbent.

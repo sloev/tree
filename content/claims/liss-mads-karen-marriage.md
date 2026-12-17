@@ -4,6 +4,7 @@ schema: claim/v1
 branch: "Liss Pedersen"
 title: "Mads Christensen og Karen Jensen: vielsen i Grindsted 1875"
 status: "partial"
+validation: "Vielsen 24.10.1875 (Grindsted, viede nr. 9) læst og udsnit publiceret"
 person_ids:
   - "p22"
   - "p23"
@@ -43,3 +44,13 @@ Grindsted kontraministerialbog, Viede 1859–1879, opslag 21, 1875 nr. 9 ([udsni
 Ordret: Brudgom «Ungkarl og Husmand Mads Kristensen i Sønder Felding, født 18 Januar 1852, vaksineret 7 August 1857 [?]. 23 Aar.» Brud «Pige Karen Jensen, Datter af Husmand Jens Peder Larsen i Bøl [?], S. Omme S., er født i Skarrild 29 August 1852, vaksineret 9 September 1867 [?] af Jensen — af Grindsted Pastorat. 23 Aar.» Forlovere: «Kristen Kristensen, Husmand, Hejkær [?], Ølgod S.» og «Jørgen Nielsen, Hmd. i Urup [?]». Vielsen: «24 Oktober i Kirken». Anmærkning: «Lyst 1ste Gang 10 Oktober».
 
 Det fastslår vielsesdatoen 24. oktober 1875, parternes fødselsdatoer (18. januar 1852 og 29. august 1852 i Skarrild), Mads' bopæl i Sønder Felding og Karens fader, husmand Jens Peder Larsen i Bøl i Sønder Omme sogn. Brudgommens fader nævnes ikke, og hans fødested står ikke i indførslen; det skal stadig afklares via dåben i Hoven. Status ændres til «partial».
+
+## Vielsen læst i kirkebogen 17. december 2026
+
+Grindsted kontraministerialbog, viede 1875 nr. 9 ([udsnit](../../images/grindsted-1875-10-24-vielse-mads-kristensen-karen-jensen.jpg), [Arkivalieronline, bsid 162941, billede 27372956](https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=162941#162941,27372956)):
+
+- Brudgom: «Ungkarl og Husmand Mads Kristensen i Sønder Felding, født 18 Januar 1852», 23 år.
+- Brud: «Pige Karen Jensen, Datter af Huusmand Jens Peder Larsen i Bøel, S. Omme S., er født i Skarrild 29 August 1852 ... af Grindsted Pastorat», 23 år.
+- Viet 24. oktober 1875 i kirken. Forlovere: Kristen Kristensen, husmand, og Jørgen Nielsen, husmand.
+
+Vielsen bekræfter navne, fødselsdatoer, Karens fødested og hendes far, Jens Peder Larsen. Mads' forældre nævnes ikke her; dem giver dåben i Hoven.
