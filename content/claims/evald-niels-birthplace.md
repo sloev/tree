@@ -35,3 +35,9 @@ Arkivalieronline's official list of church-register finding aids explicitly incl
 Vor Frue kontraministerialbog, Viede 1838–1860, nr. 131: tjenestekarl Niels Jørgensen, 28 år, og pigen Johanne Sophie Hansdatter, 29 år, viet fredag 7. juli 1854 i kirken. Kontrabogen har kun alder, bopæl og forlovere, ikke fødested. Spørgsmålet er derfor stadig åbent; hovedministerialbogen og vielsesregisteret er endnu ikke læst. Se [scanningsudsnittet](../../images/vorfrue-1854-niels-jorgensen-vielse.jpg).
 
 *Provenance: Arkivalieronline, læst i originalscanning 17.12.2026; udsnit vist som medie. · imported_on: 2026-12-17*
+
+## Note: Heller ikke hovedministerialbogen angiver fødested
+
+Vor Frue hovedministerialbog (enhed 1837 V–1856 V), 1854 nr. 131, har samme oplysninger som kontrabogen: ungkarl Niels Jørgensen, tjenestekarl, 28 år, viet 7. juli 1854 til Johanne Sophie Hansdatter, 29 år. Ingen af de to kirkebøger angiver fødested. Næste skridt er vielsesregisteret, lysningsbogen eller folketællingerne. Se [scanningsudsnittet](../../images/vorfrue-1854-hovedbog-niels-jorgensen-vielse.jpg).
+
+*Provenance: Arkivalieronline, læst i originalscanning 17.12.2026; udsnit vist som medie. · imported_on: 2026-12-17*
