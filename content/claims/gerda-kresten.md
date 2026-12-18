@@ -33,6 +33,6 @@ Magleby, Fødte Mænd 1872–1888, 1877 nr. 31: Christen Henriksen Jørgensen f�
 
 ## Note: Jordemoderprotokollen 1877 er læst
 
-Jordemoderprotokol for Magleby–Tryggelev distrikt 1877–1883, 1877 nr. 75: pigen Marthe Jørgensen[datter?], Nordenbro, 25 år, ugift, første fødsel; drengebarn født **2. november kl. 11 aften**, ved naturen. Kirkebogen har 3. november; forskellen er sandsynligvis fødsel sent om aftenen kontra registreringsdag, men begge datoer bevares. Se [scanningsudsnittet](../../images/magleby-tryggelev-1877-jordemoderprotokol-marthe-jorgensen.jpg).
+Jordemoderprotokol for Magleby–Tryggelev distrikt 1877–1883, 1877 nr. 75: pigen Marthe Jørgensen[datter?], Søndenbro [først læst som Nordenbro; rettet efter dåbs- og begravelsesindførslerne], 25 år, ugift, første fødsel; drengebarn født **2. november kl. 11 aften**, ved naturen. Kirkebogen har 3. november; forskellen er sandsynligvis fødsel sent om aftenen kontra registreringsdag, men begge datoer bevares. Se [scanningsudsnittet](../../images/magleby-tryggelev-1877-jordemoderprotokol-marthe-jorgensen.jpg).
 
 *Provenance: Arkivalieronline, læst i originalscanning 18.12.2026; udsnit vist som medie. · imported_on: 2026-12-18*

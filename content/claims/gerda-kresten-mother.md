@@ -3,7 +3,7 @@ id: "gerda-kresten-mother"
 schema: claim/v1
 branch: "Gerda Larsen"
 title: "Kresten Jørgensen: hvilken Marthe var hans mor?"
-status: "hypothesis"
+status: "partial"
 person_ids:
   - "g_kresten"
   - "g_marthe"
@@ -56,7 +56,7 @@ The extension leans toward candidate B because Kresten's foster parents in the 1
 2. Read candidate B's 27 August 1878 burial. If a surviving child is named, that is significant; absence of a child does not by itself disprove maternity.
 3. Inspect the Magleby tilgangsliste for 1877 for the mother's residence and any child placement.
 4. Search candidate A's 1921 census household for Kresten.
-5. Test the MyHeritage claim that “Marthe Jørgensen fra Søndenbro” had three further children (Margrethe, Nielsine Marie and Otto August). These are not found in the Magleby register under her name in the existing notes; births after August 1878 cannot belong to candidate B.
+5. Test the claim in a commercial genealogy portal that “Marthe Jørgensen fra Søndenbro” had three further children (Margrethe, Nielsine Marie and Otto August). These are not found in the Magleby register under her name in the existing notes; births after August 1878 cannot belong to candidate B.
 
 Other open points:
 - Kresten's death has not been found.
@@ -225,3 +225,13 @@ The exact series list is the official DAISY catalogue for Langeland Herredsfoged
 4. Continue to pursue the original 1877 baptism and the two overlapping 1877 midwife-protocol volumes; neither has been read.
 
 **Evidence disposition:** candidates A, B and a possible third woman remain open. The 1878 death-index entry still has an unresolved age discrepancy against candidate B's reported birth date. No maternity, paternity, person identity or canonical family edge is upgraded by this catalogue search.
+
+## Note: Tre originale kirkebogsindførsler peger på kandidat B
+
+- **Dåb 1877** (Magleby, Fødte Mænd 1872–1888, nr. 31): Christen Henriksen Jørgensens mor er «ugift Marthe Jørgensen, Datter af Hmd. J. Stougaard i Sdbr.» Jordemoderprotokollen 1877 nr. 75 har pigen Marthe Jørgensen, 25 år, ugift, første fødsel.
+- **Fødsel 1852** (Fødte Kvinder 1839–1873, nr. 15): Marthe Jørgensen født 9. oktober 1852, datter af husmand Jørgen Christensen Stougaard og hustru Karen Andersdatter i Søndenbro. Se [scanningsudsnittet](../../images/magleby-1852-marthe-jorgensen-daab.jpg).
+- **Død 1878** (Døde Kvinder 1839–1886, nr. 10): Marthe Christine Jørgensen, tjenestepige i Søndenbro, datter af husmand Jørgen Stougaard i Søndenbro, død 27. august og begravet 31. august 1878, 26 år. Se [scanningsudsnittet](../../images/magleby-1878-marthe-christine-jorgensen-begravelse.jpg).
+
+Navn, far, bopæl og alder (25 i 1877, 26 i 1878, født 1852) stemmer i alle tre. Kandidat A (født 1837, gift 1861) var 40 år og gift i 1877 og passer ikke med «ugift» og «25». Kresten var derfor søn af kandidat B, Marthe (Christine) Jørgensen, f. 1852, d. 1878, og voksede op hos hendes forældre. Begravelsen nævner ikke barnet. Status ændres til «partial».
+
+*Provenance: Arkivalieronline, læst i originalscanninger 17.–18.12.2026. · imported_on: 2026-12-18*
