@@ -2,7 +2,7 @@
 id: "deep-roots-round5-dbl-kleist-2026-12"
 schema: claim/v1
 branch: "Kleist–Gedde"
-title: "Dybe rødder, runde 5 (december 2026): 56 nye aner i adelslinjerne og to Kleist-kæder"
+title: "Dybe rødder, runde 5 (december 2026): 58 nye aner i adelslinjerne og to Kleist-kæder"
 status: "partial"
 validation: "delvist dokumenteret: DBL, v. Kleist-slægtsbøgerne og Gavnø-historien (1902) er genlæst; trykte sekundærkilder, og ingen original primærkilde er endnu inspiceret"
 person_ids:
@@ -30,7 +30,9 @@ person_ids:
   - "p889856"
   - "p889857"
   - "p889858"
-  - "p889859"
+  - "p889860"
+  - "p889861"
+  - "p889862"
   - "p222465"
   - "p444930"
   - "p444931"
@@ -96,7 +98,7 @@ person_ids:
 Runde 5 fører seks adelslinjer over Sophie Rosenkrantz (p869) og to Kleist-linjer over Pribislaff von Kleist (p3472) og oberst Christian von Kleist (p6948) en til seks generationer længere tilbage.
 
 - **Direkte belagt** (kilden siger slægtskabet med rene ord): forældre til Niels Krag, Erik Juel, Otte Nielsen Rosenkrantz, Steen og Claus Bille, Christoffer Huitfeldt og Erik Axelsen Rosenkrantz; Margrethe Flemming som mor til Otte Holgersen Rosenkrantz; Sophie Rud som mor til Otte Brahe; Margrethe Gans' forældre; Falk Mogensen Gjøes forældre Mogens Gjøe og Margrethe Sture samt Margrethes forældre Claus Sture og Sophie Holksdatter (Jensen 1902, s. 36); hele Muttrin-kæden Hans (1477) → Pribislaff (kansler) → Hans → Pribislaff (d. 1640) → Hans Jürgen → Pribislaff (d. 1698); Anna Esther v. Kamekes forældre; Tychow-kæden Bartes → Andreas → Carsten → Bernd → Christian.
-- **Sluttet, ikke sagt** (status *sandsynlig* på personen): mødrene Jytte Høg (Otte Krag), Sophie Sehested (Niels Juel), Else Krognos (Erik Ottesen), Sophie Gyldenstjerne (Holger Eriksen), Maren Lunge (Tyge Brahe), Lisbet Ulfstand (Beate Bille), Øllegaard Trolle (Beate Huitfeldt); Ebbe Ulfeldt og Lene Ulfstand som Knud Ulfeldts forældre; Erik Axelsen Rosenkrantz og Margrethe Børgesdatter Ulfstand som Axel Rosenkrantz til Glimminges forældre; Elisabeth v. Manteuffel (kun v. d. Osten).
+- **Sluttet, ikke sagt** (status *sandsynlig* på personen): mødrene Jytte Høg (Otte Krag), Sophie Sehested (Niels Juel), Else Holgersdatter som mor til Erik Ottesen (fortsat sandsynlig; aldersforbehold), Sophie Gyldenstjerne (Holger Eriksen), Maren Lunge (Tyge Brahe), Lisbet Ulfstand (Beate Bille), Øllegaard Trolle (Beate Huitfeldt); Ebbe Ulfeldt og Lene Ulfstand som Knud Ulfeldts forældre; Erik Axelsen Rosenkrantz og Margrethe Børgesdatter Ulfstand som Axel Rosenkrantz til Glimminges forældre; Elisabeth v. Manteuffel (kun v. d. Osten).
 
 ## Evidence
 
@@ -107,9 +109,12 @@ Runde 5 fører seks adelslinjer over Sophie Rosenkrantz (p869) og to Kleist-linj
 - **Rettelse:** Holger Eriksen Rosenkrantz' side sagde, at DBL ikke direkte nævner Margrethe Flemming som Ottes mor. Det gør DBL XIV, s. 289–290; moderkanten er nu indsat.
 - **Anesammenfald:** Erik Ottesen Rosenkrantz (p222464) er ane to gange, i Rosenkrantz-mandslinjen og via Kirstine Eriksdatter → Sophie Rud → Otte Brahe.
 
+- **Senere rettelse af Else Holgersdatters afstamning:** Anders Bøgh, *Danmarks Adels Aarbog* 2006–08, s. 777, korrigerer Holger Gregersens hidtidige faderlinje og viser, at den påståede Gregers var af Hak-slægten; Holgers forbindelse til Krognos er derfor uafklaret. Aase Winther, *Winther-slægten. Dansk Uradel* (2015), s. 28–29, placerer Else som datter af Margrethe Ovesdatter (Steeg). DAA 2006–08, s. 782–783, fører Margrethe tilbage til Ove (Aage) Steeg II og Inger Stigsdatter Hak. Kilder: https://slaegtsbibliotek.dk/923635.pdf#page=29 og https://finnholbek.dk/getperson.php?personID=I112&tree=2.
+
 ## Missing
 
-- Else Krognos var ifølge DBL født o. 1379; som mor til Erik Ottesen (o. 1426) ville hun have været ca. 47 år. Kanten skal prøves i Danmarks Adels Aarbog.
+- Else Holgersdatter opgives født ca. 1379 og gift med Otte Nielsen senest 1426. Hvis hun var mor til Erik Ottesen (født ca. 1427), var hun omkring 47–48 år. Moderskabet er fortsat kun sandsynligt; aldersspørgsmålet er ikke løst.
+- Holger Gregersens forbindelse til Krognos-slægten er ikke dokumenteret. DAA 2006–08, s. 777 korrigerer den hidtidige identifikation af hans far Gregers som Krognos til Hak-slægten. Den ældre modertilknytning til Karen Eriksdatter Saltensee er trukket tilbage; Else føres nu som datter af Margrethe Ovesdatter (Steeg).
 - Carsten "den ældre" havde to hustruer; det står ikke, hvem der var Bernds mor. Hans Jürgens hustru (datter af Achatz Kleist til Vietzow) og Hans' hustru (datter af Paul v. Bornentin) er unavngivne og derfor ikke oprettet som personer.
 - Ide Lange som datter af Hans Lange til Brejning og Johanne Skram er fortsat ikke indsat: DBL X, s. 25 nævner sønnerne Gunde, Peder og Tyge, men ikke Ide; dette ville give et anesammenfald med Dorthe Lange (p27809).
 - Falk Mogensen Gjøes forældre er nu indsat ud fra Jensen 1902, s. 36. Den gengivne 1545-transskription på s. 37 navngiver Falk blandt Mogens Gjøes børn og svigersønner; originalpergamentet med ti segl i Rigsarkivet er endnu ikke inspiceret.
