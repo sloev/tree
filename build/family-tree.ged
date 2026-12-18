@@ -3988,7 +3988,7 @@
 0 @I514@ INDI
 1 NAME Privat /person/
 1 FAMS @F151@
-1 FAMS @F289@
+1 FAMS @F290@
 1 FAMC @F235@
 0 @I515@ INDI
 1 NAME Axel Erik /Holgersen/
@@ -4145,7 +4145,7 @@
 2 PLAC Tirstrup
 1 OCCU Gårdmand og sognefoged, Tirstrup
 1 FAMS @F74@
-1 FAMS @F279@
+1 FAMS @F280@
 1 FAMC @F244@
 0 @I531@ INDI
 1 NAME Ane Sophie /Jensdatter/
@@ -4859,13 +4859,15 @@
 1 NAME Holger Gregersen (til /Vittskövle)/
 1 SEX M
 1 FAMS @F251@
+1 FAMS @F260@
 0 @I614@ INDI
-1 NAME Karen Eriksdatter /Saltensee/
+1 NAME Karen Eriksdatter /(Saltensee)/
 1 SEX F
+1 FAMS @F251@
 0 @I615@ INDI
 1 NAME Margrethe Ovesdatter /(Steeg)/
 1 SEX F
-1 FAMS @F251@
+1 FAMS @F260@
 1 FAMC @F259@
 0 @I616@ INDI
 1 NAME Ove (Aage) Steeg /II/
@@ -4965,7 +4967,7 @@
 1 DEAT
 2 DATE 4 APR 1802
 2 PLAC Nybøl sogn
-1 FAMS @F260@
+1 FAMS @F261@
 0 @I630@ INDI
 1 NAME Andreas /Zachariasen/
 1 SEX M
@@ -4975,7 +4977,7 @@
 1 DEAT
 2 DATE 6 AUG 1829
 2 PLAC Dybbøl
-1 FAMS @F261@
+1 FAMS @F262@
 0 @I631@ INDI
 1 NAME Ann /Hanses/
 1 SEX F
@@ -4985,7 +4987,7 @@
 1 DEAT
 2 DATE 17 OCT 1797
 2 PLAC Nybøl sogn (Stenderup)
-1 FAMS @F262@
+1 FAMS @F263@
 0 @I632@ INDI
 1 NAME Anna /Andreses/
 1 SEX F
@@ -4995,7 +4997,7 @@
 1 DEAT
 2 DATE 18 DEC 1827
 2 PLAC Nybøl sogn
-1 FAMS @F263@
+1 FAMS @F264@
 0 @I633@ INDI
 1 NAME Anna Dorthea Marie /Jørgens/
 1 SEX F
@@ -5005,8 +5007,8 @@
 1 DEAT
 2 DATE 1 APR 1772
 2 PLAC Nybøl sogn
-1 FAMS @F265@
-1 FAMC @F264@
+1 FAMS @F266@
+1 FAMC @F265@
 0 @I634@ INDI
 1 NAME Anne (efternavn /ukendt)/
 1 SEX F
@@ -5016,7 +5018,7 @@
 1 DEAT
 2 DATE 2 OCT 1693
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F266@
+1 FAMS @F267@
 0 @I635@ INDI
 1 NAME Anne Christine /Matthiesen/
 1 SEX F
@@ -5026,7 +5028,7 @@
 1 DEAT
 2 DATE 5 JUN 1914
 2 PLAC Nybøl sogn (Vestballegård, Stenderup)
-1 FAMS @F267@
+1 FAMS @F268@
 0 @I636@ INDI
 1 NAME Anne Marie /Clausen/
 1 SEX F
@@ -5036,8 +5038,8 @@
 1 DEAT
 2 DATE 8 NOV 1812
 2 PLAC Nybøl sogn
-1 FAMS @F268@
-1 FAMC @F260@
+1 FAMS @F269@
+1 FAMC @F261@
 0 @I637@ INDI
 1 NAME Asmus Sophus /Petersen/
 1 SEX M
@@ -5047,8 +5049,8 @@
 1 DEAT
 2 DATE 9 JAN 1947
 2 PLAC Dybbøl
-1 FAMS @F270@
-1 FAMC @F269@
+1 FAMS @F271@
+1 FAMC @F270@
 0 @I638@ INDI
 1 NAME Asmus Sophus /Petersen/
 1 SEX M
@@ -5058,7 +5060,7 @@
 1 DEAT
 2 DATE 20 MAR 1901
 2 PLAC Nybøl (Paakjær)
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I639@ INDI
 1 NAME Catharine /Nisdatter/
 1 SEX F
@@ -5068,7 +5070,7 @@
 1 DEAT
 2 DATE 2 FEB 1724
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F272@
+1 FAMS @F273@
 0 @I640@ INDI
 1 NAME Cathrine /Poulsdatter/
 1 SEX F
@@ -5078,7 +5080,7 @@
 1 DEAT
 2 DATE 5 JUL 1771
 2 PLAC Nybøl sogn
-1 FAMS @F264@
+1 FAMS @F265@
 0 @I641@ INDI
 1 NAME Chresten /Jensen/
 1 SEX M
@@ -5088,7 +5090,7 @@
 1 DEAT
 2 DATE 11 JAN 1790
 2 PLAC Nybøl sogn
-1 FAMS @F262@
+1 FAMS @F263@
 0 @I642@ INDI
 1 NAME Christine /Petersen/
 1 SEX F
@@ -5098,7 +5100,7 @@
 1 DEAT
 2 DATE 31 AUG 1985
 2 PLAC Sønderborg
-1 FAMC @F273@
+1 FAMC @F274@
 0 @I643@ INDI
 1 NAME Christine /Petersen/
 1 SEX F
@@ -5108,7 +5110,7 @@
 1 DEAT
 2 DATE 19 APR 1963
 2 PLAC Dybbøl (Ragebøl)
-1 FAMC @F270@
+1 FAMC @F271@
 0 @I644@ INDI
 1 NAME Dødfødt /tvillingedatter/
 1 SEX F
@@ -5118,7 +5120,7 @@
 1 DEAT
 2 DATE 3 SEP 1899
 2 PLAC Nybøl (Paakjær)
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I645@ INDI
 1 NAME Hans /Petersen/
 1 SEX M
@@ -5128,7 +5130,7 @@
 1 DEAT
 2 DATE 24 AUG 1888
 2 PLAC Nybøl sogn (Vestballegård, Stenderup)
-1 FAMS @F267@
+1 FAMS @F268@
 0 @I646@ INDI
 1 NAME Hans /Petersen/
 1 SEX M
@@ -5138,7 +5140,7 @@
 1 DEAT
 2 DATE 22 MAY 1921
 2 PLAC Ulkebøl (Hestehavegård)
-1 FAMC @F273@
+1 FAMC @F274@
 0 @I647@ INDI
 1 NAME Helene /Andersen/
 1 SEX F
@@ -5148,7 +5150,7 @@
 1 DEAT
 2 DATE 23 SEP 1955
 2 PLAC Dybbøl
-1 FAMS @F270@
+1 FAMS @F271@
 0 @I648@ INDI
 1 NAME Jens /Nissen/
 1 SEX M
@@ -5158,7 +5160,7 @@
 1 DEAT
 2 DATE 10 MAR 1818
 2 PLAC Broager
-1 FAMS @F274@
+1 FAMS @F275@
 0 @I649@ INDI
 1 NAME Jørgen (Christensen) /Schnieder/
 1 SEX M
@@ -5167,7 +5169,7 @@
 1 DEAT
 2 DATE 18 MAY 1750
 2 PLAC Nybøl sogn
-1 FAMS @F264@
+1 FAMS @F265@
 0 @I650@ INDI
 1 NAME Jørgen /Lorensen/
 1 SEX M
@@ -5177,7 +5179,7 @@
 1 DEAT
 2 DATE 19 DEC 1803
 2 PLAC Nybøl sogn
-1 FAMS @F263@
+1 FAMS @F264@
 0 @I651@ INDI
 1 NAME Jørgen /Lorensen/
 1 SEX M
@@ -5187,8 +5189,8 @@
 1 DEAT
 2 DATE 20 JUN 1825
 2 PLAC Nybøl sogn
-1 FAMS @F268@
-1 FAMC @F263@
+1 FAMS @F269@
+1 FAMC @F264@
 0 @I652@ INDI
 1 NAME Jørgen /Petersen/
 1 SEX M
@@ -5198,7 +5200,7 @@
 1 DEAT
 2 DATE 7 JUN 1986
 2 PLAC Ulkebøl (Arnkilsmaj 13)
-1 FAMC @F273@
+1 FAMC @F274@
 0 @I653@ INDI
 1 NAME Lorenz /Petersen/
 1 SEX M
@@ -5208,7 +5210,7 @@
 1 DEAT
 2 DATE 15 MAY 1856
 2 PLAC Dybbøl
-1 FAMS @F275@
+1 FAMS @F276@
 0 @I654@ INDI
 1 NAME Magdalene Sophie /Lorensdatter/
 1 SEX F
@@ -5218,11 +5220,11 @@
 1 DEAT
 2 DATE 20 JUL 1813
 2 PLAC Dybbøl
-1 FAMS @F275@
+1 FAMS @F276@
 0 @I655@ INDI
 1 NAME Margrethe /Jensdatter/
 1 SEX F
-1 FAMS @F276@
+1 FAMS @F277@
 0 @I656@ INDI
 1 NAME Margrethe Marie /Christensdatter/
 1 SEX F
@@ -5232,8 +5234,8 @@
 1 DEAT
 2 DATE 5 AUG 1857
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F277@
-1 FAMC @F262@
+1 FAMS @F278@
+1 FAMC @F263@
 0 @I657@ INDI
 1 NAME Marie (Maria) Catharine /Petersen/
 1 SEX F
@@ -5243,8 +5245,8 @@
 1 DEAT
 2 DATE 19 SEP 1963
 2 PLAC Ulkebøl
-1 FAMS @F273@
-1 FAMC @F269@
+1 FAMS @F274@
+1 FAMC @F270@
 0 @I658@ INDI
 1 NAME Marie Cathrine /Jensdatter/
 1 SEX F
@@ -5254,7 +5256,7 @@
 1 DEAT
 2 DATE 18 DEC 1844
 2 PLAC Broager
-1 FAMS @F261@
+1 FAMS @F262@
 0 @I659@ INDI
 1 NAME Marie /Jenses/
 1 SEX F
@@ -5264,7 +5266,7 @@
 1 DEAT
 2 DATE 23 FEB 1776
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F278@
+1 FAMS @F279@
 0 @I660@ INDI
 1 NAME Marie Sophie /Tychsen/
 1 SEX F
@@ -5274,15 +5276,15 @@
 1 DEAT
 2 DATE 21 APR 1834
 2 PLAC Broager
-1 FAMS @F274@
+1 FAMS @F275@
 0 @I661@ INDI
 1 NAME Martin /Petersen/
 1 SEX M
 1 DEAT
 2 DATE 11 APR 1680
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F266@
-1 FAMC @F276@
+1 FAMS @F267@
+1 FAMC @F277@
 0 @I662@ INDI
 1 NAME Mathias /Petersen/
 1 SEX M
@@ -5292,7 +5294,7 @@
 1 DEAT
 2 DATE 15 JAN 1986
 2 PLAC Ulkebøl
-1 FAMC @F273@
+1 FAMC @F274@
 0 @I663@ INDI
 1 NAME Matthias /Petersen/
 1 SEX M
@@ -5302,8 +5304,8 @@
 1 DEAT
 2 DATE 26 JUN 1740
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F278@
-1 FAMC @F272@
+1 FAMS @F279@
+1 FAMC @F273@
 0 @I664@ INDI
 1 NAME Matthias /Petersen/
 1 SEX M
@@ -5313,8 +5315,8 @@
 1 DEAT
 2 DATE 20 JAN 1856
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F277@
-1 FAMC @F265@
+1 FAMS @F278@
+1 FAMC @F266@
 0 @I665@ INDI
 1 NAME Matthias /Petersen/
 1 SEX M
@@ -5324,7 +5326,7 @@
 1 DEAT
 2 DATE 26 JUN 1974
 2 PLAC Nybøl sogn
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I666@ INDI
 1 NAME Mimmi Marie /Petersen/
 1 SEX F
@@ -5334,7 +5336,7 @@
 1 DEAT
 2 DATE 10 MAY 1983
 2 PLAC Lødderup sogn (Lynggaarden, Mors)
-1 FAMC @F273@
+1 FAMC @F274@
 0 @I667@ INDI
 1 NAME Nis /Clausen/
 1 SEX M
@@ -5344,11 +5346,11 @@
 1 DEAT
 2 DATE 12 FEB 1807
 2 PLAC Nybøl sogn
-1 FAMS @F260@
+1 FAMS @F261@
 0 @I668@ INDI
 1 NAME Peter /Jørgensen/
 1 SEX M
-1 FAMS @F276@
+1 FAMS @F277@
 0 @I669@ INDI
 1 NAME Peter /Martensen/
 1 SEX M
@@ -5358,8 +5360,8 @@
 1 DEAT
 2 DATE 1737
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F272@
-1 FAMC @F266@
+1 FAMS @F273@
+1 FAMC @F267@
 0 @I670@ INDI
 1 NAME Peter /Matthiesen/
 1 SEX M
@@ -5369,8 +5371,8 @@
 1 DEAT
 2 DATE 7 JUL 1776
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F265@
-1 FAMC @F278@
+1 FAMS @F266@
+1 FAMC @F279@
 0 @I671@ INDI
 1 NAME Peter /Petersen/
 1 SEX M
@@ -5380,8 +5382,8 @@
 1 DEAT
 2 DATE 30 SEP 1950
 2 PLAC Ulkebøl
-1 FAMS @F273@
-1 FAMC @F267@
+1 FAMS @F274@
+1 FAMC @F268@
 0 @I672@ INDI
 1 NAME Sophie /Petersen/
 1 SEX F
@@ -5391,7 +5393,7 @@
 1 DEAT
 2 DATE 6 DEC 1989
 2 PLAC Sønderborg
-1 FAMC @F273@
+1 FAMC @F274@
 0 @I673@ INDI
 1 NAME Sophie /Petersen/
 1 SEX F
@@ -5401,7 +5403,7 @@
 1 DEAT
 2 DATE 5 AUG 1977
 2 PLAC Dybbøl (Ragebøl)
-1 FAMC @F270@
+1 FAMC @F271@
 0 @I674@ INDI
 1 NAME Catharina Elisabeth /Qvist/
 1 SEX F
@@ -5453,7 +5455,7 @@
 2 DATE 28 JUL 1832
 1 DEAT
 2 DATE 1863
-1 FAMC @F279@
+1 FAMC @F280@
 0 @I681@ INDI
 1 NAME Ester Kristine /Jørgensen/
 1 SEX F
@@ -5690,7 +5692,7 @@
 2 DATE 11 MAR 1922
 1 DEAT
 2 DATE 10 AUG 1996
-1 FAMS @F297@
+1 FAMS @F298@
 1 FAMC @F180@
 0 @I714@ INDI
 1 NAME Helga Gedde /Jensen/
@@ -6079,7 +6081,7 @@
 1 BIRT
 2 DATE 6 MAR 1899
 1 OCCU Overtog Langø efter forældrene
-1 FAMS @F303@
+1 FAMS @F304@
 1 FAMC @F236@
 0 @I763@ INDI
 1 NAME Ernst Adolph /Gaardsted/
@@ -6125,7 +6127,7 @@
 1 DEAT
 2 DATE 2 NOV 1927
 2 PLAC Nybøl sogn
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I769@ INDI
 1 NAME Peter /Petersen/
 1 SEX M
@@ -6136,7 +6138,7 @@
 2 DATE 14 OCT 1973
 2 PLAC Nybøl sogn
 1 OCCU Landbrug hos forældrene (1921)
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I770@ INDI
 1 NAME Asmus /Petersen/
 1 SEX M
@@ -6146,7 +6148,7 @@
 1 DEAT
 2 DATE 4 SEP 1899
 2 PLAC Nybøl (Paakjær)
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I771@ INDI
 1 NAME Jørgen /Petersen/
 1 SEX M
@@ -6157,7 +6159,7 @@
 2 DATE 13 JUL 1988
 2 PLAC Nybøl sogn
 1 OCCU Gårdmand, Nybøl (1930)
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I772@ INDI
 1 NAME Marie /Petersen/
 1 SEX F
@@ -6166,7 +6168,7 @@
 1 DEAT
 2 DATE 21 DEC 1999
 2 PLAC Nybøl sogn (Stenderup)
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I773@ INDI
 1 NAME Hans /Petersen/
 1 SEX M
@@ -6176,7 +6178,7 @@
 1 DEAT
 2 DATE 4 MAR 1981
 2 PLAC København
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I774@ INDI
 1 NAME Viggo /Petersen/
 1 SEX M
@@ -6186,7 +6188,7 @@
 1 DEAT
 2 DATE 18 FEB 2006
 2 PLAC Hørup sogn
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I775@ INDI
 1 NAME Asmus /Petersen/
 1 SEX M
@@ -6198,7 +6200,7 @@
 2 PLAC Gråsten
 1 OCCU Forkarl hos faderen, Påkjær, Nybøl (1930)
 1 OCCU Hønseriejer, Nybøl (1940)
-1 FAMC @F271@
+1 FAMC @F272@
 0 @I776@ INDI
 1 NAME Samuel Christoffer /Gedde/
 1 SEX M
@@ -6256,17 +6258,17 @@
 2 PLAC Nybøl (Paakjær)
 1 OCCU Gårdmandssøn, Påkjær gård i Nybøl
 1 OCCU Gårdejer, Nybøl (1938–43)
-1 FAMS @F280@
-1 FAMC @F271@
+1 FAMS @F281@
+1 FAMC @F272@
 0 @I782@ INDI
 1 NAME Privat /person/
-1 FAMC @F280@
+1 FAMC @F281@
 0 @I783@ INDI
 1 NAME Privat /person/
-1 FAMC @F280@
+1 FAMC @F281@
 0 @I784@ INDI
 1 NAME Privat /person/
-1 FAMC @F280@
+1 FAMC @F281@
 0 @I785@ INDI
 1 NAME Peter /Petersen/
 1 SEX M
@@ -6278,8 +6280,8 @@
 2 PLAC Nybøl (Paakjær)
 1 OCCU Gårdmand (landmand), Nybøl
 1 OCCU Gårdejer på Paakjær, Nybøl
-1 FAMS @F271@
-1 FAMC @F269@
+1 FAMS @F272@
+1 FAMC @F270@
 0 @I786@ INDI
 1 NAME Mathias /Petersen/
 1 SEX M
@@ -6289,8 +6291,8 @@
 1 DEAT
 2 DATE 8 AUG 1894
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F269@
-1 FAMC @F281@
+1 FAMS @F270@
+1 FAMC @F282@
 0 @I787@ INDI
 1 NAME Peter /Petersen/
 1 SEX M
@@ -6300,8 +6302,8 @@
 1 DEAT
 2 DATE 27 MAY 1865
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F281@
-1 FAMC @F277@
+1 FAMS @F282@
+1 FAMC @F278@
 0 @I788@ INDI
 1 NAME Maria Cathrine /Lorensen/
 1 SEX F
@@ -6311,8 +6313,8 @@
 1 DEAT
 2 DATE 24 MAR 1865
 2 PLAC Nybøl sogn
-1 FAMS @F281@
-1 FAMC @F268@
+1 FAMS @F282@
+1 FAMC @F269@
 0 @I789@ INDI
 1 NAME Sophia Maria /Nissen/
 1 SEX F
@@ -6322,8 +6324,8 @@
 1 DEAT
 2 DATE 30 JUN 1871
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F269@
-1 FAMC @F282@
+1 FAMS @F270@
+1 FAMC @F283@
 0 @I790@ INDI
 1 NAME Rasmus /Nissen/
 1 SEX M
@@ -6333,8 +6335,8 @@
 1 DEAT
 2 DATE 8 JUL 1860
 2 PLAC Nybøl sogn
-1 FAMS @F282@
-1 FAMC @F274@
+1 FAMS @F283@
+1 FAMC @F275@
 0 @I791@ INDI
 1 NAME Maren /Zachariasen/
 1 SEX F
@@ -6344,8 +6346,8 @@
 1 DEAT
 2 DATE 26 MAR 1871
 2 PLAC Nybøl sogn
-1 FAMS @F282@
-1 FAMC @F261@
+1 FAMS @F283@
+1 FAMC @F262@
 0 @I792@ INDI
 1 NAME Anna Cathrine Marie /Petersen/
 1 SEX F
@@ -6355,7 +6357,7 @@
 1 DEAT
 2 DATE 4 SEP 1949
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F271@
+1 FAMS @F272@
 1 FAMC @F86@
 0 @I793@ INDI
 1 NAME Lorens /Petersen/
@@ -6367,7 +6369,7 @@
 2 DATE 10 NOV 1869
 2 PLAC Dybbøl
 1 FAMS @F86@
-1 FAMC @F283@
+1 FAMC @F284@
 0 @I794@ INDI
 1 NAME Lorens /Petersen/
 1 SEX M
@@ -6377,8 +6379,8 @@
 1 DEAT
 2 DATE 5 OCT 1878
 2 PLAC Nybøl sogn
-1 FAMS @F283@
-1 FAMC @F275@
+1 FAMS @F284@
+1 FAMC @F276@
 0 @I795@ INDI
 1 NAME Marie /Petersen/
 1 SEX F
@@ -6388,7 +6390,7 @@
 1 DEAT
 2 DATE 29 DEC 1881
 2 PLAC Nybøl sogn
-1 FAMS @F283@
+1 FAMS @F284@
 0 @I796@ INDI
 1 NAME Marie /Jørgensen/
 1 SEX F
@@ -6399,7 +6401,7 @@
 2 DATE 19 JUN 1917
 2 PLAC Dybbøl
 1 FAMS @F86@
-1 FAMC @F284@
+1 FAMC @F285@
 0 @I797@ INDI
 1 NAME Lorens Peter /Jørgensen/
 1 SEX M
@@ -6409,7 +6411,7 @@
 1 DEAT
 2 DATE 15 OCT 1882
 2 PLAC Dybbøl
-1 FAMS @F284@
+1 FAMS @F285@
 0 @I798@ INDI
 1 NAME Anna Kathrine /Mathiesen/
 1 SEX F
@@ -6419,7 +6421,7 @@
 1 DEAT
 2 DATE 13 JAN 1868
 2 PLAC Dybbøl
-1 FAMS @F284@
+1 FAMS @F285@
 0 @I799@ INDI
 1 NAME Christine Petersen (f. /Jensen)/
 1 SEX F
@@ -6429,7 +6431,7 @@
 1 DEAT
 2 DATE 25 JUN 1985
 2 PLAC Nybøl (Paakjær)
-1 FAMS @F280@
+1 FAMS @F281@
 0 @I800@ INDI
 1 NAME Sophie Frederikke Margrethe /Gedde/
 1 SEX F
@@ -6497,7 +6499,7 @@
 1 OCCU Forhenværende premierløjtnant ved Norske Livregiment
 1 OCCU Borgerkaptajn i Kerteminde
 1 FAMS @F91@
-1 FAMS @F285@
+1 FAMS @F286@
 1 FAMC @F98@
 0 @I810@ INDI
 1 NAME Ulrik Christian /Gedde/
@@ -6505,7 +6507,7 @@
 1 BIRT
 2 DATE 8 JAN 1817
 1 OCCU Hattemager
-1 FAMC @F285@
+1 FAMC @F286@
 0 @I811@ INDI
 1 NAME Ulrik Emilius /Gedde/
 1 SEX M
@@ -6565,297 +6567,297 @@
 1 FAMS @F186@
 0 @I818@ INDI
 1 NAME Privat /person/
-1 FAMS @F297@
+1 FAMS @F298@
 0 @I819@ INDI
 1 NAME Privat /person/
-1 FAMC @F286@
+1 FAMC @F287@
 0 @I820@ INDI
 1 NAME Privat /person/
-1 FAMS @F288@
-1 FAMC @F287@
+1 FAMS @F289@
+1 FAMC @F288@
 0 @I821@ INDI
 1 NAME Privat /person/
-1 FAMC @F288@
+1 FAMC @F289@
 0 @I822@ INDI
 1 NAME Privat /person/
-1 FAMC @F289@
+1 FAMC @F290@
 0 @I823@ INDI
 1 NAME Privat /person/
-1 FAMS @F309@
+1 FAMS @F310@
 1 FAMC @F135@
 0 @I824@ INDI
 1 NAME Privat /person/
-1 FAMS @F295@
+1 FAMS @F296@
 1 FAMC @F126@
 0 @I825@ INDI
 1 NAME Privat /person/
-1 FAMS @F309@
+1 FAMS @F310@
 0 @I826@ INDI
 1 NAME Privat /person/
-1 FAMS @F286@
+1 FAMS @F287@
 0 @I827@ INDI
 1 NAME Privat /person/
-1 FAMC @F290@
+1 FAMC @F291@
 0 @I828@ INDI
 1 NAME Privat /person/
-1 FAMC @F291@
+1 FAMC @F292@
 0 @I829@ INDI
 1 NAME Privat /person/
-1 FAMC @F292@
+1 FAMC @F293@
 0 @I830@ INDI
 1 NAME Privat /person/
-1 FAMS @F299@
+1 FAMS @F300@
 1 FAMC @F133@
 0 @I831@ INDI
 1 NAME Privat /person/
-1 FAMS @F298@
+1 FAMS @F299@
 0 @I832@ INDI
 1 NAME Privat /person/
-1 FAMS @F294@
+1 FAMS @F295@
 0 @I833@ INDI
 1 NAME Privat /person/
-1 FAMC @F293@
+1 FAMC @F294@
 0 @I834@ INDI
 1 NAME Privat /person/
-1 FAMS @F287@
+1 FAMS @F288@
 1 FAMC @F133@
 0 @I835@ INDI
 1 NAME Privat /person/
-1 FAMC @F288@
+1 FAMC @F289@
 0 @I836@ INDI
 1 NAME Privat /person/
-1 FAMS @F310@
+1 FAMS @F311@
 1 FAMC @F235@
 0 @I837@ INDI
 1 NAME Privat /person/
-1 FAMS @F312@
+1 FAMS @F313@
 1 FAMC @F133@
 0 @I838@ INDI
 1 NAME Privat /person/
-1 FAMC @F292@
+1 FAMC @F293@
 0 @I839@ INDI
 1 NAME Privat /person/
-1 FAMS @F308@
+1 FAMS @F309@
 0 @I840@ INDI
 1 NAME Privat /person/
-1 FAMS @F290@
-1 FAMC @F287@
+1 FAMS @F291@
+1 FAMC @F288@
 0 @I841@ INDI
 1 NAME Privat /person/
-1 FAMS @F293@
-1 FAMC @F294@
+1 FAMS @F294@
+1 FAMC @F295@
 0 @I842@ INDI
 1 NAME Privat /person/
-1 FAMC @F295@
+1 FAMC @F296@
 0 @I843@ INDI
 1 NAME Privat /person/
-1 FAMS @F291@
+1 FAMS @F292@
 0 @I844@ INDI
 1 NAME Privat /person/
-1 FAMS @F291@
-1 FAMC @F295@
+1 FAMS @F292@
+1 FAMC @F296@
 0 @I845@ INDI
 1 NAME Privat /person/
-1 FAMS @F307@
+1 FAMS @F308@
 1 FAMC @F133@
 0 @I846@ INDI
 1 NAME Privat /person/
-1 FAMS @F313@
+1 FAMS @F314@
 0 @I847@ INDI
 1 NAME Privat /person/
-1 FAMC @F296@
+1 FAMC @F297@
 0 @I848@ INDI
 1 NAME Privat /person/
-1 FAMS @F313@
-1 FAMC @F297@
+1 FAMS @F314@
+1 FAMC @F298@
 0 @I849@ INDI
 1 NAME Privat /person/
-1 FAMS @F286@
+1 FAMS @F287@
 1 FAMC @F137@
 0 @I850@ INDI
 1 NAME Privat /person/
-1 FAMC @F294@
+1 FAMC @F295@
 0 @I851@ INDI
 1 NAME Privat /person/
-1 FAMC @F298@
+1 FAMC @F299@
 0 @I852@ INDI
 1 NAME Privat /person/
-1 FAMS @F305@
-1 FAMC @F299@
+1 FAMS @F306@
+1 FAMC @F300@
 0 @I853@ INDI
 1 NAME Privat /person/
-1 FAMS @F299@
+1 FAMS @F300@
 0 @I854@ INDI
 1 NAME Privat /person/
-1 FAMS @F295@
+1 FAMS @F296@
 0 @I855@ INDI
 1 NAME Privat /person/
-1 FAMS @F302@
+1 FAMS @F303@
 0 @I856@ INDI
 1 NAME Privat /person/
-1 FAMS @F298@
+1 FAMS @F299@
 1 FAMC @F135@
 0 @I857@ INDI
 1 NAME Privat /person/
 0 @I858@ INDI
 1 NAME Privat /person/
-1 FAMC @F300@
+1 FAMC @F301@
 0 @I859@ INDI
 1 NAME Privat /person/
-1 FAMS @F289@
+1 FAMS @F290@
 0 @I860@ INDI
 1 NAME Privat /person/
-1 FAMS @F306@
+1 FAMS @F307@
 0 @I861@ INDI
 1 NAME Privat /person/
-1 FAMS @F294@
+1 FAMS @F295@
 1 FAMC @F135@
 0 @I862@ INDI
 1 NAME Privat /person/
-1 FAMS @F310@
+1 FAMS @F311@
 0 @I863@ INDI
 1 NAME Privat /person/
-1 FAMS @F296@
-1 FAMC @F301@
+1 FAMS @F297@
+1 FAMC @F302@
 0 @I864@ INDI
 1 NAME Privat /person/
-1 FAMS @F300@
-1 FAMC @F302@
+1 FAMS @F301@
+1 FAMC @F303@
 0 @I865@ INDI
 1 NAME Privat /person/
-1 FAMS @F292@
+1 FAMS @F293@
 0 @I866@ INDI
 1 NAME Privat /person/
-1 FAMS @F302@
+1 FAMS @F303@
 1 FAMC @F181@
 0 @I867@ INDI
 1 NAME Privat /person/
-1 FAMC @F303@
+1 FAMC @F304@
 0 @I868@ INDI
 1 NAME Privat /person/
-1 FAMS @F300@
+1 FAMS @F301@
 0 @I869@ INDI
 1 NAME Privat /person/
-1 FAMS @F301@
-1 FAMS @F308@
+1 FAMS @F302@
+1 FAMS @F309@
 1 FAMC @F135@
 0 @I870@ INDI
 1 NAME Privat /person/
-1 FAMC @F300@
+1 FAMC @F301@
 0 @I871@ INDI
 1 NAME Privat /person/
-1 FAMC @F293@
+1 FAMC @F294@
 0 @I872@ INDI
 1 NAME Privat /person/
-1 FAMC @F302@
+1 FAMC @F303@
 0 @I873@ INDI
 1 NAME Privat /person/
-1 FAMC @F304@
+1 FAMC @F305@
 0 @I874@ INDI
 1 NAME Privat /person/
-1 FAMC @F304@
+1 FAMC @F305@
 0 @I875@ INDI
 1 NAME Privat /person/
 0 @I876@ INDI
 1 NAME Privat /person/
-1 FAMC @F305@
+1 FAMC @F306@
 0 @I877@ INDI
 1 NAME Privat /person/
-1 FAMC @F306@
+1 FAMC @F307@
 0 @I878@ INDI
 1 NAME Privat /person/
-1 FAMC @F307@
+1 FAMC @F308@
 0 @I879@ INDI
 1 NAME Privat /person/
-1 FAMC @F308@
+1 FAMC @F309@
 0 @I880@ INDI
 1 NAME Privat /person/
-1 FAMC @F293@
+1 FAMC @F294@
 0 @I881@ INDI
 1 NAME Privat /person/
-1 FAMC @F309@
+1 FAMC @F310@
 0 @I882@ INDI
 1 NAME Privat /person/
-1 FAMS @F287@
+1 FAMS @F288@
 0 @I883@ INDI
 1 NAME Privat /person/
 1 FAMC @F125@
 0 @I884@ INDI
 1 NAME Privat /person/
-1 FAMC @F286@
+1 FAMC @F287@
 0 @I885@ INDI
 1 NAME Privat /person/
-1 FAMC @F304@
+1 FAMC @F305@
 0 @I886@ INDI
 1 NAME Privat /person/
-1 FAMC @F310@
+1 FAMC @F311@
 0 @I887@ INDI
 1 NAME Privat /person/
-1 FAMS @F304@
+1 FAMS @F305@
 0 @I888@ INDI
 1 NAME Privat /person/
-1 FAMS @F292@
+1 FAMS @F293@
 1 FAMC @F132@
 0 @I889@ INDI
 1 NAME Privat /person/
-1 FAMC @F310@
+1 FAMC @F311@
 0 @I890@ INDI
 1 NAME Privat /person/
-1 FAMS @F312@
+1 FAMS @F313@
 0 @I891@ INDI
 1 NAME Privat /person/
-1 FAMC @F311@
+1 FAMC @F312@
 0 @I892@ INDI
 1 NAME Privat /person/
-1 FAMC @F312@
+1 FAMC @F313@
 0 @I893@ INDI
 1 NAME Privat /person/
-1 FAMC @F289@
+1 FAMC @F290@
 0 @I894@ INDI
 1 NAME Privat /person/
-1 FAMC @F289@
+1 FAMC @F290@
 0 @I895@ INDI
 1 NAME Privat /person/
-1 FAMS @F301@
+1 FAMS @F302@
 0 @I896@ INDI
 1 NAME Privat /person/
 1 FAMC @F125@
 0 @I897@ INDI
 1 NAME Privat /person/
-1 FAMC @F290@
+1 FAMC @F291@
 0 @I898@ INDI
 1 NAME Privat /person/
-1 FAMS @F306@
-1 FAMC @F301@
+1 FAMS @F307@
+1 FAMC @F302@
 0 @I899@ INDI
 1 NAME Privat /person/
-1 FAMS @F304@
-1 FAMC @F297@
+1 FAMS @F305@
+1 FAMC @F298@
 0 @I900@ INDI
 1 NAME Privat /person/
-1 FAMC @F296@
+1 FAMC @F297@
 0 @I901@ INDI
 1 NAME Privat /person/
-1 FAMC @F312@
+1 FAMC @F313@
 0 @I902@ INDI
 1 NAME Privat /person/
-1 FAMC @F313@
+1 FAMC @F314@
 0 @I903@ INDI
 1 NAME Privat /person/
-1 FAMS @F311@
-1 FAMC @F287@
+1 FAMS @F312@
+1 FAMC @F288@
 0 @I904@ INDI
 1 NAME Privat /person/
-1 FAMC @F288@
+1 FAMC @F289@
 0 @I905@ INDI
 1 NAME Privat /person/
-1 FAMS @F293@
+1 FAMS @F294@
 0 @I906@ INDI
 1 NAME Privat /person/
-1 FAMS @F296@
+1 FAMS @F297@
 0 @I907@ INDI
 1 NAME Privat /person/
-1 FAMC @F310@
+1 FAMC @F311@
 0 @I908@ INDI
 1 NAME Yvonne Fredrikke /Tybring-Olsen/
 1 SEX F
@@ -8111,7 +8113,7 @@
 1 CHIL @I543@
 0 @F251@ FAM
 1 HUSB @I613@
-1 WIFE @I615@
+1 WIFE @I614@
 1 CHIL @I544@
 0 @F252@ FAM
 1 HUSB @I619@
@@ -8141,53 +8143,56 @@
 1 WIFE @I617@
 1 CHIL @I615@
 0 @F260@ FAM
+1 HUSB @I613@
+1 WIFE @I615@
+0 @F261@ FAM
 1 HUSB @I667@
 1 WIFE @I629@
 1 CHIL @I636@
-0 @F261@ FAM
+0 @F262@ FAM
 1 HUSB @I630@
 1 WIFE @I658@
 1 CHIL @I791@
-0 @F262@ FAM
+0 @F263@ FAM
 1 HUSB @I641@
 1 WIFE @I631@
 1 CHIL @I656@
-0 @F263@ FAM
+0 @F264@ FAM
 1 HUSB @I650@
 1 WIFE @I632@
 1 CHIL @I651@
-0 @F264@ FAM
+0 @F265@ FAM
 1 HUSB @I649@
 1 WIFE @I640@
 1 CHIL @I633@
-0 @F265@ FAM
+0 @F266@ FAM
 1 HUSB @I670@
 1 WIFE @I633@
 1 CHIL @I664@
-0 @F266@ FAM
+0 @F267@ FAM
 1 HUSB @I661@
 1 WIFE @I634@
 1 CHIL @I669@
-0 @F267@ FAM
+0 @F268@ FAM
 1 HUSB @I645@
 1 WIFE @I635@
 1 CHIL @I671@
-0 @F268@ FAM
+0 @F269@ FAM
 1 HUSB @I651@
 1 WIFE @I636@
 1 CHIL @I788@
-0 @F269@ FAM
+0 @F270@ FAM
 1 HUSB @I786@
 1 WIFE @I789@
 1 CHIL @I637@
 1 CHIL @I657@
 1 CHIL @I785@
-0 @F270@ FAM
+0 @F271@ FAM
 1 HUSB @I637@
 1 WIFE @I647@
 1 CHIL @I643@
 1 CHIL @I673@
-0 @F271@ FAM
+0 @F272@ FAM
 1 HUSB @I785@
 1 WIFE @I792@
 1 CHIL @I638@
@@ -8202,11 +8207,11 @@
 1 CHIL @I774@
 1 CHIL @I775@
 1 CHIL @I781@
-0 @F272@ FAM
+0 @F273@ FAM
 1 HUSB @I669@
 1 WIFE @I639@
 1 CHIL @I663@
-0 @F273@ FAM
+0 @F274@ FAM
 1 HUSB @I671@
 1 WIFE @I657@
 1 CHIL @I642@
@@ -8215,180 +8220,180 @@
 1 CHIL @I662@
 1 CHIL @I666@
 1 CHIL @I672@
-0 @F274@ FAM
+0 @F275@ FAM
 1 HUSB @I648@
 1 WIFE @I660@
 1 CHIL @I790@
-0 @F275@ FAM
+0 @F276@ FAM
 1 HUSB @I653@
 1 WIFE @I654@
 1 CHIL @I794@
-0 @F276@ FAM
+0 @F277@ FAM
 1 HUSB @I668@
 1 WIFE @I655@
 1 CHIL @I661@
-0 @F277@ FAM
+0 @F278@ FAM
 1 HUSB @I664@
 1 WIFE @I656@
 1 CHIL @I787@
-0 @F278@ FAM
+0 @F279@ FAM
 1 HUSB @I663@
 1 WIFE @I659@
 1 CHIL @I670@
-0 @F279@ FAM
+0 @F280@ FAM
 1 HUSB @I530@
 1 CHIL @I680@
-0 @F280@ FAM
+0 @F281@ FAM
 1 HUSB @I781@
 1 WIFE @I799@
 1 CHIL @I782@
 1 CHIL @I783@
 1 CHIL @I784@
-0 @F281@ FAM
+0 @F282@ FAM
 1 HUSB @I787@
 1 WIFE @I788@
 1 CHIL @I786@
-0 @F282@ FAM
+0 @F283@ FAM
 1 HUSB @I790@
 1 WIFE @I791@
 1 CHIL @I789@
-0 @F283@ FAM
+0 @F284@ FAM
 1 HUSB @I794@
 1 WIFE @I795@
 1 CHIL @I793@
-0 @F284@ FAM
+0 @F285@ FAM
 1 HUSB @I797@
 1 WIFE @I798@
 1 CHIL @I796@
-0 @F285@ FAM
+0 @F286@ FAM
 1 HUSB @I809@
 1 CHIL @I810@
-0 @F286@ FAM
+0 @F287@ FAM
 1 HUSB @I849@
 1 WIFE @I826@
 1 CHIL @I819@
 1 CHIL @I884@
-0 @F287@ FAM
+0 @F288@ FAM
 1 HUSB @I882@
 1 WIFE @I834@
 1 CHIL @I820@
 1 CHIL @I840@
 1 CHIL @I903@
-0 @F288@ FAM
+0 @F289@ FAM
 1 WIFE @I820@
 1 CHIL @I821@
 1 CHIL @I835@
 1 CHIL @I904@
-0 @F289@ FAM
+0 @F290@ FAM
 1 HUSB @I859@
 1 WIFE @I514@
 1 CHIL @I822@
 1 CHIL @I893@
 1 CHIL @I894@
-0 @F290@ FAM
+0 @F291@ FAM
 1 HUSB @I840@
 1 CHIL @I827@
 1 CHIL @I897@
-0 @F291@ FAM
+0 @F292@ FAM
 1 HUSB @I843@
 1 WIFE @I844@
 1 CHIL @I828@
-0 @F292@ FAM
+0 @F293@ FAM
 1 HUSB @I888@
 1 WIFE @I865@
 1 CHIL @I829@
 1 CHIL @I838@
-0 @F293@ FAM
+0 @F294@ FAM
 1 HUSB @I905@
 1 WIFE @I841@
 1 CHIL @I833@
 1 CHIL @I871@
 1 CHIL @I880@
-0 @F294@ FAM
+0 @F295@ FAM
 1 HUSB @I861@
 1 WIFE @I832@
 1 CHIL @I841@
 1 CHIL @I850@
-0 @F295@ FAM
+0 @F296@ FAM
 1 HUSB @I854@
 1 WIFE @I824@
 1 CHIL @I842@
 1 CHIL @I844@
-0 @F296@ FAM
+0 @F297@ FAM
 1 HUSB @I863@
 1 WIFE @I906@
 1 CHIL @I847@
 1 CHIL @I900@
-0 @F297@ FAM
+0 @F298@ FAM
 1 HUSB @I713@
 1 WIFE @I818@
 1 CHIL @I848@
 1 CHIL @I899@
-0 @F298@ FAM
+0 @F299@ FAM
 1 HUSB @I831@
 1 WIFE @I856@
 1 CHIL @I851@
-0 @F299@ FAM
+0 @F300@ FAM
 1 HUSB @I830@
 1 WIFE @I853@
 1 CHIL @I852@
-0 @F300@ FAM
+0 @F301@ FAM
 1 HUSB @I864@
 1 WIFE @I868@
 1 CHIL @I858@
 1 CHIL @I870@
-0 @F301@ FAM
+0 @F302@ FAM
 1 HUSB @I869@
 1 WIFE @I895@
 1 CHIL @I863@
 1 CHIL @I898@
-0 @F302@ FAM
+0 @F303@ FAM
 1 HUSB @I855@
 1 WIFE @I866@
 1 CHIL @I864@
 1 CHIL @I872@
-0 @F303@ FAM
+0 @F304@ FAM
 1 HUSB @I762@
 1 CHIL @I867@
-0 @F304@ FAM
+0 @F305@ FAM
 1 HUSB @I899@
 1 WIFE @I887@
 1 CHIL @I873@
 1 CHIL @I874@
 1 CHIL @I885@
-0 @F305@ FAM
+0 @F306@ FAM
 1 HUSB @I852@
 1 CHIL @I876@
-0 @F306@ FAM
+0 @F307@ FAM
 1 HUSB @I898@
 1 WIFE @I860@
 1 CHIL @I877@
-0 @F307@ FAM
+0 @F308@ FAM
 1 WIFE @I845@
 1 CHIL @I878@
-0 @F308@ FAM
+0 @F309@ FAM
 1 HUSB @I869@
 1 WIFE @I839@
 1 CHIL @I879@
-0 @F309@ FAM
+0 @F310@ FAM
 1 HUSB @I823@
 1 WIFE @I825@
 1 CHIL @I881@
-0 @F310@ FAM
+0 @F311@ FAM
 1 HUSB @I862@
 1 WIFE @I836@
 1 CHIL @I886@
 1 CHIL @I889@
 1 CHIL @I907@
-0 @F311@ FAM
+0 @F312@ FAM
 1 HUSB @I903@
 1 CHIL @I891@
-0 @F312@ FAM
+0 @F313@ FAM
 1 HUSB @I890@
 1 WIFE @I837@
 1 CHIL @I892@
 1 CHIL @I901@
-0 @F313@ FAM
+0 @F314@ FAM
 1 HUSB @I848@
 1 WIFE @I846@
 1 CHIL @I902@
