@@ -1,12 +1,14 @@
-# Rettelse: Else Holgersdatters mor var Margrethe Ovesdatter Steeg
+# Rettelse: to Else Holgersdatter må holdes adskilt
 
 **Dato:** 2026-12-18  
-**Type:** genealogisk rettelse og ny middelalderlig anelinje
+**Type:** kildekritisk rettelse
 
-En senere gennemgang ændrer den ældre angivelse af Else Holgersdatters mor. Hun var datter af Margrethe Ovesdatter (Steeg), ikke Karen Eriksdatter Saltensee. Margrethe var datter af Ove (Aage) Steeg II og Inger Stigsdatter Hak. Se [Else Holgersdatters personblad](../people/p444929.md).
+En tidligere nyhedsbulletin hævdede fejlagtigt, at Else Holgersdatter (født ca. 1379), gift med Otte Nielsen Rosenkrantz, var datter af Margrethe Ovesdatter (Steeg). Den påstand trækkes tilbage.
 
-Rettelsen har også betydning for navnet Krognos: DAA 2006–08, s. 777 korrigerer den hidtidige identifikation af Holger Gregersens far som Gregers Holgersen Krognos. Holgers forbindelse til Krognos-slægten er derfor ikke dokumenteret, og den gamle faderlinje føres ikke videre.
+*Danmarks Adels Aarbog* 1893, Krognos, s. 272–273, opregner to ægteskaber for Holger Gregersen og to døtre ved navn Else: den Else, der fødes 1379 og senere gifter sig med Otte Nielsen, placeres under Karen Eriksdatter (Saltensee); en anden Else står blandt børnene af Margrethe Ovesdatter (Steeg). Finn Holbeks opdaterede sammenstilling holder også de to kvinder adskilt.
 
-**Et åbent spørgsmål består:** Else opgives født ca. 1379 og gift med Otte Nielsen senest 1426. Hvis hun var mor til Erik Ottesen (født ca. 1427), var hun omkring 47–48 år. Moderskabet er fortsat markeret som sandsynligt, ikke bevist.
+Aase Winthers *Winther-slægten* (2015), s. 28–29, synes at sammenblande dem. Note 136 henviser til Rep. Dipl. nr. 3256 af 22. maj 1379, men den tilgængelige registrering af dette nummer handler om arveskifte mellem Thorbernus og Christina, ikke om Else. Henvisningen kan derfor ikke bruges som belæg for Margrethe → Else.
 
-Kilder: Anders Bøgh, *Danmarks Adels Aarbog* 2006–08, s. 777 og 782–783; Aase Winther, *Winther-slægten. Dansk Uradel* (2015), s. 28–29, [digital udgave](https://slaegtsbibliotek.dk/923635.pdf#page=29).
+Den 1379-Else føres derfor foreløbigt tilbage til Karen, med sandsynlighed – ikke som bevist primærkilde. DAA 2006–08, s. 777, korrigerer samtidig Holger Gregersens slægtsplacering til Hak-slægten; hans Krognos-afstamning fastholdes ikke. Margrethe Steeg og hendes forældre Ove (Aage) Steeg II og Inger Stigsdatter Hak bevares som en særskilt sidegren, ikke som dokumenterede aner til Erik Ottesen.
+
+Kilder: DAA 1893, Krognos, s. 272–273; DAA 2006–08, s. 777 og 782–783; Aase Winther (2015), s. 28–29; https://finnholbek.dk/getperson.php?personID=I25634&tree=2 ; https://www.academia.edu/9212947/Diplomatarium_Suecanum_Bd_11_H_4_1379 .
