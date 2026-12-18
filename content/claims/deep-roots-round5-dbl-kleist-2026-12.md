@@ -2,7 +2,7 @@
 id: "deep-roots-round5-dbl-kleist-2026-12"
 schema: claim/v1
 branch: "Kleist–Gedde"
-title: "Dybe rødder, runde 5 (december 2026): 58 nye aner i adelslinjerne og to Kleist-kæder"
+title: "Dybe rødder, runde 5 (december 2026): 56 nye aner i adelslinjerne og to Kleist-kæder"
 status: "partial"
 validation: "delvist dokumenteret: DBL, v. Kleist-slægtsbøgerne og Gavnø-historien (1902) er genlæst; trykte sekundærkilder, og ingen original primærkilde er endnu inspiceret"
 person_ids:
@@ -30,9 +30,7 @@ person_ids:
   - "p889856"
   - "p889857"
   - "p889858"
-  - "p889860"
-  - "p889861"
-  - "p889862"
+  - "p889859"
   - "p222465"
   - "p444930"
   - "p444931"
@@ -109,13 +107,13 @@ Runde 5 fører seks adelslinjer over Sophie Rosenkrantz (p869) og to Kleist-linj
 - **Rettelse:** Holger Eriksen Rosenkrantz' side sagde, at DBL ikke direkte nævner Margrethe Flemming som Ottes mor. Det gør DBL XIV, s. 289–290; moderkanten er nu indsat.
 - **Anesammenfald:** Erik Ottesen Rosenkrantz (p222464) er ane to gange, i Rosenkrantz-mandslinjen og via Kirstine Eriksdatter → Sophie Rud → Otte Brahe.
 
-- **Senere rettelse af Else Holgersdatters afstamning:** Anders Bøgh, *Danmarks Adels Aarbog* 2006–08, s. 777, korrigerer Holger Gregersens hidtidige faderlinje og viser, at den påståede Gregers var af Hak-slægten; Holgers forbindelse til Krognos er derfor uafklaret. Aase Winther, *Winther-slægten. Dansk Uradel* (2015), s. 28–29, placerer Else som datter af Margrethe Ovesdatter (Steeg). DAA 2006–08, s. 782–783, fører Margrethe tilbage til Ove (Aage) Steeg II og Inger Stigsdatter Hak. Kilder: https://slaegtsbibliotek.dk/923635.pdf#page=29 og https://finnholbek.dk/getperson.php?personID=I112&tree=2.
+- **Kritisk rettelse af Else-identiteten:** DAA 1893, Krognos, s. 272–273, opregner to døtre ved navn Else under Holger Gregersens to ægteskaber. Den Else, der fødes 1379 og senere gifter sig med Otte Nielsen, henføres til Karen Eriksdatter (Saltensee); en anden Else optræder under Margrethe Ovesdatter (Steeg). Aase Winther (2015), s. 28–29, synes at sammenblande dem. Hendes note 136 henviser til Rep. Dipl. nr. 3256 af 22. maj 1379, men den tilgængelige registrering handler om arveskifte mellem Thorbernus og Christina, ikke om Else. Derfor fastholdes Karen som sandsynlig mor til 1379-Else, mens Steeg–Hak-linjen ikke regnes som direkte ane. DAA 2006–08, s. 777, korrigerer Holgers slægtsplacering til Hak-slægten; hans Krognos-afstamning føres ikke videre. Kilder: https://finnholbek.dk/getperson.php?personID=I25634&tree=2 ; https://www.academia.edu/9212947/Diplomatarium_Suecanum_Bd_11_H_4_1379 ; https://finnholbek.dk/getperson.php?personID=I112&tree=2.
 
 ## Missing
 
 - Else Holgersdatter opgives født ca. 1379 og gift med Otte Nielsen senest 1426. Hvis hun var mor til Erik Ottesen (født ca. 1427), var hun omkring 47–48 år. Moderskabet er fortsat kun sandsynligt; aldersspørgsmålet er ikke løst.
-- Holger Gregersens forbindelse til Krognos-slægten er ikke dokumenteret.
-- **Primærkildespor for Else/Margrethe:** Aase Winther (2015), s. 28, note 136, henviser til Rep. Dipl. 1. rk. nr. 3256 af 22. maj 1379 samt DAA 1893, Krognos s. 272–273. Den relevante regest/akt er endnu ikke læst direkte; Margrethe → Else forbliver derfor sekundærkildebaseret. DAA 2006–08, s. 777 korrigerer den hidtidige identifikation af hans far Gregers som Krognos til Hak-slægten. Den ældre modertilknytning til Karen Eriksdatter Saltensee er trukket tilbage; Else føres nu som datter af Margrethe Ovesdatter (Steeg).
+- Holger Gregersen henføres i DAA 2006–08, s. 777, til Hak-slægten; hans tidligere Krognos-afstamning fastholdes ikke.
+- **Uafklaret moderskab:** DAA 1893 placerer 1379-Else hos Karen Eriksdatter (Saltensee), mens Winther 2015 placerer hende hos Margrethe Steeg. Winthers note 136 henviser til Rep. Dipl. nr. 3256 (22. maj 1379), men den tilgængelige registrering omhandler Thorbernus og Christina og er ikke belæg for Else. Den oprindelige DAA-side og det relevante middelalderlige dokument skal kontrolleres direkte; indtil da beholdes Karen som sandsynlig, ikke bevist, mor.
 - Carsten "den ældre" havde to hustruer; det står ikke, hvem der var Bernds mor. Hans Jürgens hustru (datter af Achatz Kleist til Vietzow) og Hans' hustru (datter af Paul v. Bornentin) er unavngivne og derfor ikke oprettet som personer.
 - Ide Lange som datter af Hans Lange til Brejning og Johanne Skram er fortsat ikke indsat: DBL X, s. 25 nævner sønnerne Gunde, Peder og Tyge, men ikke Ide; dette ville give et anesammenfald med Dorthe Lange (p27809).
 - Falk Mogensen Gjøes forældre er nu indsat ud fra Jensen 1902, s. 36. Den gengivne 1545-transskription på s. 37 navngiver Falk blandt Mogens Gjøes børn og svigersønner; originalpergamentet med ti segl i Rigsarkivet er endnu ikke inspiceret.
