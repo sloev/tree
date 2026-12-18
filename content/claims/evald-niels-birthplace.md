@@ -3,7 +3,7 @@ id: "evald-niels-birthplace"
 schema: claim/v1
 branch: "Evald Gårdsted Jørgensen"
 title: "Niels Jørgensens fødested: Hove, Høje eller Høve?"
-status: "needs"
+status: "confirmed"
 person_ids:
   - "p32"
 ---
@@ -41,3 +41,9 @@ Vor Frue kontraministerialbog, Viede 1838–1860, nr. 131: tjenestekarl Niels J�
 Vor Frue hovedministerialbog (enhed 1837 V–1856 V), 1854 nr. 131, har samme oplysninger som kontrabogen: ungkarl Niels Jørgensen, tjenestekarl, 28 år, viet 7. juli 1854 til Johanne Sophie Hansdatter, 29 år. Ingen af de to kirkebøger angiver fødested. Næste skridt er vielsesregisteret, lysningsbogen eller folketællingerne. Se [scanningsudsnittet](../../images/vorfrue-1854-hovedbog-niels-jorgensen-vielse.jpg).
 
 *Provenance: Arkivalieronline, læst i originalscanning 17.12.2026; udsnit vist som medie. · imported_on: 2026-12-17*
+
+## Note: Løst: Høje i Lunde sogn, Svendborg amt (dåben fundet)
+
+Lunde sogns dåbsregister (hovedministerialbog) 1826, drenge nr. 12: Niels Jørgensen, født 30. marts 1826, hjemmedøbt samme dag, fremstillet i kirken 4. maj; forældre husmand i Høje Jørgen Mortensen og hustru Grete Rasmusdatter. Høje er en landsby i Lunde sogn, Svendborg amt. Datoen passer med alderen 28 år ved vielsen 1854 og med familiens slægtsbog (personblad s. 11). Forældrenes vielse (Stenstrup 1814) og dødsfald (Lunde 1860 og 1873) er også fundet. Se [dåbsudsnittet](../../images/lunde-1826-fodte-niels-joergensen.jpg).
+
+*Provenance: Arkivalieronline, Lunde Sogn (Svendborg Amt), Dåbsregister 1814–1904, billede 69883288, læst i originalscanning 18.12.2026. · imported_on: 2026-12-18*
