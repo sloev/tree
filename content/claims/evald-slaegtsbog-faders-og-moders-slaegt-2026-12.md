@@ -4,7 +4,7 @@ schema: claim/v1
 branch: "Jørgensen (Evalds fars slægt) og Gaardsted"
 title: "Evalds håndskrevne slægtsbog: Niels Jørgensen fra Lunde sogn, Hans Jensens far og Lovisa Larssons svenske forældre"
 status: "partial"
-validation: "familiekilde, læst på fotos; kirkebøgerne for Lunde, Stenstrup og Syv og de svenske kirkebøger er ikke set"
+validation: "familiekilde, læst på fotos; Niels Jørgensen og hans forældre kontrolleret i Lunde og Stenstrup kirkebøger 18.12.2026; Syv og de svenske kirkebøger er ikke set"
 person_ids: ["p32", "p33", "a64", "a65", "a66", "a67", "a128", "a129", "a130", "a131", "a132", "a134", "a135", "a74", "a75", "a148", "a149", "a150", "a151", "p17", "p34", "p19", "p77", "a154", "a296", "a298", "a299", "a300"]
 source_ids: ["slaegtsbog-evald-gaardsted-joergensen-haandskrevet","evald-family-pedigree-notes-2026"]
 ---
@@ -76,3 +76,13 @@ Lunde og Stenstrup kirkebøger (Svendborg amt) for Jørgen Mortensens dåb 1787,
 ## Next
 
 Slå Niels Jørgensens dåb op i Lunde sogn (Sallinge herred) 1826; det afgør, om p32's forældre kan løftes fra *fortalt*. Find dernæst Lovisas dåb i Malmö/Slimminge 1862 for at afgøre faderens navn.
+
+## Kontrol i kirkebøgerne (18.12.2026)
+
+Bogens oplysninger om Niels Jørgensen (p32) og hans forældre holder i kirkebøgerne. Én dato var forkert:
+- Niels' dåb står i Lunde 1826 som i bogen ([udsnit](../../images/lunde-1826-fodte-niels-joergensen.jpg)).
+- Forældrenes vielse står i Stenstrup 1814 (bruden boede i Rødme), ikke i Lunde ([udsnit](../../images/stenstrup-1814-viede-joergen-mortensen-magrethe-rasmusdatter.jpg)).
+- Jørgen Mortensen døde 12.10.1860 og blev begravet 22.10. Bogens 14.10 er forkert ([udsnit](../../images/lunde-1860-doede-joergen-mortensen.jpg)).
+- Margretha Rasmusdatter døde 3.3.1873 og blev begravet 10.3., født i Rødme ([udsnit](../../images/lunde-1873-doede-margrethe-rasmussen.jpg)).
+
+Personbladene s. 15 (Jochum Gaardsted) og s. 20 (Kirstine Marie Jørgensdatter, første ægteskab med Ernst Adolph Hess 1783) er læst og ført ind på p36, p72 og p73.
