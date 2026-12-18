@@ -114,7 +114,8 @@ Runde 5 fører seks adelslinjer over Sophie Rosenkrantz (p869) og to Kleist-linj
 ## Missing
 
 - Else Holgersdatter opgives født ca. 1379 og gift med Otte Nielsen senest 1426. Hvis hun var mor til Erik Ottesen (født ca. 1427), var hun omkring 47–48 år. Moderskabet er fortsat kun sandsynligt; aldersspørgsmålet er ikke løst.
-- Holger Gregersens forbindelse til Krognos-slægten er ikke dokumenteret. DAA 2006–08, s. 777 korrigerer den hidtidige identifikation af hans far Gregers som Krognos til Hak-slægten. Den ældre modertilknytning til Karen Eriksdatter Saltensee er trukket tilbage; Else føres nu som datter af Margrethe Ovesdatter (Steeg).
+- Holger Gregersens forbindelse til Krognos-slægten er ikke dokumenteret.
+- **Primærkildespor for Else/Margrethe:** Aase Winther (2015), s. 28, note 136, henviser til Rep. Dipl. 1. rk. nr. 3256 af 22. maj 1379 samt DAA 1893, Krognos s. 272–273. Den relevante regest/akt er endnu ikke læst direkte; Margrethe → Else forbliver derfor sekundærkildebaseret. DAA 2006–08, s. 777 korrigerer den hidtidige identifikation af hans far Gregers som Krognos til Hak-slægten. Den ældre modertilknytning til Karen Eriksdatter Saltensee er trukket tilbage; Else føres nu som datter af Margrethe Ovesdatter (Steeg).
 - Carsten "den ældre" havde to hustruer; det står ikke, hvem der var Bernds mor. Hans Jürgens hustru (datter af Achatz Kleist til Vietzow) og Hans' hustru (datter af Paul v. Bornentin) er unavngivne og derfor ikke oprettet som personer.
 - Ide Lange som datter af Hans Lange til Brejning og Johanne Skram er fortsat ikke indsat: DBL X, s. 25 nævner sønnerne Gunde, Peder og Tyge, men ikke Ide; dette ville give et anesammenfald med Dorthe Lange (p27809).
 - Falk Mogensen Gjøes forældre er nu indsat ud fra Jensen 1902, s. 36. Den gengivne 1545-transskription på s. 37 navngiver Falk blandt Mogens Gjøes børn og svigersønner; originalpergamentet med ti segl i Rigsarkivet er endnu ikke inspiceret.
