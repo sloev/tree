@@ -425,6 +425,24 @@ body:not(.show-uncertain) .ft-item.uncertain>.ft-line{display:none}
 .claim .dossier-link{font-size:.82rem}
 @media(max-width:700px){.claim-list{grid-template-columns:minmax(0,1fr)}}
 
+/* stor billedvisning (scanninger) */
+.lb{position:fixed;inset:0;z-index:1000;display:grid;grid-template-columns:minmax(0,1fr) 360px;background:#0e1211;color:#eef2ef}
+.lb-stage{position:relative;overflow:hidden;touch-action:none;cursor:grab;user-select:none}
+.lb-stage.dragging{cursor:grabbing}
+.lb-stage img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;will-change:transform;-webkit-user-drag:none}
+.lb-tools{position:absolute;left:12px;top:12px;display:flex;gap:6px;z-index:2}
+.lb-tools button,.lb-close{background:rgba(27,36,34,.85);border:1px solid rgba(255,255,255,.25);color:#eef2ef;border-radius:6px;min-width:38px;height:38px;padding:0 10px;cursor:pointer;font:500 .95rem var(--f-body)}
+.lb-tools button:hover,.lb-close:hover{background:rgba(60,72,68,.95)}
+.lb-hint{position:absolute;left:12px;bottom:10px;font:.75rem var(--f-data);color:#b9c3bf;z-index:2;pointer-events:none}
+.lb-info{background:var(--sheet);color:var(--ink);overflow:auto;padding:18px 20px 28px;border-left:1px solid var(--rule)}
+.lb-info h2{font-size:1.3rem;margin:4px 0 10px;padding-right:44px}
+.lb-info p{margin:0 0 10px}
+.lb-info .lb-links{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+.lb-info .lb-links a{color:var(--accent)}
+.lb-info dt{font:500 .72rem/1 var(--f-data);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.lb-info dd{margin:6px 0 0}
+.lb-close{position:absolute;right:12px;top:12px;z-index:3}
+@media (max-width:760px){.lb{grid-template-columns:1fr;grid-template-rows:62vh minmax(0,1fr)}.lb-info{border-left:0;border-top:1px solid var(--rule)}}
 </style>
 <div class="wrap">
 <header class="mast">
@@ -612,6 +630,15 @@ body:not(.show-uncertain) .ft-item.uncertain>.ft-line{display:none}
 </div>
 
 <div class="scrim" id="scrim" hidden></div>
+<div class="lb" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
+  <button class="lb-close" type="button" id="lb-close" aria-label="Luk billedvisning">✕</button>
+  <div class="lb-stage" id="lb-stage">
+    <div class="lb-tools"><button type="button" data-lb="in" aria-label="Zoom ind">+</button><button type="button" data-lb="out" aria-label="Zoom ud">−</button><button type="button" data-lb="fit">Tilpas</button><button type="button" data-lb="full">100 %</button></div>
+    <img id="lb-img" alt="">
+    <div class="lb-hint">Rul eller knib for at zoome · træk for at flytte · dobbeltklik for 100 %</div>
+  </div>
+  <div class="lb-info" id="lb-info"></div>
+</div>
 <aside class="drawer" id="drawer" hidden aria-labelledby="d-name" role="dialog" aria-modal="true">
   <div class="drawer-head">
     <button type="button" class="icon-btn" id="d-back" hidden>← Tilbage</button>
@@ -1416,6 +1443,94 @@ function renderKilder(){
   document.getElementById('links').innerHTML=DATA.links.map(([t,u])=>`<li>${u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>':esc(t)+' <span class="muted">· direkte link mangler</span>'}</li>`).join('');
 }
 
+// ---------- stor billedvisning ----------
+// Opens any scan/photo full-screen with zoom/pan, its caption, credit and links back to people, claims and the original.
+const LB=(()=>{
+  const box=document.getElementById('lightbox'), stage=document.getElementById('lb-stage'), img=document.getElementById('lb-img'), info=document.getElementById('lb-info');
+  const base=f=>String(f||'').split('/').pop();
+  let s=1, x=0, y=0, fitS=1, lastFocus=null, pushed=false;
+  const apply=()=>{img.style.transform=`translate(${x}px,${y}px) scale(${s})`;};
+  function fit(){
+    const W=stage.clientWidth, H=stage.clientHeight, w=img.naturalWidth||1, h=img.naturalHeight||1;
+    fitS=Math.min(W/w,H/h,1)*0.97||1; s=fitS; x=(W-w*s)/2; y=(H-h*s)/2; apply();
+  }
+  function zoomAt(f,cx,cy){
+    const ns=Math.max(fitS*0.5,Math.min(8,s*f)); x=cx-(cx-x)*ns/s; y=cy-(cy-y)*ns/s; s=ns; apply();
+  }
+  const centre=()=>[stage.clientWidth/2,stage.clientHeight/2];
+  function find(key){
+    key=String(key||''); const k=base(key);
+    const rec=(DATA.media_details||[]).find(r=>r.id===key)||(DATA.media_details||[]).find(r=>base(r.meta?.file)===k);
+    const ph=(DATA.photos||[]).find(p=>String(p.id)===key)||(DATA.photos||[]).find(p=>base(p.file)===k)||(rec&&(DATA.photos||[]).find(p=>base(p.file)===base(rec.meta?.file)));
+    return (rec||ph)?{rec,ph}:null;
+  }
+  function open(key,push=true){
+    const hit=find(key); if(!hit) return false;
+    const {rec,ph}=hit, m=Object.assign({},ph?.meta||{},rec?.meta||{});
+    const file=base(m.file||ph?.file), id=String(rec?.id||ph?.id||key);
+    const title=rec?.title||ph?.title||m.title||file;
+    const caption=ph?.caption_html||esc(ph?.caption||m.caption||'');
+    const credit=ph?.credit||m.credit||'';
+    const people=[...new Set([...(m.person_ids||[]),...(ph?.person_ids||[])].map(String))].filter(p=>byId[p]);
+    const claims=[...new Set([...(m.claim_ids||[]),...(ph?.claim_ids||[])].map(String))].map(c=>RESEARCH.claims.find(r=>r.id===c)).filter(Boolean);
+    const orig=String(m.original_url||'');
+    info.innerHTML='<span class="eyebrow">'+esc(evidenceLabel(m.evidence_role||ph?.evidence_role))+'</span><h2 id="lb-title">'+esc(title)+'</h2>'+
+      (caption?'<p>'+caption+'</p>':'')+(credit?'<p class="muted">'+esc(credit)+'</p>':'')+
+      '<div class="lb-links"><a href="media/'+esc(file)+'" target="_blank" rel="noopener">Åbn billedfilen i fuld størrelse ↗</a>'+
+      (/^https:\/\//.test(orig)?'<a href="'+esc(orig)+'" target="_blank" rel="noopener">Se originalen hos arkivet ↗</a>':'')+'</div>'+
+      '<dl>'+(people.length?'<dt>Personer</dt>'+people.map(p=>'<dd><a href="?person='+encodeURIComponent(p)+'" data-lb-person="'+esc(p)+'">'+esc(byId[p].name||p)+'</a></dd>').join(''):'')+
+      (claims.length?'<dt>Forskningsspor</dt>'+claims.map(c=>'<dd><a href="?claim='+encodeURIComponent(c.id)+'">'+esc(c.title)+'</a></dd>').join(''):'')+
+      (m.accessed?'<dt>Hentet</dt><dd>'+esc(m.accessed)+'</dd>':'')+'</dl>'+
+      (rec?.body_html&&!ph?.caption?'<div class="md">'+rec.body_html+'</div>':'');
+    info.querySelectorAll('[data-lb-person]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();pushed=false;close();openPerson(a.dataset.lbPerson);}));
+    img.alt=title; img.style.transform=''; img.onload=fit; img.src='media/'+file;
+    if(!box.hidden&&img.complete) fit();
+    lastFocus=document.activeElement; box.hidden=false; document.body.style.overflow='hidden';
+    document.getElementById('lb-close').focus();
+    const u=new URL(location.href); u.searchParams.set('media',id);
+    if(push&&u.href!==location.href){history.pushState({lb:id},'',u); pushed=true;} else if(!push) history.replaceState(history.state,'',u);
+    return true;
+  }
+  function close(fromPop=false){
+    if(box.hidden) return; box.hidden=true; img.removeAttribute('src'); document.body.style.overflow='';
+    if(!fromPop){ if(pushed){pushed=false;history.back();} else {const u=new URL(location.href); u.searchParams.delete('media'); history.replaceState(null,'',u);} }
+    lastFocus?.focus?.();
+  }
+  addEventListener('popstate',()=>{ const id=new URL(location.href).searchParams.get('media'); if(id) open(id,false); else {pushed=false; close(true);} });
+  document.getElementById('lb-close').addEventListener('click',()=>close());
+  box.querySelectorAll('[data-lb]').forEach(b=>b.addEventListener('click',()=>{const [cx,cy]=centre(),a=b.dataset.lb;
+    if(a==='in') zoomAt(1.5,cx,cy); else if(a==='out') zoomAt(1/1.5,cx,cy); else if(a==='fit') fit(); else zoomAt(1/s,cx,cy);}));
+  stage.addEventListener('wheel',e=>{e.preventDefault();const r=stage.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top);},{passive:false});
+  stage.addEventListener('dblclick',e=>{const r=stage.getBoundingClientRect(); if(s<0.99) zoomAt(1/s,e.clientX-r.left,e.clientY-r.top); else fit();});
+  const pts=new Map(); let pinch=0;
+  stage.addEventListener('pointerdown',e=>{ if(e.target.closest('button')) return; stage.setPointerCapture(e.pointerId); pts.set(e.pointerId,[e.clientX,e.clientY]); stage.classList.add('dragging');
+    if(pts.size===2){const [a,b]=[...pts.values()]; pinch=Math.hypot(a[0]-b[0],a[1]-b[1]);} });
+  stage.addEventListener('pointermove',e=>{ if(!pts.has(e.pointerId)) return; const prev=pts.get(e.pointerId); pts.set(e.pointerId,[e.clientX,e.clientY]);
+    if(pts.size===1){x+=e.clientX-prev[0]; y+=e.clientY-prev[1]; apply();}
+    else if(pts.size===2){const [a,b]=[...pts.values()], d=Math.hypot(a[0]-b[0],a[1]-b[1]), r=stage.getBoundingClientRect(); if(pinch) zoomAt(d/pinch,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top); pinch=d;} });
+  const up=e=>{pts.delete(e.pointerId); pinch=0; if(!pts.size) stage.classList.remove('dragging');};
+  stage.addEventListener('pointerup',up); stage.addEventListener('pointercancel',up);
+  addEventListener('resize',()=>{if(!box.hidden) fit();});
+  // Escape/keys: capture phase so the person drawer underneath doesn't also close.
+  addEventListener('keydown',e=>{ if(box.hidden) return;
+    if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();close();}
+    else if(e.key==='+'||e.key==='='){const [cx,cy]=centre();zoomAt(1.5,cx,cy);}
+    else if(e.key==='-'){const [cx,cy]=centre();zoomAt(1/1.5,cx,cy);}
+    else if(e.key==='Tab'){const f=[...box.querySelectorAll('button,a[href]')].filter(n=>n.getClientRects().length); if(!f.length) return; const first=f[0], last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();} else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();} e.stopImmediatePropagation();}
+  },true);
+  // Any thumbnail link to a published image or a ?media= link opens here instead of a raw file/new page.
+  document.addEventListener('click',e=>{
+    if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return;
+    const a=e.target.closest('a[href]'); if(!a||box.contains(a)) return;
+    const href=a.getAttribute('href')||''; let key=null;
+    if(/^media\/[^/]+\.(jpe?g|png|gif|webp)$/i.test(href)&&a.querySelector('img')) key=base(href);
+    else if(/^\?media=/.test(href)) key=new URLSearchParams(href.slice(1)).get('media');
+    if(key&&open(key)) e.preventDefault();
+  });
+  return {open,close};
+})();
+
 const RENDER={oversigt:()=>{renderOversigt();renderPed(1);}, forskning:renderForskning, personer:renderPersoner, kort:renderKort, tal:renderTal, kilder:renderKilder};
 let start=location.hash.slice(1), showTree=start==='stamtrae';
 if(!VIEWS.includes(start)) start='oversigt';
@@ -1426,7 +1541,7 @@ const initialClaim=routeParams.get('claim'), initialPlace=routeParams.get('place
 if(initialClaim){go('forskning');requestAnimationFrame(()=>{const card=document.getElementById('claim-'+initialClaim);if(card){card.querySelector('details')?.setAttribute('open','');card.scrollIntoView({block:'start'});}});}
 if(initialPlace){go('kort');requestAnimationFrame(()=>window.__showPlaceRecord?.(initialPlace));}
 if(initialSource){go('kilder');requestAnimationFrame(()=>window.__showSourceRecord?.(initialSource));}
-if(initialMedia){go('kilder');requestAnimationFrame(()=>window.__showMediaRecord?.(initialMedia));}
+if(initialMedia && !LB.open(initialMedia,false)){go('kilder');requestAnimationFrame(()=>window.__showMediaRecord?.(initialMedia));}
 const initialPerson=new URL(location.href).searchParams.get('person');
 if(initialPerson && byId[initialPerson]) requestAnimationFrame(()=>openPerson(initialPerson,false));
 if(showTree) requestAnimationFrame(()=>document.getElementById('stamtrae')?.scrollIntoView({block:'start'}));
