@@ -3,7 +3,7 @@ id: "lorenz-christian-adam"
 schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "Christian Adam von Kleist: dåben i Vor Frelsers omkring 1705"
-status: "needs"
+status: "partial"
 person_ids:
   - "p868"
 ---
@@ -85,3 +85,9 @@ Sources:
 ## Link correction — 18 November 2026
 
 The former v-kleist.com PDF URL returned HTTP 404 in the repository link audit. The Harbou 1897 work is also available as the catalogued digital copy at [Danskernes Historie Online](https://slaegtsbibliotek.dk/2023/938476.pdf). This replacement is a digitised edition, not a newly inspected primary source; all historical interpretations and validation levels remain unchanged.
+
+## Note: Dåben er fundet i klokkerens kirkebog
+
+Vor Frelsers, klokkerens enesteministerialbog (enhed Fødte og viede 1704–1813), 1705 nr. 114: «d. 3 dito [oktober]. Leüt: Carl [eller Curt; læsning usikker] Ulrich von Kleistetz Barn Christian Adam.» Obristens frue Mülis bar barnet; frøken Ana Hedevig Kleist holdt huen; faddere major Gabron, oberstløjtnant Gromkou og kaptajn Drachenfels. Indførslen bekræfter navnet Christian Adam (ikke Adrian), faderen løjtnant (Carl/Curt) Ulrich von Kleist og dåben 3. oktober 1705, den dato som det ældre DBL har. Fødselsdatoen 1. oktober står ikke i indførslen. Præstens parallelle bog for oktober 1705 blev gennemset uden at denne dåb blev fundet. Se [scanningsudsnittet](../../images/vorfrelsers-1705-christian-adam-von-kleist-daab.jpg).
+
+*Provenance: Arkivalieronline, læst i originalscanning 18.12.2026; udsnit vist som medie. · imported_on: 2026-12-18*
