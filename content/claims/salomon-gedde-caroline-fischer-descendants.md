@@ -83,3 +83,13 @@ Rigsarkivets vejledning viser en konkret primærkildevej: Register over døde i 
 ## Udnævnt til generalmajor efter sin død (tilføjet 10.12.2026)
 
 Liebe og Borgstrøms artilleriofficer-biografier, opslaget "Gedde, Salomon" (trykt s. 309; OCR "Salonion"), oplyser: født 10. februar 1748 i København, død 25. januar 1809. Han var søn af generalmajor Samuel Christoph Gedde og Marie Elisabeth Puychernault de la Ramière og blev gift i 1784 med Catharina Elisabeth Quist. Han var kommandant i Frederiksstad fæstning fra 15. maj 1805 til sin død. Den 28. januar 1809, tre dage efter dødsfaldet, blev han udnævnt til generalmajor, "idet man på dette tidspunkt ikke var vidende om Geddes død". Kilde: `faste-artilleriofficerer-liebe-borgstrom`. Status: `delvist dokumenteret`; ingen kirkebog set.
+
+## DBL bind V, s. 585–586 (tilføjet 19.12.2026)
+
+P. C. Bangs artikel i *Dansk biografisk Lexikon* (1. udg., bd. V, s. 585–586; [Runeberg, s. 585](https://runeberg.org/dbl/5/0587.html)) giver Salomons artillerikarriere og navngiver Catharina Elisabeth Qvists forældre. Kirkebøgerne er ikke set. Dødsdagen stemmer ikke med Liebe og Borgstrøm.
+
+**Karriere ifølge DBL:** værkbase réformé 1758, virkelig 1759, underkonduktør 1760. Han blev ikke optaget i Ingeniørkorpset ved oprettelsen 1763. Ved Artillerikorpsets oprettelse 1764 blev han sekondløjtnant med tidligere anciennitet, premierløjtnant 1765, kaptajn og kompagnichef 1773, karakteriseret major 1788, virkelig major 1790, oberstløjtnant 1795, detachementskommandør for artilleriet i Holsten 1796 og kommandør for Artillerikorpset 1802. I 1805 gik han efter ansøgning fra artilleriet og blev kommandant i Frederiksstad.
+
+**Dødsdato, modstrid:** DBL: død 20. januar 1809, en uge før han på kongens fødselsdag skulle udnævnes til generalmajor af infanteriet. Liebe og Borgstrøm: død 25. januar 1809 og udnævnt 28. januar, tre dage efter, fordi dødsfaldet ikke var kendt. Begge kilder lægger udnævnelsen den 28. januar 1809. Personkortets felt `died` er uændret `1809-01-25`.
+
+**Hustruens forældre, sekundært:** DBL: gift 1784 med Catharina Elisabeth Qvist, døbt i København 8. april 1752, død 13. oktober 1832, datter af Peter Jacobsen Qvist og Inger født Ivers. DBL henviser til Ankers *Biografiske data om norske generalspersoner*. Dåb og forældre er ikke set i kirkebogen. Ingen nye personkanter er oprettet.
