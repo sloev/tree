@@ -32,3 +32,8 @@ Lovisa (Louise) Larsson (`p17`) is already a canonical ancestor of Evald through
 Niels Jørgensen (`p32`) married Johanne Sophie Hansdatter (`p33`) in Vor Frue, Copenhagen, on 7 July 1854. His birthplace is transcribed as “Hove/Høje sogn, Svendborg amt”; the parish is not identified. Preserve both readings until the original marriage entry is re-examined.
 
 *Provenance: Tidligere Evald-dossier, fuldt indarbejdet 16.11.2026 · imported_on: 2026-11-16*
+
+## Familiens slægtsbog (december 2026)
+
+Evald Gaardsted-Jørgensens slægtsbog (personblad s. 8 og levnedsløb s. 93–96) kalder faderen Jöns Larsson (f. 25.5.1836) og moderen Anna Maria Jönsdotter (f. 20.3.1836) og giver Lovisas fødested som Slimminge i Skåne. Ifølge bogen arbejdede Jöns Larsson i mange år på herregården Skönabäck i Slimminge sogn, Anna Maria kom til Slimminge fra Sjörup i 1860, og de blev gift 30.12.1860. Familien flyttede i 1871 til Gödelöv, hvor Anna Maria døde; tidspunktet kendte Evald ikke. Lovisa kom derefter til en moster i Malmö. Et brev fra faderen 8.12.1885 er bevaret ([udsnit](../../images/evald-slaegtsbog-s72-73-lovisa-larsson-brev-1885.jpg)). Fornavnet Jöns står mod dødsindførslens Niels Larsen (p34); konflikten er ikke afgjort, og moderen er ikke ført ind. Næste skridt: Slimminge husforhør og vielse 1860 samt Gödelöv død efter 1871.
+
