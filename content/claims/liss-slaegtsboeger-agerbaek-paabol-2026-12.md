@@ -5,7 +5,7 @@ branch: "Jørgensen (Liss Pedersens aner)"
 title: "To slægtsbøger i familieeje fører Liss Pedersens fars og mors linjer tre led længere tilbage"
 status: "partial"
 validation: "sekundære slægtsbøger, læst på fotos; de citerede kirkebøger og protokoller er ikke selv set"
-person_ids: ["a80", "a81", "a160", "a161", "a162", "a163", "a320", "a321", "a322", "a323", "a324", "a325", "a326", "a327", "p40", "p41", "p20", "p21", "p10", "p11", "p22", "p23", "a44", "a45", "a90", "a91", "a180", "a181", "a182", "a183", "a642", "a643", "a644", "a645", "a646", "a648", "a649", "a650", "a651", "a652", "a654", "a1296", "a1298", "a1299", "a1300", "a1302", "a1303", "a2592", "a2598", "a2604", "a5184"]
+person_ids: ["a80", "a81", "a160", "a161", "a162", "a163", "a320", "a321", "a322", "a323", "a324", "a325", "a326", "a327", "p40", "p41", "p20", "p21", "p10", "p11", "p22", "p23", "a44", "a45", "a90", "a91", "a180", "a181", "a182", "a183", "a364", "a728", "a1456", "a2912", "a642", "a643", "a644", "a645", "a646", "a648", "a649", "a650", "a651", "a652", "a654", "a1296", "a1298", "a1299", "a1300", "a1302", "a1303", "a2592", "a2598", "a2604", "a5184"]
 source_ids: ["slaegtsbog-peder-jensen-agerbaek-1975","slaegtsbog-christen-andersen-kirsten-christensdatter-paabol","skoede-nr-starup-1892-jens-pedersen-niels-pedersen"]
 ---
 
@@ -84,3 +84,10 @@ Originalindførslerne i kirkebøgerne for Vejrup, Darum, Hunderup, Føvling, Aas
 ## Next
 
 Kontrollér først de led, der bærer træet: Peder Jensens dåb i Vejrup 1802 og vielse i Faaborg 1830, Zindet Maries dåb i Faaborg 1808, Christen Pallesens og Kirsten Marie Jensdatters vielse samt Christen Andersens dåbsdato i Hoven 1819.
+
+## Gennemgang side for side (december 2026)
+
+Påbøl-bogens fotograferede sider dækker også ældre aner, som ikke kan sættes ind, fordi mellemleddene står på sider, der ikke er fotograferet: ane 72 Eske Nielsen i Påbøl (f. ca. 1590; retssag i Viborg landstings dombog 1624 s. 681–683), ane 74–75 Oluf og Kirsten i Påbøl (levede o. 1650; Kirsten Olufskone blev ifølge Viborg landstings dombog 1653 s. 74–75 udlagt for trolddom af en dømt mand, men landstinget kendte hans bekendelse magtesløs), ane 88–89 Niels Pedersen (ca. 1630–1699, fæster af Hvolmose i Hoven sogn 1688) og Bodil Nielsdatter (ca. 1640–1698) og ane 114 Mads Jessen (ca. 1590–ca. 1659), delefoged i Slavs herred på krongården Almstok i Vorbasse sogn. [Side med ane 88, 89 og 96](../../images/paabol-slaegtsbog-s-ane-88-89-96.jpg), [side om Mads Jessen](../../images/paabol-slaegtsbog-s114-mads-jessen.jpg). Videbæk-linjen kunne derimod føres op: ane 12, 24, 48 og 96 er nu a364, a728, a1456 og a2912 ud fra bogens slægtskabstavle ([tavlen](../../images/paabol-slaegtsbog-kierkegaard-tavle.jpg)).
+
+Agerbæk-bogens efterkommeroversigt gav søskende til Jens Pedersen (p40) og til Niels Pedersen (p20), som nu står i træet; børn født efter 1900 og nulevende er udeladt. Bogens VIII. barn og I.E er ikke fotograferet.
+
