@@ -3,7 +3,7 @@ id: "evald-rosmus-mette"
 schema: claim/v1
 branch: "Evald Gårdsted Jørgensen"
 title: "Rosmus: Mette Hallis eller Mette Helles?"
-status: "hypothesis"
+status: "partial"
 person_ids:
   - "p37"
   - "a75"
@@ -34,3 +34,8 @@ A separate research note raises **Mette Sørensdatter Helles** as an alternative
 
 *Provenance: Tidligere Evald-dossier, fuldt indarbejdet 16.11.2026 · imported_on: 2026-11-16*
 
+## Note: Originalerne giver Mette Pedersdatter, datter af Peder Hallis
+
+Begge kildeankre er nu læst i originalscanningen af Rosmus ministerialbog 1789–1816. Vielsen 6. juli 1811 i Rosmus Kirke: ungkarl Jens Hansen af Attrup og pige Mette Pedersdatter, «Lægdsmand Peder Hallises Datter af Attrup» ([udsnit](../../images/rosmus-1811-jens-hansen-mette-pedersdatter-vielse.jpg)). Dåben 1812: 16. februar blev gårdmand Jens Hansens kone i Attrup, Mette Pedersdatter Hallis, forløst med en datter, hjemmedøbt 17. februar Ane Sophie ([udsnit](../../images/rosmus-1812-ane-sophie-jensdatter-daab.jpg)). Begge indførsler giver patronymet Pedersdatter og faderen Peder Hallis; ingen af dem nævner en Søren. Mette Sørensdatter Helles er altså ikke Ane Sophies mor efter disse kilder. Faderen kaldes *lægdsmand*, ikke gårdmand. Folketællinger og skifter er ikke gennemgået her.
+
+*Provenance: Arkivalieronline, læst i originalscanning 22.12.2026; udsnit vist som medie. · imported_on: 2026-12-22*
