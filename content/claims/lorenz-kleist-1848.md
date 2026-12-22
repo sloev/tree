@@ -3,7 +3,7 @@ id: "lorenz-kleist-1848"
 schema: claim/v1
 branch: "Lorenz Frederiksen"
 title: "Frederik Christian III.727: identitet, fødselsdato og begravelse"
-status: "hypothesis"
+status: "partial"
 person_ids:
   - "p868"
 ---
@@ -31,3 +31,9 @@ Hirsch' officerskartotek, bind 6-2, ark 14–15, er læst i skanningen ([udsnit]
 Det er en uafhængig bekræftelse af Harbous 8. januar. Den giver desuden en konkret dåbsdato, så Selmers "3. januar" er i strid med både fødsel og dåb. Navnet på kortet er Frederik Christian, ikke "Christian Frederik Vilhelm". Dødsdatoen 21.5.1848 er den samme som Harbous.
 
 **Næste skridt:** slå dåben 19. januar 1775 op i Kolding Sankt Nikolaj (C 469-3 og C 469-7). Kirkebogen er stadig ikke set, så status ændres ikke.
+
+## Note: Begravelsen 1848 er fundet i Garnisons kirkebog
+
+Garnisons sogn, kontraministerialbog, Døde mænd 1841–1850, 1848 nr. 91: Frederik Christian von Kleist, ugift, afskediget oberstløjtnant, Frederiks Hospital, død 21. maj 1848 af alderdomssvaghed, begravet 26. maj, 72 år. Datoen 21. maj og graden stemmer med Selmer og Harbou. Kirkebogen bruger navnet Frederik Christian, ikke «Christian Frederik Vilhelm». Alderen 72 svarer til fødsel 1775–76 (en januar 1775-fødsel ville give 73), så den strider ikke afgørende mod Kolding-dåben. Status ændres til «partial»: dåb og begravelse er nu læst i originalen; identiteten med «Christian Frederik Vilhelm» er stadig ikke belagt. Se [scanningsudsnittet](../../images/garnisons-1848-frederik-christian-von-kleist-begravelse.jpg).
+
+*Provenance: Arkivalieronline, læst i originalscanning 22.12.2026; udsnit vist som medie. · imported_on: 2026-12-22*

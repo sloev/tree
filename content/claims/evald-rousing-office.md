@@ -26,3 +26,8 @@ Original udnævnelses-/embedsoplysning og eventuelle militærruller fra ca. 1790
 
 Opsøg Djurs Nørre herreds sognefogedudnævnelse og militærruller; sammenhold dem med 1801-husstanden og senere kirkebøger.
 
+## Note: Sønnens begravelse 1886 kalder Rasmus Jensen Rousing sognefoged
+
+Fuglslev kontraministerialbog, Døde Mænd 1864–1891, 1886 nr. 4: Anders Rasmussen (Rousing), aftægtsmand i Gravlev, født i Gravlev, død 20. december og begravet 28. december 1886, 68 år, enkemand; «Faderen Gmd. og Sognefoged Rasmus Jensen Rousing s. St.» Det er et samtidigt kirkebogsbelæg for, at faderen var gårdmand og sognefoged, men ikke for udnævnelsesåret. Indførslen bekræfter også dødsåret **1886** for Anders Rousing (p38); 1885 i Evalds slægtsbog passer ikke med kirkebogen. I samme bog står 1885 nr. 3 en anden Anders Rasmussen, aftægtsmand, 84 år, død 17. oktober 1885, med faderen Rasmus Schjøtt [?]; det er en navnebror og kan være kilden til 1885-dateringen. Se [scanningsudsnittet](../../images/fuglslev-1886-anders-rasmussen-rousing-begravelse.jpg).
+
+*Provenance: Arkivalieronline, læst i originalscanning 22.12.2026; udsnit vist som medie. · imported_on: 2026-12-22*
