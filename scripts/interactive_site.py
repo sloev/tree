@@ -6,6 +6,7 @@ No tree.json or other editable JSON source is read or written.
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import urllib.parse
 import json
@@ -21,6 +22,7 @@ from markdown_render import MarkdownRenderer
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "site" / "template.html"
 DOCS = ROOT / "docs"
+SITE_URL = "https://sloev.github.io/tree/"  # absolute addresses for link previews
 
 
 def records(folder: str, schema: str):
@@ -30,6 +32,41 @@ def records(folder: str, schema: str):
 def site_slug(value: str) -> str:
     value = str(value).lower().replace("æ", "ae").replace("ø", "oe").replace("å", "aa")
     return re.sub(r"[^a-z0-9]+", "-", value).strip("-") or "item"
+
+
+def plain(value, limit=200) -> str:
+    """One line of plain text from Markdown or HTML, for link previews."""
+    text = re.sub(r"<[^>]+>", " ", str(value or ""))
+    text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", html.unescape(text))
+    text = re.sub(r"\s+", " ", re.sub(r"[*`#|]+", "", text)).strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:–-") + "…"
+
+
+def assign_news_ids(items):
+    """Give every bulletin an address that survives re-described titles and rebuilds."""
+    used = set()
+    for item in reversed(items):  # stored newest first; count duplicates from the oldest
+        seed = str(item.get("commit") or "") or hashlib.sha1(
+            json.dumps([item.get("created_at"), item.get("paths")], default=str).encode("utf-8")).hexdigest()
+        base = site_slug(f"{item.get('date') or 'nyhed'}-{seed[:8]}")
+        news_id, n = base, 2
+        while news_id in used:
+            news_id, n = f"{base}-{n}", n + 1
+        used.add(news_id)
+        item["news_id"] = news_id
+
+
+def news_top(news_id, title, time_html):
+    """Date row with the share button; title is already escaped."""
+    attr = title.replace('"', "&quot;")
+    return (f'<div class="bulletin-top">{time_html}<button type="button" class="share-btn" data-share="news/{news_id}.html" '
+            f'data-share-title="{attr}" aria-label="Del link: {attr}">Del link</button></div>')
+
+
+def news_heading(news_id, title):
+    return f'<h3><a class="title-link" href="news/{news_id}.html" data-news="{news_id}">{title}</a></h3>'
 
 
 def js(value) -> str:
@@ -126,7 +163,7 @@ def build():
         person.update({
             "name": "Privat person" if hidden else str(meta.get("name") or meta["id"]),
             "private": hidden,
-            "permalink": "?person=" + str(meta["id"]),
+            "share": None if hidden else "people/" + site_slug(meta["id"]) + ".html",
             "born": None if hidden else meta.get("born"),
             "bplace": None if hidden else meta.get("bplace"),
             "died": None if hidden else meta.get("died"),
@@ -160,7 +197,7 @@ def build():
             places[name] = coords
             place_slug = site_slug(meta["id"])
             place_urls[name] = "?place=" + str(meta["id"]) + "#kort"
-        place_details.append({"id": str(meta["id"]), "name": name, "data": coords, "body_html": md.block(place_body), "meta": meta})
+        place_details.append({"id": str(meta["id"]), "name": name, "share": "places/" + site_slug(meta["id"]) + ".html", "data": coords, "body_html": md.block(place_body), "meta": meta})
 
     photos = []
     imgs = []
@@ -195,6 +232,7 @@ def build():
         extra = research_extra["claims"].get(str(meta["id"]), {})
         claims.append({
             "id": str(meta["id"]),
+            "share": "research/" + site_slug(meta["id"]) + ".html",
             "branch": meta.get("branch") or "",
             "title": meta.get("title") or str(meta["id"]),
             "status": meta.get("status") or "needs",
@@ -276,8 +314,8 @@ def build():
     # different image files (including the Sofus gravestone under Evald).
     imgs = ["media/" + Path(item["file"]).name for item in photos]
 
-    source_details = [{"id": str(meta["id"]), "title": str(meta.get("label") or meta.get("title") or meta["id"]), "meta": meta, "body_html": md.block(body)} for meta, body, _path in source_records]
-    media_details = [{"id": str(meta["id"]), "title": str(meta.get("title") or meta["id"]), "meta": meta, "body_html": md.block(body)} for meta, body, _path in media_records]
+    source_details = [{"id": str(meta["id"]), "share": "sources/" + site_slug(meta["id"]) + ".html", "title": str(meta.get("label") or meta.get("title") or meta["id"]), "meta": meta, "body_html": md.block(body)} for meta, body, _path in source_records]
+    media_details = [{"id": str(meta["id"]), "share": "media/" + site_slug(meta["id"]) + ".html", "title": str(meta.get("title") or meta["id"]), "meta": meta, "body_html": md.block(body)} for meta, body, _path in media_records]
     data = {
         "people": people,
         "place_details": place_details,
@@ -295,7 +333,9 @@ def build():
     }
     research = {"claims": claims}
 
-    bulletins = activity.get("bulletins") or []
+    bulletins = [x for x in activity.get("bulletins") or [] if isinstance(x, dict)]
+    assign_news_ids(bulletins)
+    news_records = []  # (meta, body, path) like the other records, for the share pages
     def bulletin_timestamp(item):
         value = item.get("created_at") or item.get("date") or ""
         try:
@@ -336,8 +376,12 @@ def build():
                    "place": "?place={}", "media": "?media={}"}
     link_names = {"person": "Person", "claim": "Forskningsspor", "source": "Kilde", "place": "Sted", "external": "Original"}
 
+    def chip_label(text):
+        # Keep "(1854–1932)" together when a long name wraps.
+        return re.sub(r"(\([^()]{1,24}\))$", r'<span class="nowrap">\1</span>', html.escape(str(text or "")))
+
     bulletin_html = ""
-    for item in sorted((x for x in bulletins if isinstance(x, dict)), key=bulletin_timestamp, reverse=True):
+    for item in sorted(bulletins, key=bulletin_timestamp, reverse=True):
         date = html.escape(str(item.get("date") or ""))
         label = html.escape(str(item.get("date_label") or date))
         kind = html.escape(str(item.get("label") or "Opdatering"))
@@ -365,13 +409,18 @@ def build():
             else:
                 continue
             chips += (f'<a class="bulletin-link bl-{kind_key}" href="{html.escape(href_raw, quote=True)}"{extra}>'
-                      f'<span>{link_names[kind_key]}</span> {html.escape(str(link.get("label") or ""))}</a>')
+                      f'<span class="kind">{link_names[kind_key]}</span> {chip_label(link.get("label"))}</a>')
         if item.get("more"):
             chips += f'<span class="bulletin-link muted">+ {int(item["more"])} flere</span>'
+        news_id = item["news_id"]
+        body_html = bulletin_body(item.get("body"))
+        news_records.append(({"id": news_id, "title": item.get("title") or "Opdatering om slægtsforskningen",
+                              "text": body_html, "image": next((str(i.get("src")) for i in item.get("images") or []), "")}, "", Path(news_id)))
+        time_html = f'<time datetime="{date}">{label}</time>'
         bulletin_html += (
-            f'<article class="bulletin-item auto-bulletin" data-created-at="{created_at}">'
-            f'<time datetime="{date}">{label}</time><span class="conf probable">{kind}</span>'
-            f'<h3>{title}</h3>{bulletin_body(item.get("body"))}'
+            f'<article class="bulletin-item auto-bulletin" data-news-id="{news_id}" data-created-at="{created_at}">'
+            f'{news_top(news_id, title, time_html)}<span class="conf probable">{kind}</span>'
+            f'{news_heading(news_id, title)}{body_html}'
             + (f'<div class="bulletin-thumbs">{images}</div>' if images else "")
             + (f'<div class="bulletin-links">{chips}</div>' if chips else "")
             + '</article>'
@@ -458,6 +507,16 @@ def build():
     stories_json = compile_stories(ROOT / "content" / "stories", people_by_id)
 
     template = TEMPLATE.read_text(encoding="utf-8")
+
+    # The hand-written bulletins in the template get addresses in the same way.
+    def static_bulletin(match):
+        time_html, day, kind, title, text = match.groups()
+        news_id = day + "-" + site_slug(html.unescape(title))[:60].strip("-")
+        news_records.append(({"id": news_id, "title": html.unescape(title), "text": text, "image": ""}, "", Path(news_id)))
+        return (f'<article class="bulletin-item" data-news-id="{news_id}">{news_top(news_id, title, time_html)}{kind}'
+                f'{news_heading(news_id, title)}{text}</article>')
+    template = re.sub(r'<article class="bulletin-item">(<time datetime="([\d-]+)">[^<]*</time>)(<span class="conf[^>]*>[^<]*</span>)<h3>(.*?)</h3>(.*?)</article>',
+                      static_bulletin, template, flags=re.S)
     replacements = {
         "__STORIES__": stories_json,
 
@@ -500,29 +559,67 @@ def build():
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst)
 
-    # Stable legacy paths are redirects, never a second rendering system.
-    def write_redirect(path: Path, title: str, target: str):
+    # Each record has a small page of its own: the address people share. It carries the
+    # preview (title, text, image) and sends the reader on to the interactive view.
+    def write_redirect(path: Path, title: str, target: str, description="", image="", canonical=""):
         path.parent.mkdir(parents=True, exist_ok=True)
         safe = html.escape(target, quote=True)
+        e = lambda v: html.escape(str(v), quote=True)
+        address = SITE_URL + (canonical or path.relative_to(DOCS).as_posix())
+        preview = (
+            '<meta property="og:type" content="article"><meta property="og:site_name" content="Slægten Gårdsted og Gedde">'
+            '<meta property="og:title" content="' + e(title) + '"><meta property="og:url" content="' + e(address) + '">'
+        )
+        if description:
+            preview += '<meta name="description" content="' + e(description) + '"><meta property="og:description" content="' + e(description) + '">'
+        if image:
+            preview += ('<meta property="og:image" content="' + e(SITE_URL + urllib.parse.quote(image)) + '">'
+                        '<meta name="twitter:card" content="summary_large_image">')
         page = (
             '<!doctype html><html lang="da"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<meta http-equiv="refresh" content="0;url=' + safe + '">'
-            '<link rel="canonical" href="' + safe + '"><title>' +
-            html.escape(title) + '</title></head><body><p>Åbner i den fælles slægtsvisning. '
+            '<link rel="canonical" href="' + e(address) + '"><title>' + html.escape(title) + '</title>' + preview +
+            '<noscript><meta http-equiv="refresh" content="0;url=' + safe + '"></noscript>'
+            '</head><body><p>Åbner i den fælles slægtsvisning. '
             '<a href="' + safe + '">Fortsæt</a>.</p><script>location.replace(' +
             js(target) + ')</script></body></html>'
         )
         path.write_text(page, encoding="utf-8")
 
+    person_view = {p["id"]: p for p in people}
+    def photo_for(key, rid):
+        return next(("media/" + Path(p["file"]).name for p in photos if rid in p[key]), "")
+
+    def person_preview(meta):
+        p = person_view[meta["id"]]
+        if p["private"] or p["living"]:
+            return "", ""
+        year = lambda v: (re.search(r"\d{4}", str(v or "")) or [""])[0]
+        life = [("Født " + year(p["born"]) if year(p["born"]) else "") + (f" i {p['bplace']}" if year(p["born"]) and p["bplace"] else ""),
+                ("Død " + year(p["died"]) if year(p["died"]) else "") + (f" i {p['dplace']}" if year(p["died"]) and p["dplace"] else ""),
+                ", ".join(map(str, p["occ"][:3]))]
+        return plain(". ".join(x for x in life if x)), photo_for("person_ids", str(meta["id"]))
+
+    claims_by_id = {c["id"]: c for c in claims}
+    previews = {
+        "person": person_preview,
+        "claim": lambda m: (plain(claims_by_id[str(m["id"])]["claim_html"]), photo_for("claim_ids", str(m["id"]))),
+        "place": lambda m: ("Fødsler, dødsfald og bopæle i " + str(m.get("name") or m["id"]), ""),
+        "source": lambda m: (plain(m.get("description")), photo_for("source_ids", str(m["id"]))),
+        "media": lambda m: (plain(m.get("caption")), "media/" + Path(str(m["file"])).name if m.get("file") else ""),
+        "news": lambda m: (plain(m["text"]), m["image"]),
+    }
+
     legacy = [
-        ("people", people_records, "person", lambda m: str(m.get("name") or m["id"])),
+        ("people", people_records, "person", lambda m: person_view[m["id"]]["name"]),
         ("places", place_records, "place", lambda m: str(m.get("name") or m["id"])),
         ("research", claims_records, "claim", lambda m: str(m.get("title") or m["id"])),
         ("sources", source_records, "source", lambda m: str(m.get("label") or m.get("title") or m["id"])),
         ("media", media_records, "media", lambda m: str(m.get("title") or m["id"])),
     ]
+    legacy.append(("news", news_records, "news", lambda m: str(m["title"])))
     index_targets = {
+        "news": "../#nyheder",
         "people": "../#personer", "places": "../#kort", "research": "../#forskning",
         "sources": "../#kilder", "media": "../#kilder",
     }
@@ -530,7 +627,7 @@ def build():
         out_dir = DOCS / folder
         out_dir.mkdir(parents=True, exist_ok=True)
         suffix = {"person":"", "place":"#kort", "claim":"#forskning",
-                  "source":"#kilder", "media":"#kilder"}[query]
+                  "source":"#kilder", "media":"#kilder", "news":"#nyhed"}[query]
         active_pages = {"index.html"}
         for meta, _body, source_path in items:
             rid = str(meta["id"])
@@ -538,10 +635,12 @@ def build():
             # Preserve both the record-ID URL and the historical filename URL.
             # Older generators sometimes used the Markdown filename as the slug.
             slugs = {site_slug(rid), site_slug(source_path.stem)}
+            description, image = previews[query](meta)
             for slug in slugs:
                 filename = slug + ".html"
                 active_pages.add(filename)
-                write_redirect(out_dir / filename, title_for(meta), target)
+                write_redirect(out_dir / filename, title_for(meta), target,
+                               description, image, folder + "/" + site_slug(rid) + ".html")
         # Retire orphaned pages left by the former static generator. Keep their
         # URLs alive, but send them to the corresponding shared register rather
         # than leaving a second design or broken links to the removed CSS.
