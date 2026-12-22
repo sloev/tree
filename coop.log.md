@@ -658,3 +658,9 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - `scripts/update_newsbulletin.py` now builds each story with `scripts/bulletin_describe.py`: the title and text come from the published news note (content/news) or the claim's own summary; people named (by id or unique full name), claims, sources and places become links; published scans tied to the update show as thumbnails. No story is written when nothing concrete can be described (no more "Redaktionel ændring i slægtshistorien").
 - `--rewrite-all` re-describes stored bulletins from their recorded paths. Run once: 160 rewritten, 5 generic ones with nothing to describe dropped, 192 kept.
 - Renderer (`scripts/interactive_site.py`, template CSS) shows the label, paragraphs, thumbnails and record links. Fixed a root-relative claim link in news-lango-family-photo note that failed check_local_links.
+
+## 2026-12-23 — Shareable links, pills and overflow on the public site
+- Every bulletin has a stable id (date + commit, or a hash of its recorded paths) and its own view, `?news=<id>`. `scripts/interactive_site.py` writes `docs/news/<id>.html`.
+- The small pages in `news/`, `people/`, `places/`, `research/`, `sources/` and `media/` now carry title, text and image for link previews and are the addresses the "Del link" buttons share. Private and living people get no description or image.
+- `site/template.html`: one router for `?news/claim/place/source`; person names, bulletin titles and forskningsspor titles are real links; back returns to the previous place; `#nyheder` and `#fortaellinger` work as addresses.
+- Pills use a fixed corner radius and labels wrap. Checked with a headless browser at 360 and 1280 px: no horizontal overflow in any tab.

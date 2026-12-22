@@ -72,7 +72,7 @@ button{font:inherit;color:inherit}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;color:var(--ink-2)}
 .legend span{display:inline-flex;align-items:center;gap:7px}
 .sw{width:11px;height:11px;border-radius:3px;display:inline-block;flex:none}
-.conf{font:500 .66rem/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;padding:3px 6px;border-radius:4px;border:1px solid var(--rule-2);color:var(--ink-2);white-space:nowrap}
+.conf{font:500 .66rem/1.35 var(--f-data);letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:4px;border:1px solid var(--rule-2);color:var(--ink-2);display:inline-block;max-width:100%;overflow-wrap:anywhere}
 .conf.probable,.conf.possible{border-style:dashed}
 
 /* lås */
@@ -272,7 +272,7 @@ tbody tr:hover td{background:var(--hover)}
 th,td{padding:10px 12px}
 .tbl-wrap{border-radius:10px}
 .filters{padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet);gap:9px 14px}
-.filters input,.filters select{padding:9px 11px;border-radius:7px;min-height:40px;background:var(--paper)}
+.filters input,.filters select{max-width:100%;min-width:0;padding:9px 11px;border-radius:7px;min-height:40px;background:var(--paper)}
 @media(max-width:560px){
   .wrap{padding-inline:16px}
   .tabs{margin-inline:-16px;padding-inline:16px}
@@ -352,7 +352,7 @@ body:not(.show-uncertain) .ft-item.uncertain>.ft-line{display:none}
   max-width:980px;
   width:100%;
 }
-#nyheder .bulletin-item{
+:is(#nyheder,#nyhed) .bulletin-item{
   display:flex;
   flex-direction:column;
   align-items:flex-start;
@@ -363,19 +363,19 @@ body:not(.show-uncertain) .ft-item.uncertain>.ft-line{display:none}
   border-radius:8px;
   background:var(--sheet);
 }
-#nyheder .bulletin-item time{
+:is(#nyheder,#nyhed) .bulletin-item time{
   display:inline-block;
   color:var(--muted);
   font:500 .76rem/1.4 var(--f-data);
   letter-spacing:.015em;
 }
-#nyheder .bulletin-item .conf{margin-top:0}
-#nyheder .bulletin-item h3{
+:is(#nyheder,#nyhed) .bulletin-item .conf{margin-top:0}
+:is(#nyheder,#nyhed) .bulletin-item h3{
   font-size:clamp(1.12rem,1.6vw,1.32rem);
   line-height:1.28;
   margin-top:1px;
 }
-#nyheder .bulletin-item p{
+:is(#nyheder,#nyhed) .bulletin-item p{
   max-width:76ch;
   line-height:1.62;
   color:var(--ink-2);
@@ -383,19 +383,33 @@ body:not(.show-uncertain) .ft-item.uncertain>.ft-line{display:none}
 @media(max-width:640px){
   #nyheder{gap:18px}
   #nyheder .bulletin-list{gap:12px}
-  #nyheder .bulletin-item{padding:14px 15px 16px;gap:8px}
-  #nyheder .bulletin-item p{line-height:1.55}
+  :is(#nyheder,#nyhed) .bulletin-item{padding:14px 15px 16px;gap:8px}
+  :is(#nyheder,#nyhed) .bulletin-item p{line-height:1.55}
 }
 
 /* Nyhedsbulletin: konkrete henvisninger og miniaturer af scanninger. */
-#nyheder .bulletin-item .bulletin-points{margin:0;padding-left:1.2em;color:var(--ink-2);line-height:1.55;max-width:76ch}
-#nyheder .bulletin-thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
-#nyheder .bulletin-thumb{display:block;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--paper)}
-#nyheder .bulletin-thumb img{display:block;height:96px;width:auto;max-width:180px;object-fit:cover}
-#nyheder .bulletin-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
-#nyheder .bulletin-link{display:inline-flex;gap:5px;align-items:baseline;padding:3px 9px;border:1px solid var(--rule);border-radius:999px;font-size:.82rem;line-height:1.35;color:var(--ink);text-decoration:none;background:var(--paper)}
-#nyheder a.bulletin-link:hover{border-color:var(--accent);color:var(--accent)}
-#nyheder .bulletin-link span{font:500 .66rem/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+:is(#nyheder,#nyhed) .bulletin-item .bulletin-points{margin:0;padding-left:1.2em;color:var(--ink-2);line-height:1.55;max-width:76ch}
+:is(#nyheder,#nyhed) .bulletin-thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+:is(#nyheder,#nyhed) .bulletin-thumb{display:block;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--paper)}
+:is(#nyheder,#nyhed) .bulletin-thumb img{display:block;height:96px;width:auto;max-width:180px;object-fit:cover}
+:is(#nyheder,#nyhed) .bulletin-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+:is(#nyheder,#nyhed) .bulletin-link{display:inline-block;max-width:100%;overflow-wrap:anywhere;padding:4px 12px;border:1px solid var(--rule);border-radius:14px;font-size:.82rem;line-height:1.35;color:var(--ink);text-decoration:none;background:var(--paper)}
+:is(#nyheder,#nyhed) a.bulletin-link:hover{border-color:var(--accent);color:var(--accent)}
+:is(#nyheder,#nyhed) .bulletin-link .kind{margin-right:3px;font:500 .66rem/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
+/* Delbare links */
+a.linkish{color:inherit;text-decoration:underline;text-decoration-color:var(--rule-2);text-underline-offset:3px}
+a.linkish:hover{text-decoration-color:var(--accent)}
+.title-link{color:inherit;text-decoration:none}
+.title-link:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.nowrap{white-space:nowrap}
+.share-btn{all:unset;box-sizing:border-box;cursor:pointer;align-self:flex-start;flex:none;padding:5px 11px;border:1px solid var(--rule-2);border-radius:14px;font:500 .8rem/1.3 var(--f-body);color:var(--ink-2)}
+.share-btn:hover{border-color:var(--accent);color:var(--accent)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bulletin-top{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%}
+.claim,#nyhed,#nyheder,#stamtrae,#fortaellinger{scroll-margin-top:70px}
+.claim.is-target{border-color:var(--accent)}
+#nyhed{display:flex;flex-direction:column;gap:16px;max-width:980px}
 
 /* Nyhedsbulletin: vis nyeste først og fold ældre indlæg sammen. */
 #nyheder .bulletin-more-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:2px}
@@ -517,6 +531,13 @@ body:not(.show-uncertain) .ft-item.uncertain>.ft-line{display:none}
 </section>
 
 <!-- ============ PERSONER ============ -->
+<section class="view" id="v-nyhed" hidden>
+  <div id="nyhed">
+    <div class="sec-head"><span class="eyebrow">Nyhedsbulletin</span><a class="linkish" href="#nyheder" data-anchor="nyheder">← Alle nyheder</a></div>
+    <div id="nyhed-item"></div>
+  </div>
+</section>
+
 <section class="view" id="v-forskning" hidden>
   <div class="sec-head">
     <span class="eyebrow">Åben forskning · foreløbige spor er også synlige</span>
@@ -798,7 +819,10 @@ function linkifyText(value){
   }
   return out+esc(raw.slice(cursor));
 }
-const personLink = (p,extra='') => `<span><button class="linkish" data-pid="${p.id}">${esc(p.name)}</button><span class="yrs">${esc(life(p))}</span>${extra}</span>`;
+// Real links, so that a long press or right click can copy them. Without a share page: the plain route.
+const personA = (p,txt) => `<a class="linkish" href="${esc(p.share||'?person='+encodeURIComponent(p.id))}" data-pid="${esc(p.id)}">${esc(txt||p.name)}</a>`;
+const shareBtn = (path,title) => path?`<button type="button" class="share-btn" data-share="${esc(path)}" data-share-title="${esc(title)}" aria-label="Del link: ${esc(title)}">Del link</button>`:'';
+const personLink = (p,extra='') => `<span>${personA(p)}<span class="yrs">${esc(life(p))}</span>${extra}</span>`;
 
 // ---------- personkort (skuffe) ----------
 const drawer=document.getElementById('drawer'), scrim=document.getElementById('scrim'), dBody=document.getElementById('d-body');
@@ -826,7 +850,7 @@ function openPerson(id, push=true){
   dBody.innerHTML = `<div style="display:flex;flex-direction:column;gap:6px">
      <span class="chip"><i class="sw" style="background:${lineVar(p.line)}"></i>${esc(LINES[p.line]||'')}</span>
      <h2 id="d-name" style="font-size:1.5rem">${esc(p.name)}</h2>
-     <a class="linkish" href="${esc(p.permalink)}">Åbn personens permanente visning ↗</a>
+     ${shareBtn(p.share,p.name)}
      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="ink2" style="font-size:.9rem">${esc(rel(p))}</span><span class="conf ${p.conf}">${confLabel[p.conf]||p.conf}</span></div></div>
    ${personPhotos.length?'<div class="person-evidence">'+personPhotos.map(ph=>{const i=DATA.photos.indexOf(ph);return i<0?'':`<figure><a href="${esc(photoSourceUrl(ph))}" target="_blank" rel="noopener"><img src="${IMGS[i]}" alt="${esc(ph.title)}"></a><figcaption><b>${esc(ph.title)}</b>${ph.caption_html||esc(ph.caption||'')}<span>${evidenceLabel(ph.evidence_role)}</span><span>${esc(ph.credit||'')}</span></figcaption></figure>`;}).join('')+'</div>':''}
    <dl>${lifeTxt?`<dt>Liv</dt><dd>${lifeTxt}</dd>`:''}
@@ -868,35 +892,114 @@ addEventListener('keydown',e=>{
     else if(!e.shiftKey&&(document.activeElement===last||!drawer.contains(document.activeElement))){ e.preventDefault(); first.focus(); }
   }
 });
+const plainClick = e => e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey;
 function wire(root){
-  root.querySelectorAll('[data-pid]').forEach(b=>b.addEventListener('click',()=>openPerson(b.dataset.pid)));
-  root.querySelectorAll('[data-claim-id]').forEach(b=>b.addEventListener('click',()=>{
-    const id=b.dataset.claimId; closeDrawer(); go('forskning');
-    requestAnimationFrame(()=>{const card=document.getElementById('claim-'+id);if(card){const details=card.querySelector('details');if(details)details.open=true;card.scrollIntoView({behavior:'smooth',block:'start'});}});
-  }));
+  root.querySelectorAll('[data-pid]').forEach(b=>b.addEventListener('click',e=>{ if(plainClick(e)){ e.preventDefault(); openPerson(b.dataset.pid); } }));
+  root.querySelectorAll('[data-claim-id]').forEach(b=>b.addEventListener('click',()=>openRoute('claim',b.dataset.claimId)));
 }
 
 // ---------- faner ----------
-const VIEWS=['oversigt','forskning','personer','kort','tal','kilder'];
+const VIEWS=['oversigt','nyhed','forskning','personer','kort','tal','kilder'];
 const drawn={};
-function go(v){ if(!VIEWS.includes(v)) v='oversigt';
+function go(v,keepRoute=false){ releaseHold(); if(!VIEWS.includes(v)) v='oversigt';
   VIEWS.forEach(k=>document.getElementById('v-'+k).hidden = k!==v);
-  document.querySelectorAll('.tabs a').forEach(a=>{ if(a.dataset.view===v) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('.tabs a').forEach(a=>{ if(a.dataset.view===v||(v==='nyhed'&&a.dataset.anchor==='nyheder')) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
   if(!drawn[v]){ drawn[v]=true; (RENDER[v]||(()=>{}))(); }
-  if(location.hash!=='#'+v) history.replaceState(null,'','#'+v);
+  const u=new URL(location.href); if(!keepRoute) ROUTES.forEach(k=>u.searchParams.delete(k)); u.hash=v;
+  if(u.href!==location.href) history.replaceState(history.state,'',u);
   try{ localStorage.setItem('view',v) }catch(e){}
 }
 document.querySelectorAll('.tabs a[data-view]').forEach(a=>a.addEventListener('click',e=>{
   e.preventDefault(); go(a.dataset.view); window.scrollTo({top:0,behavior:'smooth'});
 }));
-document.querySelector('.tabs a[data-anchor="stamtrae"]').addEventListener('click',e=>{
-  e.preventDefault(); go('oversigt'); history.replaceState(null,'','#stamtrae');
-  requestAnimationFrame(()=>document.getElementById('stamtrae')?.scrollIntoView({behavior:'smooth',block:'start'}));
+// Sections of the front page with their own address.
+const ANCHORS=['stamtrae','nyheder','fortaellinger'];
+function goAnchor(id,behavior='auto'){
+  go('oversigt'); history.replaceState(history.state,'','#'+id);
+  requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({behavior,block:'start'}));
+}
+document.querySelectorAll('a[data-anchor]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); goAnchor(a.dataset.anchor,'smooth'); }));
+function goHash(){ const h=location.hash.slice(1); if(ANCHORS.includes(h)) goAnchor(h); else go(h==='nyhed'?'oversigt':h); }
+
+// ---------- links til enkelte poster ----------
+// ?news=, ?claim=, ?place= and ?source= each address one record. Shared links are the
+// small pages in news/, people/, research/ … that carry a preview and lead here.
+// Images above the card load late and the browser jumps to the #hash after load:
+// keep the card in place until the reader takes over, at most three seconds.
+let releaseHold=()=>{};
+function holdAt(el){
+  releaseHold();
+  const put=()=>el.scrollIntoView({block:'start'}), seen=new ResizeObserver(put), stop=['wheel','touchstart','pointerdown','keydown'];
+  releaseHold=()=>{ seen.disconnect(); removeEventListener('load',late); stop.forEach(n=>removeEventListener(n,releaseHold)); clearTimeout(timer); releaseHold=()=>{}; };
+  const late=()=>requestAnimationFrame(put), timer=setTimeout(()=>releaseHold(),3000);
+  seen.observe(document.body); addEventListener('load',late); stop.forEach(n=>addEventListener(n,releaseHold,{passive:true}));
+  requestAnimationFrame(put);
+}
+const ROUTES=['news','claim','place','source'];
+const SHOW={
+  news(id){
+    const box=document.getElementById('nyhed-item'), item=[...document.querySelectorAll('#nyheder-list > .bulletin-item')].find(x=>x.dataset.newsId===id);
+    if(item){ const copy=item.cloneNode(true); copy.hidden=false; box.replaceChildren(copy); }
+    else box.innerHTML='<p class="muted">Nyheden findes ikke længere.</p>';
+    go('nyhed',true); window.scrollTo(0,0);
+  },
+  claim(id){
+    go('forskning',true);
+    const find=()=>document.getElementById('claim-'+id);
+    if(!find()&&RESEARCH.claims.some(c=>c.id===id)){ // hidden by the current search
+      ['research-q','research-status','research-branch'].forEach(f=>{document.getElementById(f).value='';});
+      document.getElementById('research-q').dispatchEvent(new Event('input'));
+    }
+    const card=find(); if(!card) return;
+    document.querySelectorAll('.claim.is-target').forEach(c=>c.classList.remove('is-target'));
+    card.classList.add('is-target'); card.querySelector('details')?.setAttribute('open','');
+    holdAt(card);
+  },
+  place(id){
+    go('kort',true);
+    requestAnimationFrame(()=>{ window.__showPlaceRecord?.(id); document.getElementById('pd-title')?.scrollIntoView({block:'center'}); });
+  },
+  source(id){ go('kilder',true); requestAnimationFrame(()=>window.__showSourceRecord?.(id)); }
+};
+const routeOf=()=>{ const q=new URL(location.href).searchParams, k=ROUTES.find(x=>q.get(x)); return k?[k,q.get(k)]:null; };
+function routeUrl(kind,id){ const u=new URL(location.href); ['person','media',...ROUTES].forEach(k=>u.searchParams.delete(k)); if(kind) u.searchParams.set(kind,id); return u; }
+let shownRoute='';
+function showRoute(){ const now=routeOf(); shownRoute=now?now.join(':'):''; if(now) SHOW[now[0]](now[1]); return !!now; }
+function openRoute(kind,id){
+  if(!drawer.hidden) closeDrawer(false);
+  history.replaceState(Object.assign({},history.state,{y:scrollY}),'');
+  history.pushState({},'',routeUrl(kind,id)); showRoute();
+}
+// Marks what is on screen in the address bar without adding a step to the history.
+function markRoute(kind,id){ const u=routeUrl(kind,id); if(kind) u.hash={place:'kort',source:'kilder'}[kind]; shownRoute=kind?kind+':'+id:''; history.replaceState(history.state,'',u); }
+addEventListener('popstate',e=>{
+  const now=routeOf(), key=now?now.join(':'):'';
+  if(now){ if(key!==shownRoute) showRoute(); }
+  else if(shownRoute){ shownRoute=''; goHash(); }
+  if(!now&&e.state?.y!=null){ const y=e.state.y; requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo(0,y))); }
 });
-addEventListener('hashchange',()=>{
-  const hash=location.hash.slice(1), anchor=hash==='stamtrae';
-  go(anchor?'oversigt':hash);
-  if(anchor) requestAnimationFrame(()=>document.getElementById('stamtrae')?.scrollIntoView({block:'start'}));
+addEventListener('hashchange',()=>{ if(!routeOf()) goHash(); });
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-news],a[data-claim],a[href^="?"]');
+  if(!a||e.defaultPrevented||!plainClick(e)||a.target==='_blank'||a.closest('#lightbox')) return;
+  const q=new URL(a.getAttribute('href'),location.href).searchParams, person=q.get('person');
+  const kind=a.dataset.news?'news':a.dataset.claim?'claim':ROUTES.find(k=>q.get(k)), id=a.dataset.news||a.dataset.claim||q.get(kind);
+  if(kind){ e.preventDefault(); openRoute(kind,id); }
+  else if(person&&byId[person]){ e.preventDefault(); openPerson(person); }
+});
+async function copyText(text){
+  try{ await navigator.clipboard.writeText(text); return true; }catch(_){}
+  const f=document.createElement('textarea'); f.value=text; f.style.cssText='position:fixed;opacity:0'; document.body.append(f); f.select();
+  let ok=false; try{ ok=document.execCommand('copy'); }catch(_){} f.remove(); return ok;
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-share]'); if(!b) return;
+  const url=new URL(b.dataset.share,location.origin+location.pathname).href;
+  if(navigator.share&&matchMedia('(pointer:coarse)').matches){
+    try{ await navigator.share({title:b.dataset.shareTitle,url}); return; }catch(err){ if(err.name==='AbortError') return; }
+  }
+  const ok=await copyText(url);
+  b.textContent=ok?'Link kopieret':url; setTimeout(()=>{b.textContent='Del link';},ok?2000:15000);
 });
 
 // ---------- fælles ----------
@@ -907,7 +1010,7 @@ wire(document);
 
 // ================= OVERSIGT =================
 function renderOversigt(){
-  const L = (id,txt)=>`<button class="linkish" data-pid="${id}">${esc(txt||clean(byId[id].name))}</button>`;
+  const L = (id,txt)=>personA(byId[id],txt||clean(byId[id].name));
     document.getElementById('stories').innerHTML = STORIES.map(([l,t,txt,who])=>`<article class="story" style="--c:${lineVar(l)}"><h3>${esc(t)}</h3><p>${txt}</p><div class="who">${who.map(id=>L(id)).join('')}</div></article>`).join('');
   wire(document.getElementById('stories'));
 
@@ -1041,7 +1144,7 @@ function renderForskning(){
       const claimPhotos=(DATA.photos||[]).filter(ph=>(ph.claim_ids||[]).includes(c.id));
       return `<article class="claim" id="claim-${c.id}">
       <div class="claim-foot"><span class="eyebrow">${esc(c.branch)}</span><span class="conf ${c.status==='needs'?'probable':'possible'}">${labels[c.status]||c.status}</span></div>
-      <h3>${esc(c.title)}</h3><div class="md">${c.claim_html||''}</div>
+      <h3><a class="title-link" href="${esc(c.share)}" data-claim="${esc(c.id)}">${esc(c.title)}</a></h3><div class="md">${c.claim_html||''}</div>
       ${claimPhotos.length?'<div class="claim-evidence" aria-label="Billedkilder knyttet til forskningssporet">'+claimPhotos.map(ph=>{const i=DATA.photos.indexOf(ph);return i<0?'':`<figure><a href="${esc(photoSourceUrl(ph))}" target="_blank" rel="noopener"><img src="${IMGS[i]}" alt="${esc(ph.title)}"></a><figcaption><b>${esc(ph.title)}</b><span>${evidenceLabel(ph.evidence_role)}</span><span>${esc(ph.credit||'')}</span></figcaption></figure>`;}).join('')+'</div>':''}
       <details><summary>Hvorfor er det ikke valideret — og hvad mangler?</summary>
         <div><span class="claim-label">Hvad vi har</span><div class="md">${c.evidence_html||''}</div></div>
@@ -1052,6 +1155,7 @@ function renderForskning(){
         ${personSources.length?'<div><span class="claim-label">Kilder på de tilknyttede personer</span><ul class="claim-sources">'+personSources.map(x=>'<li>'+srcLink(x.source)+' <span class="muted">('+esc(x.person)+')</span></li>').join('')+'</ul></div>':''}
       </details>
       <details class="claim-original"><summary>Hele den oprindelige forskningspost</summary><div class="md">${c.body_html||''}</div></details>
+      ${shareBtn(c.share,c.title)}
       <div class="claim-foot"><span class="count">Spor-ID: ${esc(c.id)}</span><span class="count">${(c.research_notes||[]).length} overførte noter</span></div>
     </article>`;
     }).join('')||'<p class="muted">Ingen spor matcher søgningen.</p>';
@@ -1068,7 +1172,7 @@ function renderPersoner(){
     const rows=order.filter(p=>(showUnderInvestigation||['record','told'].includes(p.conf))&&(!l||p.line===l)&&(!k||(k==='anc'?!!p.ahnen:!p.ahnen))&&(!q||[p.name,p.bplace,p.dplace,p.occ.join(' '),rel(p)].join(' ').toLowerCase().includes(q)));
     document.getElementById('tcount').textContent = `${rows.length} af ${P.length}`;
     tb.innerHTML=rows.map(p=>
-     `<tr><td class="name"><span class="chip" style="color:var(--ink)"><i class="sw" style="background:${lineVar(p.line)}"></i><button class="linkish" data-pid="${p.id}">${esc(p.name)}</button></span></td><td>${esc(rel(p))}</td><td class="num">${p.living?'lever':esc(fmtDate(p.born))}${p.bplace?`<br><span class="muted" style="font-family:var(--f-body)">${esc(p.bplace)}</span>`:''}</td><td class="num">${esc(fmtDate(p.died))}${p.dplace?`<br><span class="muted" style="font-family:var(--f-body)">${esc(p.dplace)}</span>`:''}</td><td>${esc(p.occ.join('; '))}</td><td><span class="conf ${p.conf}">${confLabel[p.conf]||''}</span></td></tr>`).join('');
+     `<tr><td class="name"><span class="chip" style="color:var(--ink)"><i class="sw" style="background:${lineVar(p.line)}"></i>${personA(p)}</span></td><td>${esc(rel(p))}</td><td class="num">${p.living?'lever':esc(fmtDate(p.born))}${p.bplace?`<br><span class="muted" style="font-family:var(--f-body)">${esc(p.bplace)}</span>`:''}</td><td class="num">${esc(fmtDate(p.died))}${p.dplace?`<br><span class="muted" style="font-family:var(--f-body)">${esc(p.dplace)}</span>`:''}</td><td>${esc(p.occ.join('; '))}</td><td><span class="conf ${p.conf}">${confLabel[p.conf]||''}</span></td></tr>`).join('');
     wire(tb); }
   tb.dataset.ready="1";
   ['q','fline','fkind'].forEach(i=>document.getElementById(i).addEventListener(i==='q'?'input':'change',drawPeople)); drawPeople();
@@ -1087,9 +1191,10 @@ function renderKort(){
     d.hidden=false;
     document.getElementById('pd-title').textContent=pl;
     const detail=(DATA.place_details||[]).find(x=>x.name===pl);
-    d.innerHTML=`<span class="muted">${esc(DATA.places[pl]?.[2]||detail?.meta?.region||"Sted")} · ${ev[pl].length} hændelser</span>`+(detail?.body_html?`<div class="md">${detail.body_html}</div>`:"")+`<a class="linkish" href="${esc(DATA.place_urls?.[pl]||"#")}">Permanent link ↗</a>`+ev[pl].map(e=>`<span>${personLink(e.p)} <span class="muted">${esc(e.what)}</span></span>`).join('')+`<button class="linkish" id="pd-all" style="margin-top:6px">Vis alle steder</button>`;
+    d.innerHTML=`<span class="muted">${esc(DATA.places[pl]?.[2]||detail?.meta?.region||"Sted")} · ${ev[pl].length} hændelser</span>`+(detail?.body_html?`<div class="md">${detail.body_html}</div>`:"")+shareBtn(detail?.share,pl)+ev[pl].map(e=>`<span>${personLink(e.p)} <span class="muted">${esc(e.what)}</span></span>`).join('')+`<button class="linkish" id="pd-all" style="margin-top:6px">Vis alle steder</button>`;
+    if(detail) markRoute('place',detail.id); else markRoute();
     wire(d);
-    document.getElementById('pd-all').addEventListener('click',()=>{d.hidden=true;document.getElementById('pd-title').textContent='Steder efter antal hændelser';});
+    document.getElementById('pd-all').addEventListener('click',()=>{d.hidden=true;markRoute();document.getElementById('pd-title').textContent='Steder efter antal hændelser';});
   }
   window.__showPlaceRecord=(id)=>{const rec=(DATA.place_details||[]).find(x=>x.id===String(id));if(rec)showPlace(rec.name);};
 
@@ -1421,7 +1526,8 @@ function renderKilder(){
   function showSource(id){
     const s=sourceRecords.find(x=>x.id===String(id)); if(!s)return;
     const m=s.meta||{}, box=document.getElementById('source-detail'); box.hidden=false;
-    box.innerHTML='<h3>'+esc(s.title)+'</h3><p class="muted">Kilde-ID: '+esc(s.id)+'</p>'+
+    markRoute('source',s.id);
+    box.innerHTML='<h3>'+esc(s.title)+'</h3>'+shareBtn(s.share,s.title)+'<p class="muted">Kilde-ID: '+esc(s.id)+'</p>'+
       ['original_url','url','archive','reference','accessed','local_copy','file'].filter(k=>m[k]).map(k=>k==='local_copy'?'<p><b>'+esc(k)+':</b> <a href="media/files/captures/'+esc(String(m[k]).split('/').pop())+'">Åbn lokal kopi</a></p>':'<p><b>'+esc(k)+':</b> '+esc(m[k])+'</p>').join('')+
       '<div class="md">'+(s.body_html||'')+'</div>';
     box.scrollIntoView({behavior:'smooth',block:'start'});
@@ -1477,7 +1583,7 @@ const LB=(()=>{
     info.innerHTML='<span class="eyebrow">'+esc(evidenceLabel(m.evidence_role||ph?.evidence_role))+'</span><h2 id="lb-title">'+esc(title)+'</h2>'+
       (caption?'<p>'+caption+'</p>':'')+(credit?'<p class="muted">'+esc(credit)+'</p>':'')+
       '<div class="lb-links"><a href="media/'+esc(file)+'" target="_blank" rel="noopener">Åbn billedfilen i fuld størrelse ↗</a>'+
-      (/^https:\/\//.test(orig)?'<a href="'+esc(orig)+'" target="_blank" rel="noopener">Se originalen hos arkivet ↗</a>':'')+'</div>'+
+      (/^https:\/\//.test(orig)?'<a href="'+esc(orig)+'" target="_blank" rel="noopener">Se originalen hos arkivet ↗</a>':'')+'</div>'+shareBtn(rec?.share,title)+
       '<dl>'+(people.length?'<dt>Personer</dt>'+people.map(p=>'<dd><a href="?person='+encodeURIComponent(p)+'" data-lb-person="'+esc(p)+'">'+esc(byId[p].name||p)+'</a></dd>').join(''):'')+
       (claims.length?'<dt>Forskningsspor</dt>'+claims.map(c=>'<dd><a href="?claim='+encodeURIComponent(c.id)+'">'+esc(c.title)+'</a></dd>').join(''):'')+
       (m.accessed?'<dt>Hentet</dt><dd>'+esc(m.accessed)+'</dd>':'')+'</dl>'+
@@ -1532,19 +1638,12 @@ const LB=(()=>{
 })();
 
 const RENDER={oversigt:()=>{renderOversigt();renderPed(1);}, forskning:renderForskning, personer:renderPersoner, kort:renderKort, tal:renderTal, kilder:renderKilder};
-let start=location.hash.slice(1), showTree=start==='stamtrae';
-if(!VIEWS.includes(start)) start='oversigt';
-go(start);
 const routeParams=new URL(location.href).searchParams;
-const initialClaim=routeParams.get('claim'), initialPlace=routeParams.get('place'),
-      initialSource=routeParams.get('source'), initialMedia=routeParams.get('media');
-if(initialClaim){go('forskning');requestAnimationFrame(()=>{const card=document.getElementById('claim-'+initialClaim);if(card){card.querySelector('details')?.setAttribute('open','');card.scrollIntoView({block:'start'});}});}
-if(initialPlace){go('kort');requestAnimationFrame(()=>window.__showPlaceRecord?.(initialPlace));}
-if(initialSource){go('kilder');requestAnimationFrame(()=>window.__showSourceRecord?.(initialSource));}
+const initialMedia=routeParams.get('media');
+if(!showRoute()) goHash();
 if(initialMedia && !LB.open(initialMedia,false)){go('kilder');requestAnimationFrame(()=>window.__showMediaRecord?.(initialMedia));}
 const initialPerson=new URL(location.href).searchParams.get('person');
 if(initialPerson && byId[initialPerson]) requestAnimationFrame(()=>openPerson(initialPerson,false));
-if(showTree) requestAnimationFrame(()=>document.getElementById('stamtrae')?.scrollIntoView({block:'start'}));
 }
 </script>
 <script>
