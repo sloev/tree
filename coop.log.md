@@ -664,3 +664,8 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - The small pages in `news/`, `people/`, `places/`, `research/`, `sources/` and `media/` now carry title, text and image for link previews and are the addresses the "Del link" buttons share. Private and living people get no description or image.
 - `site/template.html`: one router for `?news/claim/place/source`; person names, bulletin titles and forskningsspor titles are real links; back returns to the previous place; `#nyheder` and `#fortaellinger` work as addresses.
 - Pills use a fixed corner radius and labels wrap. Checked with a headless browser at 360 and 1280 px: no horizontal overflow in any tab.
+
+## 2026-12-23 — Biographical detail for four Reformation-era people and Urk. 100
+- Scope: Christoffer Huitfeldt (p111346), Claus Bille (p111242), Lisbet Ulfstand (p111243), Jørgen Rosenkrantz (p27808) and the 1407 letter in `lorenz-kleist-medieval-audit`. Requested by the user as research basis for four chapters of the SPOR game.
+- Read: DBL VIII s. 153, II s. 221–222 and XIV s. 251–252 as page text on runeberg.org; Kleist Urkundenbuch no. 100 in the PDF's text layer. No original documents and no page images were inspected.
+- No dates, identities or parent edges changed. The day of Urk. 100 is flagged: printed 2 February, the church date computes to 2 March.
