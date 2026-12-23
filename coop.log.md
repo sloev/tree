@@ -669,3 +669,7 @@ No private raw captures, OCR, DNA/match material or living-person identifiers we
 - Scope: Christoffer Huitfeldt (p111346), Claus Bille (p111242), Lisbet Ulfstand (p111243), Jørgen Rosenkrantz (p27808) and the 1407 letter in `lorenz-kleist-medieval-audit`. Requested by the user as research basis for four chapters of the SPOR game.
 - Read: DBL VIII s. 153, II s. 221–222 and XIV s. 251–252 as page text on runeberg.org; Kleist Urkundenbuch no. 100 in the PDF's text layer. No original documents and no page images were inspected.
 - No dates, identities or parent edges changed. The day of Urk. 100 is flagged: printed 2 February, the church date computes to 2 March.
+
+## 2026-12-23 — Site build repaired
+- "Build unified interactive genealogy site" had failed since b3a9488. That commit replaced `initialClaim` in `site/template.html` with one router for `?news/claim/place/source`, but the workflow still looked for the old name in `docs/index.html`. It now looks for `function showRoute`.
+- Checked locally: the whole generate-and-check step passes. No records, dates or links were changed.
