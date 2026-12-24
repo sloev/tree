@@ -1,3 +1,7 @@
+## 2026-12-24 — Privacy cleanup and history rewrite (Claude)
+
+The history of every branch was rewritten on the owner's request to remove names of living people, and `main` was force-pushed. **Re-clone, or fetch and hard reset to `origin/main`, before any further work. Never merge or push history from an older clone.** The people `p1`, `p2` and `p3` may only be called "johannes", "johannes dad" and "johannes mom" in this repository, including in code comments and commit messages. Local Markdown, link, integrity and site-build checks passed after the rewrite.
+
 ## 2026-11-27 — DONE: Public lead note, Sofus/Peter Petersen, Paakjær and Stenderup
 
 **Agent:** Grok (xAI). **Repository/branch:** sloev/tree, main. Published from sloev/tree_private via the automatic publication workflow (run 45984239862), not by a direct content edit.
