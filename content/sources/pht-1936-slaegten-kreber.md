@@ -22,3 +22,19 @@ To Kreber-søskende blev altså gift med to Gedde-søskende, børn af Samuel Chr
 ## E. J. Gedde
 
 En anmeldelse i 1. hæfte af samme bind (slaegtsbibliotek.dk 900979) bemærker, at "E. J. Gedde, der ikke tilhørte fornævnte Slægt [den adelige Giedde], hed sikkert Gaede (jfr. Persh. Tidsskr. 3. III. 315 og 3. I. 94)".
+
+## Børn a–g, genlæst 26.12.2026
+
+Tekstlaget på trykssiderne 133–134 er læst igen 26. december 2026. Sidebilledet er ikke kontrolleret. Kirkebog, enkekasse og testamente er ikke set. Mellemrum er sat til, hvor tekstlaget løber ord sammen (samme fejl som «BenedictaEleonora» på s. 133).
+
+Vielse, s. 133: «g. 16. Juni 1751 Kl. 4 i Hjemmet paa Amalienborg Plads». Fodnote 8: Garnisons Kirkebog.
+
+Fodnote 11: «Krebers boede 1762 i St. Annæ Øster Kvarter Nr. 111 (Kjøbenhavns Skattemandtal). Udøbte Tvillingsønner 1 Dag gl. begr. 1. Marts 1753 (G.).» Forkortelsen (G.) er ikke skrevet ud. Tvillingesønnerne har ingen navne.
+
+- a. Christoph Daniel Kreber, døbt 7. marts 1754 i Københavns Garnisons tyske menighed, begravet dér 22. marts 1755.
+- b. Cristoph Daniel v. Kreber, født 1. oktober 1755 i København, døbt 3. oktober i Garnisons tyske menighed. Testamente 11. december 1838, kgl. konfirmeret 12. december 1840: kusinen, konventualinden i Gisselfeld Øllegaard Sophia Elisabet Gedde, universalarving mod 1000 rigsdaler til tjeneren Knud Jepsen Hiallese. «Han havde udenfor Ægteskab en Datter, der døde længe før han selv» (fodnote 13: forhør 22. december 1840).
+- c. Lovise Friderica Wilhelmine Kreber, døbt 8. november 1756, begravet 16. februar 1758, begge i Garnisons tyske menighed.
+- d. Charlotta Amalia Kreber, født 1. februar 1758, død 21. juli 1781 i Skive. Fodnote 14: Gamle Enkekasse nr. 3616.
+- e. Elisabeth Christiane Kreber, døbt 30. januar 1759, begravet 18. september 1759, begge i Garnisons tyske menighed.
+- f. Johann Christian Kreber, født 24. juni 1762, begravet 3. april 1763 fra Garnisons tyske menighed, trekvart år gammel.
+- g. Friderich Kreber, døbt 6. juli 1763 i Garnisons tyske menighed. Ingen død og intet senere spor i artiklen.
