@@ -52,3 +52,21 @@ Søn af kaptajn Daniel Kreber (ca. 1682–1760) og Catharina Dorothea Freiers (1
 **Hustruens fødselsdag.** 1. udgaves trykte tekst har 9. maj; lex.dk og PHT 1936 (Gamle Enkekasse nr. 1458) har 19. maj. Enkekasseprotokollen er ikke set. Kortet for Benedicta Eleonora Gedde følger 19. maj. Dødsdagen 17. marts 1783 stemmer i alle angivelser.
 
 Sønnen Christoph Daniel Kreber (1755–1840) har eget kort. Se [Kreber i DBL IX](../claims/kreber-dbl-ix-karriere-2026-12.md).
+
+## Børn og vielsens sted i PHT 1936 (genlæst 26.12.2026)
+
+**Delvist dokumenteret (trykt slægtsoversigt; kirkebog og skattemandtal er ikke set).** Th. Hauch-Fausbøll, *Officersslægten Kreber*, s. 133–134. Tekstlaget i den samme PDF som kildeposten er læst 26. december 2026, ikke sidebilledet. Se [børnene i Garnisons tyske menighed](../claims/kreber-garnison-boern-1753-1763.md).
+
+Vielse, mere præcist end «i Garnisons»: «g. 16. Juni 1751 Kl. 4 i Hjemmet paa Amalienborg Plads», med fodnote til Garnisons Kirkebog. Hjemmet og kirkebogen er altså ikke det samme sted.
+
+Fodnote 11: i 1762 boede familien i St. Annæ Øster Kvarter nr. 111 ifølge Københavns skattemandtal. Samme note: «Udøbte Tvillingsønner 1 Dag gl. begr. 1. Marts 1753 (G.).» Forkortelsen (G.) er ikke skrevet ud. Drengene har ingen navne og er ikke oprettet som personer.
+
+De syv navngivne børn a–g, som artiklen før kun talte, har nu hver sit kort. Kun Christoph Daniel (1755) stod i træet i forvejen:
+
+- [Christoph Daniel Kreber](christoph-daniel-kreber-1754.md), døbt 7. marts 1754, begravet 22. marts 1755
+- [Christoph Daniel Kreber](christoph-daniel-kreber-1755.md), født 1. oktober 1755
+- [Lovise Friderica Wilhelmine Kreber](lovise-friderica-wilhelmine-kreber-1756.md), døbt 8. november 1756, begravet 16. februar 1758
+- [Charlotta Amalia Kreber](charlotta-amalia-kreber-1758.md), født 1. februar 1758, død 21. juli 1781 i Skive
+- [Elisabeth Christiane Kreber](elisabeth-christiane-kreber-1759.md), døbt 30. januar 1759, begravet 18. september 1759
+- [Johann Christian Kreber](johann-christian-kreber-1762.md), født 24. juni 1762, begravet 3. april 1763
+- [Friderich Kreber](friderich-kreber-1763.md), døbt 6. juli 1763; artiklen siger ikke mere

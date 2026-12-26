@@ -28,3 +28,7 @@ Hendes brordatter Øllegaard Sophia Elisabeth Gedde (datter af Hans Christopher)
 Allerede jægermester C. E. A. Schøller rettede i *Personalhistorisk Tidsskrift* 1894, s. 315 (rettelser til 1882-stamtavlen): "Benedicte Eleonore G. * 17/3 1783, læs: † 17/3 1783". Dødsdatoen er altså bekræftet af flere trykte kilder.
 
 **Fødselsdag — status 23.12.2026.** Schøllers tavle 1882 og 1. udgaves DBL (Harbou) har 9. maj 1726. PHT 1936 (efter Gamle Enkekasse nr. 1458) og den moderne lex.dk-DBL har **19. maj 1726**. To trykte/online sekundærkilder støtter nu 19. maj. Enkekasseprotokollen er stadig ikke set. Personposten beholder 19. maj. Se [Kreber i DBL IX](../claims/kreber-dbl-ix-karriere-2026-12.md).
+
+## Børnene, genlæst 26.12.2026
+
+PHT 1936, s. 133–134, nævner vielsen kl. 4 i hjemmet på Amalienborg Plads og syv navngivne børn i Garnisons tyske menighed 1754–1763, plus to unavngivne tvillingesønner begravet 1. marts 1753. Datteren Charlotta Amalia døde i Skive 21. juli 1781, to år før moren. Kirkebogen er ikke set. Se [børnene i Garnisons tyske menighed](../claims/kreber-garnison-boern-1753-1763.md).
