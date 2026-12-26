@@ -12,16 +12,15 @@ mother: "benedicta-eleonora-gedde-1726"
 living: false
 conf: "probable"
 occ:
-  - "Officer; kommandør for Kongens Regiment 1810, oberst og kammerherre 1812, afsked som generalmajor 1828"
-  - "Møntsamler; samlingen beskrevet af J. B. Sorterup 1841"
+  - "Officer; kommandør for Kongens Regiment 17.4.1810, oberst og kammerherre 1812, afsked som generalmajor 1.7.1828"
+  - "Møntsamler; samlingen beskrevet af J. B. Sorterup 1841 (auktion 20.7. og 15.11.1841)"
 src:
   - "dbl-ix-kreber-1719-1755"
   - "pht-1936-slaegten-kreber"
+  - "sorterup-1841-kreber-myntsamling"
 ---
 
 Søn af Johann Daniel Kreber og Benedicta Eleonora Gedde, og dermed dattersøn af Samuel Christoph Gedde. PHT 1936 (s. 133–134) har ham som Christoph Daniel von Kreber, født 1. oktober 1755 og døbt i Garnisons tyske menighed, generalmajor, død 5. december 1840, og som den, der i et testamente af 11. december 1838 indsatte kusinen Øllegaard Sophia Elisabeth Gedde som universalarving. Kirkebog og testamente er ikke set.
-
-Han havde en ældre bror med samme navn, [Christoph Daniel Kreber](christoph-daniel-kreber-1754.md), døbt 7. marts 1754 og begravet 22. marts 1755. De øvrige søskende står i [børnene i Garnisons tyske menighed](../claims/kreber-garnison-boern-1753-1763.md).
 
 ## Officerskarriere og møntsamling i Dansk biografisk Lexikon (læst 23.12.2026)
 
@@ -33,16 +32,20 @@ I sit 73. år, 1828, søgte han afsked og fik den med titel af generalmajor. Reg
 
 DBL staver navnet Kreber og nævner ikke testamentet. PHT's von-form og arven til Øllegaard er en anden trykt kilde, ikke en læsning af originalen.
 
-## PHT 1936, genlæst 26.12.2026
+## Sorterup 1841 — auktionskataloget (læst 26.12.2026)
 
-**Delvist dokumenteret (trykt slægtsoversigt; originalerne er ikke set).** Samme artikel, s. 133–134, fodnote 12–13. Tekstlaget er læst 26. december 2026.
+**Delvist dokumenteret (samtidig trykt auktionsfortegnelse; digital PDF).** J. B. Sorterup, *Fortegnelse over Generalmajor v. Krebers Mynt- og Medaille-Samling*, 1. afdeling (danske og norske), København 1841, auktion 20. juli 1841; 2. afdeling 15. november 1841. Digital: [1. afd.](https://www.danskmoent.dk/pdf2/Kreber_1841_1.pdf), [2. afd.](https://www.danskmoent.dk/pdf2/Kreber_1841_2.pdf).
 
-Nyt i forhold til kortet ovenfor:
+Forordet, skrevet af Sorterup som huskendt, præciserer flere datoer, som DBL ikke har:
 
-- døbt 3. oktober 1755 i Københavns Garnisons tyske menighed;
-- 12. februar 1809 tiltrådt direktionen for Københavns garnisonsskoler;
-- Ridder af Dannebrog 28. januar 1811, og Dannebrogsmand 28. oktober 1817;
-- 1. januar 1820 et legat på 600 rigsdaler for gifte underofficerer, uddelt ved 5. bataljon;
-- afsked 1. juli 1828 som generalmajor med 2400 rigsdaler i pension under navn af vartpenge;
-- testamentet af 11. december 1838 blev kgl. konfirmeret 12. december 1840. Kusinen, konventualinden i Gisselfeld Øllegaard Sophia Elisabet Gedde, blev universalarving mod at udbetale tjeneren Knud Jepsen Hiallese 1000 rigsdaler;
-- «Han havde udenfor Ægteskab en Datter, der døde længe før han selv.» Navnet står ikke i artiklen. Fodnote 13 henviser til et forhør ved Hof- og Stadsrettens 3. vidnekammer 22. december 1840. Datteren er ikke oprettet.
+| Begivenhed | Sorterup 1841 |
+|------------|---------------|
+| Fødsel | 1. oktober 1755, København |
+| Secondlieutenant | 1. maj 1767, under Christian 7.s regiment |
+| Kommandør for Frederik 6.s (Kongens) Regiment | 17. april 1810 |
+| Afsked i nåde med generalmajortitel | 1. juli 1828 (helbred) |
+| Medalje fra regimentets officerer | katalog **nr. 526** |
+| Stop for yderligere indkøb | 1. januar 1840 (synet svækket) |
+| Død | 5. december 1840 |
+
+Samlingen blev først dansk/norsk, derefter udvidet; ca. 11½ års aktiv samling efter afskeden. Kataloget udkom efter den afdødes vilje. Auktionsbetingelserne er underskrevet «Paa den universale Arvings Vegne» (14. april 1841) uden at nævne arvingens navn i det læste forord — det matcher PHT's note om universalarving, men beviser ikke navnet. Se [Sorterup 1841](../sources/sorterup-1841-kreber-myntsamling.md).
