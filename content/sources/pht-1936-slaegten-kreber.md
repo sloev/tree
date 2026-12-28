@@ -38,3 +38,16 @@ Fodnote 11: «Krebers boede 1762 i St. Annæ Øster Kvarter Nr. 111 (Kjøbenhavn
 - e. Elisabeth Christiane Kreber, døbt 30. januar 1759, begravet 18. september 1759, begge i Garnisons tyske menighed.
 - f. Johann Christian Kreber, født 24. juni 1762, begravet 3. april 1763 fra Garnisons tyske menighed, trekvart år gammel.
 - g. Friderich Kreber, døbt 6. juli 1763 i Garnisons tyske menighed. Ingen død og intet senere spor i artiklen.
+
+
+## Stamfader og søskende, læst 28.12.2026
+
+Tekstlaget på trykssiderne 132–136 er læst igen 28. december 2026 for den generation, som den tidligere udskrift sprang over. Sidebilledet er ikke kontrolleret.
+
+- **s. 132:** Daniel Kreber, «f. c. 1682 i Würtzen». Forfatteren mener, at stedet formentlig er Wurzen ved Leipzig, og at navnet synes at have været Gräber. Tjeneste ved oberst Mogens Krags regiment, sidst sergent; sekondløjtnant 29. december 1710 ved kaptajn Gourcks kompagni; premierløjtnant 28. juni 1713; kaptajnløjtnant 7. juli 1727; karakteriseret kaptajn 14. juli 1731; virkelig kaptajn 3. marts 1734; afsked 12. juli 1745; død 18. august 1760; bisat 23. august 1760 i Frederiks tyske Kirkes kapel (pastor Lorchs begravelse over jorden nr. 21). Tekstlaget har «10*4 Aar»; brøken er ikke rettet.
+- **s. 132:** Gift med Catharina Dorthea Freiers, «f. 1697, begr. 7. Juni 1754 fra Kjøbenhavns Garnisons Kirke». Tekstlaget har «57*4 Aar»; brøken er ikke rettet. Fødested og forældre nævnes ikke.
+- **s. 134:** 2. Dorothea Maria Kreber, «f. c. 1721 vel i Glückstadt, † 18. Nov. 1770 i Kjøbenhavn»; gift 8. november 1752 i Garnisons tyske menighed med sognepræst Josias Jessen Lorch (født 3. januar 1723 i Flensborg, død 8. januar 1785 i København). Han giftede sig igen 28. august 1771 i Petri Kirke med Sophie Amalie Müller.
+- **s. 135:** 3. Jacob Christian Kreber, født 4. juli 1723 i Glückstadt, død 26. oktober 1797 i Aalborg, begravet 4. november fra Aalborg Frue Kirke. Afsked som generalmajor 16. oktober 1789. Gift 10. november 1762 med Christiane Friderica Hauch (født 6. juli 1732, døbt 9. juli i Aalborg Frue Kirke, død 13. august 1778). Børn a–d står i artiklen og er ikke oprettet endnu. Tekstlaget har «sumumerær», læst som supernumerær og ikke rettet i personkortets gengivelse uden note.
+- **s. 136:** 4. Juliane Sophie Kreber, som den ældre udskrift allerede har.
+
+Fodnote 4 ved Johann Daniels dåb: faderen kaldes løjtnant Greber, og barnets navn er ikke anført i kirkebogen.

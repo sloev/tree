@@ -8,6 +8,8 @@ bplace: "Glückstadt"
 died: "1790-03-24"
 dplace: "København (Garnisons)"
 line: "gedde"
+father: "daniel-kreber-1682"
+mother: "catharina-dorthea-freiers-1697"
 spouse: "benedicta-eleonora-gedde-1726"
 living: false
 conf: "probable"
@@ -70,3 +72,8 @@ De syv navngivne børn a–g, som artiklen før kun talte, har nu hver sit kort.
 - [Elisabeth Christiane Kreber](elisabeth-christiane-kreber-1759.md), døbt 30. januar 1759, begravet 18. september 1759
 - [Johann Christian Kreber](johann-christian-kreber-1762.md), født 24. juni 1762, begravet 3. april 1763
 - [Friderich Kreber](friderich-kreber-1763.md), døbt 6. juli 1763; artiklen siger ikke mere
+
+
+## Forældre og søskende, læst 28.12.2026
+
+**Delvist dokumenteret (trykt slægtsoversigt; kirkebog ikke set).** PHT 1936, trykt s. 132, tekstlag læst 28. december 2026, giver forældrene som personer: [Daniel Kreber](daniel-kreber-1682.md), født ca. 1682 i Würtzen, død 18. august 1760, og [Catharina Dorthea Freiers](catharina-dorthea-freiers-1697.md), født 1697, begravet 7. juni 1754 fra Garnisons Kirke. Samme oversigt har to søskende, som ikke stod i træet: [Dorothea Maria Kreber](dorothea-maria-kreber-1721.md) og [Jacob Christian Kreber](jacob-christian-kreber-1723.md). Fodnote 4 til dåben 20. oktober 1719 siger, at faderen kaldes løjtnant Greber, og at barnets navn ikke er anført i kirkebogen. Se [Kreber-stamfaderen i PHT 1936](../claims/kreber-stamfader-daniel-1936-pht.md).
