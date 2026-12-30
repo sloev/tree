@@ -16,6 +16,9 @@ person_ids:
   - "christiane-friderica-hauch-1732"
   - "christian-gedde-1729"
   - "benedicta-eleonora-gedde-1726"
+  - "daniel-kreber-1767"
+  - "elisabeth-marie-kreber-1770"
+  - "christine-dorothea-kreber-1772"
 sources:
   - "pht-1936-slaegten-kreber"
   - "dbl-ix-kreber-1719-1755"
@@ -36,10 +39,12 @@ sources:
 
 To søskende blev altså gift med to børn af Samuel Christoph Gedde. Det stod allerede i kildenoten. Det nye er, at forældrene og de to mellemste søskende nu er personer, og at far og mor er sat på Johann Daniel og Juliane Sophie.
 
-**Hvad der ikke er låst.** Forfatteren skriver, at Würtzen «formentlig» er Wurzen ved Leipzig, og at navnet synes at have været Gräber. Det er hans identifikation. Tekstlagets «10*4 Aar» og «57*4 Aar» har et brudt brøktegn og er ikke rettet. Fodnote 4 siger, at faderen ved Johann Daniels dåb kaldes løjtnant Greber, og at barnets navn ikke står i kirkebogen. Jacobs børn er opregnet i artiklen, men ikke oprettet.
+**Hvad der ikke er låst.** Forfatteren skriver, at Würtzen «formentlig» er Wurzen ved Leipzig, og at navnet synes at have været Gräber. Det er hans identifikation. Tekstlagets «10*4 Aar» og «57*4 Aar» har et brudt brøktegn og er ikke rettet. Fodnote 4 siger, at faderen ved Johann Daniels dåb kaldes løjtnant Greber, og at barnets navn ikke står i kirkebogen.
 
 **Andre trykte kilder.** DBL 1. udgave, lex.dk og Weilbach kender Daniel Kreber og Catharina/Cathrine Dorothea Freiers som forældre, men uden Würtzen, gradrækken og de to mellemste børn. De modsiger ikke PHT; de er tyndere.
 
 **Missing:** Glückstadt kirkebog (dåb 1719 og navneformen Gräber); Referatsager 26. december 1710 § 3; Adresseavisen 1760 nr. 67; Garnisons kirkebog for begravelsen 1754 og vielserne 1752 og 1762; Aalborg Frue Kirkes begravelser 1797.
 
-**Next:** Sidebilledet af s. 132, før brøken rettes. Derefter Jacobs børn, hvis kirkebogsuddragene skal have egne kort.
+**Jacobs børn, læst 30. december 2026.** Trykt s. 136, stadig kun tekstlaget. De tre navngivne børn har nu egne kort: Daniel Kreber (født 16. juni 1767 i Viborg, død 22. september 1790 i Rendsborg), Elisabeth Marie Kreber (fremstillet 13. januar 1770, konventualinde i Støvringgaard, død 20. oktober 1816 i København) og Christine Dorothea Kreber (fremstillet 4. februar 1772, begravet 11. juli 1795 fra Aalborg Frue Kirke). «Fremstillet» er ikke brugt som fødselsdato. Det dødfødte barn, begravet 15. august 1768, har intet navn og er ikke oprettet. At boet 13. december 1797 blev ekstraderet til hans eneste datter, passer med, at de andre børn da var døde. Det gør hende ikke til enebarn.
+
+**Next:** Sidebilledet af s. 132, før brøken rettes. Derefter kirkebøgerne for Viborg 1767, Aalborg Frue 1768–1797 og Rendsborg 1790, før datoerne låses.
